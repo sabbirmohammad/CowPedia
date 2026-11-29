@@ -1,0 +1,67 @@
+name: Android
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Build, lint and run unit tests
+        run: JAVA_HOME="$JAVA_HOME_17_X64" ./gradlew --no-daemon assembleDebug testDebugUnitTest lintDebug assembleDebugAndroidTest
+
+  release:
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    needs: verify
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    concurrency:
+      group: cowpedia-stable
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Build release APK
+        run: |
+          code=$((100 + GITHUB_RUN_NUMBER))
+          echo "RELEASE_CODE=$code" >> "$GITHUB_ENV"
+          JAVA_HOME="$JAVA_HOME_17_X64" ./gradlew --no-daemon assembleRelease -PreleaseCode="$code"
+      - name: Sign and verify
+        env:
+          SIGNING_KEY: ${{ secrets.ANDROID_SIGNING_KEY }}
+          SIGNING_PASSWORD: ${{ secrets.ANDROID_SIGNING_PASSWORD }}
+        run: |
+          umask 077
+          key="$RUNNER_TEMP/signing.p12"
+          trap 'rm -f "$key"' EXIT
+          printf '%s' "$SIGNING_KEY" | base64 --decode > "$key"
+          signer="$ANDROID_HOME/build-tools/34.0.0/apksigner"
+          "$signer" sign --ks "$key" --ks-key-alias cowpedia --ks-pass env:SIGNING_PASSWORD --out CowPedia.apk app/build/outputs/apk/release/app-release-unsigned.apk
+          "$signer" verify --verbose CowPedia.apk
+          digest=$(sha256sum CowPedia.apk | cut -d' ' -f1)
+          jq -n --argjson code "$RELEASE_CODE" --arg digest "$digest" '{versionCode:$code, sha256:$digest}' > update.json
+      - name: Publish APK and update manifest
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          head=$(gh api "repos/$GITHUB_REPOSITORY/commits/main" --jq .sha)
+          if [[ "$head" != "$GITHUB_SHA" ]]; then exit 0; fi
+          tag="build-$RELEASE_CODE"
+          if gh release view "$tag" >/dev/null 2>&1; then
+            [[ "$(gh release view "$tag" --json isDraft --jq .isDraft)" == true ]] || exit 0
+          else
+            gh release create "$tag" --draft --target "$GITHUB_SHA" --title "CowPedia 0.2.$RELEASE_CODE" --generate-notes
+          fi
+          gh release upload "$tag" CowPedia.apk update.json --clobber
+          gh release edit "$tag" --draft=false --latest
