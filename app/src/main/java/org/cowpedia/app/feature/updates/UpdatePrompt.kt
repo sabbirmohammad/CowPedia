@@ -1,7 +1,6 @@
-package org.cowpedia.app
+package org.cowpedia.app.feature.updates
 
 import android.content.Intent
-import android.content.SharedPreferences
 import android.net.Uri
 import android.os.Build
 import android.provider.Settings
@@ -14,26 +13,19 @@ import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.stringResource
 import androidx.core.content.FileProvider
+import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import org.cowpedia.app.R
 
 @Composable
 fun UpdatePrompt() {
     val c = LocalContext.current
-    val prefs = remember(c) { ReleaseUpdates.prefs(c) }
-    var code by remember { mutableIntStateOf(prefs.getInt(ReleaseUpdates.ready, 0)) }
+    val updates = remember(c) { ReleaseUpdates.readyUpdates(c.applicationContext) }
+    val code by updates.collectAsStateWithLifecycle(initialValue = 0)
     var dismissed by rememberSaveable { mutableIntStateOf(0) }
-    DisposableEffect(prefs) {
-        val listener = SharedPreferences.OnSharedPreferenceChangeListener { p, key ->
-            if (key == ReleaseUpdates.ready) code = p.getInt(key, 0)
-        }
-        prefs.registerOnSharedPreferenceChangeListener(listener)
-        code = prefs.getInt(ReleaseUpdates.ready, 0)
-        onDispose { prefs.unregisterOnSharedPreferenceChangeListener(listener) }
-    }
     fun install() {
         val file = ReleaseUpdates.apk(c, code)
         if (!ReleaseUpdates.trusted(c, file, code)) {
-            prefs.edit().remove(ReleaseUpdates.ready).remove("checkedAt").apply()
-            ReleaseUpdates.schedule(c)
+            ReleaseUpdates.recheck(c, code)
             return
         }
         val uri = FileProvider.getUriForFile(c, c.packageName + ".updates", file)
@@ -46,10 +38,7 @@ fun UpdatePrompt() {
     val permission = rememberLauncherForActivityResult(ActivityResultContracts.StartActivityForResult()) {
         if (Build.VERSION.SDK_INT >= 26 && c.packageManager.canRequestPackageInstalls() && code > 0) install()
     }
-    @Suppress("DEPRECATION")
-    val installed = remember(c) { androidx.core.content.pm.PackageInfoCompat.getLongVersionCode(
-        c.packageManager.getPackageInfo(c.packageName, 0)) }
-    if (code > installed && code != dismissed) AlertDialog(
+    if (code > 0 && code != dismissed) AlertDialog(
         onDismissRequest = { dismissed = code },
         title = { Text(stringResource(R.string.update_ready)) },
         text = { Text(stringResource(R.string.update_details, code)) },

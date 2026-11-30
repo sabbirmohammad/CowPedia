@@ -5,6 +5,7 @@ import androidx.room.Room
 import androidx.test.core.app.ApplicationProvider
 import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.runBlocking
+import org.cowpedia.app.data.farm.RoomFarmRepository
 import org.junit.Assert.assertEquals
 import org.junit.Test
 import java.util.UUID
@@ -17,13 +18,13 @@ class RoomPersistenceTest {
         try {
             val writer = open()
             try {
-                FarmRepository(writer.observations()).save("  গাভী  ", "  সকাল  ")
+                RoomFarmRepository(writer.observations()).save("  গাভী  ", "  সকাল  ")
             } finally {
                 writer.close()
             }
             val reader = open()
             try {
-                val record = reader.observations().watch().first().single()
+                val record = RoomFarmRepository(reader.observations()).records.first().single()
                 assertEquals("গাভী", record.animal)
                 assertEquals("সকাল", record.note)
             } finally {

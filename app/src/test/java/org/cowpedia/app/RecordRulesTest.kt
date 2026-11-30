@@ -1,5 +1,6 @@
 package org.cowpedia.app
 
+import org.cowpedia.app.data.farm.RecordRules
 import org.junit.Assert.*
 import org.junit.Test
 

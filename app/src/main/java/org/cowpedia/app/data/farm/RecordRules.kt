@@ -1,4 +1,5 @@
-package org.cowpedia.app
+package org.cowpedia.app.data.farm
+
 
 object RecordRules {
     const val animalLimit = 80

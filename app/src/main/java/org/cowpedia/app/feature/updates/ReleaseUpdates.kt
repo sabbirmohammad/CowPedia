@@ -1,10 +1,10 @@
-package org.cowpedia.app
+package org.cowpedia.app.feature.updates
 
 import android.content.Context
+import android.content.SharedPreferences
 import android.content.pm.PackageInfo
 import android.content.pm.PackageManager
 import android.os.Build
-import androidx.core.content.FileProvider
 import androidx.core.content.pm.PackageInfoCompat
 import androidx.work.*
 import java.io.File
@@ -13,9 +13,11 @@ import java.net.URL
 import java.security.MessageDigest
 import java.util.concurrent.TimeUnit
 import javax.net.ssl.HttpsURLConnection
+import kotlinx.coroutines.channels.awaitClose
+import kotlinx.coroutines.flow.callbackFlow
+import kotlinx.coroutines.flow.distinctUntilChanged
+import org.cowpedia.app.ReleaseWorker
 import org.json.JSONObject
-
-class UpdateFileProvider : FileProvider()
 
 internal object ReleaseUpdates {
     private const val latest = "https://github.com/sabbirmohammad/CowPedia/releases/latest/download"
@@ -23,10 +25,29 @@ internal object ReleaseUpdates {
     private const val maxSize = 128L * 1024 * 1024
     private const val interval = 6L
     private val network = Constraints.Builder().setRequiredNetworkType(NetworkType.CONNECTED).build()
-    const val ready = "readyCode"
+    private const val ready = "readyCode"
 
-    fun prefs(c: Context) = c.getSharedPreferences("releaseUpdates", Context.MODE_PRIVATE)
+    private fun prefs(c: Context) = c.getSharedPreferences("releaseUpdates", Context.MODE_PRIVATE)
     fun apk(c: Context, code: Int) = File(c.filesDir, "updates/CowPedia-$code.apk")
+
+    fun readyUpdates(c: Context) = callbackFlow {
+        val preferences = prefs(c)
+        val installed = installedVersion(c)
+        val listener = SharedPreferences.OnSharedPreferenceChangeListener { source, key ->
+            if (key == ready) trySend(source.getInt(ready, 0).takeIf { it > installed } ?: 0)
+        }
+        preferences.registerOnSharedPreferenceChangeListener(listener)
+        trySend(preferences.getInt(ready, 0).takeIf { it > installed } ?: 0)
+        awaitClose { preferences.unregisterOnSharedPreferenceChangeListener(listener) }
+    }.distinctUntilChanged()
+
+    fun recheck(c: Context, code: Int) {
+        val preferences = prefs(c)
+        if (preferences.getInt(ready, 0) == code) {
+            preferences.edit().remove(ready).remove("checkedAt").apply()
+        }
+        schedule(c)
+    }
 
     fun schedule(c: Context) {
         val manager = WorkManager.getInstance(c)
@@ -133,20 +154,5 @@ internal object ReleaseUpdates {
         }
         prefs.edit().putLong("checkedAt", System.currentTimeMillis())
             .putLong("checkedVersion", installed).apply()
-    }
-}
-
-class ReleaseWorker(c: Context, params: WorkerParameters) : Worker(c, params) {
-    override fun doWork(): Result = try {
-        ReleaseUpdates.check(applicationContext)
-        Result.success()
-    } catch (failure: IOException) {
-        android.util.Log.w("CowPediaUpdate", "Release check deferred", failure)
-        if (runAttemptCount < 3) Result.retry() else Result.failure()
-    } catch (failure: IllegalArgumentException) {
-        android.util.Log.w("CowPediaUpdate", "Release validation failed", failure)
-        Result.failure()
-    } catch (_: org.json.JSONException) {
-        Result.failure()
     }
 }
