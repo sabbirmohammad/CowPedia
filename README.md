@@ -15,7 +15,7 @@ Download the signed APK on a device running Android 7.0 or later. Open it and fo
 
 The app checks GitHub when opened and periodically in the background, approximately every six hours when Android allows network work. It downloads a newer stable APK into private storage and checks its SHA-256 digest, application ID, version and signing certificate. An in-app prompt appears when the update is ready. Tap **Install update**, allow this source if Android asks, and confirm. Updating in place preserves your Room database and language preference.
 
-The original 0.1.0 development APK uses a separate debug certificate and requires a one-time transition. Keep that installation if it holds farm records. Regular releases use the dedicated CowPedia signing certificate.
+If you installed the original 0.1.0 development APK on Android 9 or later, install the [one-time transition APK](https://github.com/sabbirmohammad/CowPedia/releases/download/build-100/CowPedia-transition.apk) over it to retain your records. Then open CowPedia to receive the current release. On Android 7 or 8, keep the development installation if it holds records you need, since those Android versions do not support signing certificate rotation.
 
 ## Data and clinical content
 

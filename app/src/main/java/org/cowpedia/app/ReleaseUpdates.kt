@@ -32,8 +32,10 @@ internal object ReleaseUpdates {
         val manager = WorkManager.getInstance(c)
         manager.enqueueUniquePeriodicWork("release-periodic", ExistingPeriodicWorkPolicy.KEEP,
             PeriodicWorkRequestBuilder<ReleaseWorker>(interval, TimeUnit.HOURS).setConstraints(network).build())
-        val age = System.currentTimeMillis() - prefs(c).getLong("checkedAt", 0)
-        if (age !in 0 until TimeUnit.MINUTES.toMillis(30)) {
+        val prefs = prefs(c)
+        val age = System.currentTimeMillis() - prefs.getLong("checkedAt", 0)
+        val installedSinceCheck = prefs.getLong("checkedVersion", 0) != installedVersion(c)
+        if (installedSinceCheck || age !in 0 until TimeUnit.MINUTES.toMillis(30)) {
             manager.enqueueUniqueWork("release-on-open", ExistingWorkPolicy.KEEP,
                 OneTimeWorkRequestBuilder<ReleaseWorker>().setConstraints(network).build())
         }
@@ -42,10 +44,14 @@ internal object ReleaseUpdates {
     private fun connection(url: String): HttpsURLConnection =
         (URL(url).openConnection() as HttpsURLConnection).apply {
             connectTimeout = 15000
-            readTimeout = 30000
+            readTimeout = 90000
             useCaches = false
             setRequestProperty("User-Agent", "CowPedia-Android")
         }
+
+    private fun installedVersion(c: Context) = PackageInfoCompat.getLongVersionCode(
+        c.packageManager.getPackageInfo(c.packageName, 0)
+    )
 
     @Suppress("DEPRECATION")
     private val signatureFlag get() = if (Build.VERSION.SDK_INT >= 28)
@@ -71,7 +77,7 @@ internal object ReleaseUpdates {
     @Suppress("DEPRECATION")
     fun check(c: Context) {
         val prefs = prefs(c)
-        val installed = PackageInfoCompat.getLongVersionCode(c.packageManager.getPackageInfo(c.packageName, 0))
+        val installed = installedVersion(c)
         val dir = File(c.filesDir, "updates")
         val previous = prefs.getInt(ready, 0)
         if (previous > 0 && previous <= installed) {
@@ -97,7 +103,7 @@ internal object ReleaseUpdates {
         require(code > 0 && hash.matches(Regex("[0-9a-f]{64}")))
         if (code > installed && code >= previous && !(previous == code && apk(c, code).isFile)) {
             require(dir.isDirectory || dir.mkdirs())
-            val tmp = File.createTempFile("download-", ".part", dir)
+            val tmp = File.createTempFile("download-", ".apk", dir)
             val remote = connection("$downloads/build-$code/CowPedia.apk")
             try {
                 val digest = MessageDigest.getInstance("SHA-256")
@@ -125,7 +131,8 @@ internal object ReleaseUpdates {
                 tmp.delete()
             }
         }
-        prefs.edit().putLong("checkedAt", System.currentTimeMillis()).apply()
+        prefs.edit().putLong("checkedAt", System.currentTimeMillis())
+            .putLong("checkedVersion", installed).apply()
     }
 }
 
@@ -133,9 +140,11 @@ class ReleaseWorker(c: Context, params: WorkerParameters) : Worker(c, params) {
     override fun doWork(): Result = try {
         ReleaseUpdates.check(applicationContext)
         Result.success()
-    } catch (_: IOException) {
+    } catch (failure: IOException) {
+        android.util.Log.w("CowPediaUpdate", "Release check deferred", failure)
         if (runAttemptCount < 3) Result.retry() else Result.failure()
-    } catch (_: IllegalArgumentException) {
+    } catch (failure: IllegalArgumentException) {
+        android.util.Log.w("CowPediaUpdate", "Release validation failed", failure)
         Result.failure()
     } catch (_: org.json.JSONException) {
         Result.failure()
