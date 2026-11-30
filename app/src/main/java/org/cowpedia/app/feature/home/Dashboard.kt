@@ -26,6 +26,8 @@ import org.cowpedia.app.ui.Page
 internal fun Dashboard(
     openTriage: () -> Unit,
     openFarm: () -> Unit,
+    openFarmTools: () -> Unit,
+    dueReminders: Int,
     referenceCards: @Composable () -> Unit
 ) {
     Page {
@@ -34,6 +36,8 @@ internal fun Dashboard(
             modifier = Modifier.padding(top = 4.dp))
         referenceCards()
         ActionCard(R.string.farm, R.string.farmdesc, R.drawable.journal, onClick = openFarm)
+        ActionCard(R.string.farm_tools, stringResource(R.string.reminders_today, dueReminders), R.drawable.pulse,
+            onClick = openFarmTools)
     }
 }
 

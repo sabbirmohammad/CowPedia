@@ -20,7 +20,7 @@ import org.cowpedia.app.feature.organizer.OrganizerViewModel
 import org.cowpedia.app.ui.*
 
 @Composable
-internal fun Triage(organizer: OrganizerViewModel) {
+internal fun Triage(organizer: OrganizerViewModel, openReading: (Int) -> Unit) {
     val symptoms = listOf(R.string.appetite, R.string.movement, R.string.behavior)
     var selected by rememberSaveable { mutableStateOf(intArrayOf()) }
     var reviewing by rememberSaveable { mutableStateOf(false) }
@@ -35,7 +35,7 @@ internal fun Triage(organizer: OrganizerViewModel) {
         } else reviewing = false
     }
     if (organizing) {
-        ObservationOrganizer(chosen, organizer)
+        ObservationOrganizer(chosen, organizer, openReading)
         return
     }
     Page {
@@ -48,6 +48,11 @@ internal fun Triage(organizer: OrganizerViewModel) {
             val heading = stringResource(R.string.vetnote)
             val summary = chosen.map { "• " + it }.joinToString("\n", prefix = "$heading\n")
             symptoms.filter { it in selected }.forEach { InfoPanel(it, icon = R.drawable.pulse) }
+            HandoffSuggestions(buildSet {
+                if (R.string.appetite in selected) add("eating")
+                if (R.string.movement in selected) add("movement")
+                if (R.string.behavior in selected) add("behavior")
+            }, openReading)
             InfoPanel(R.string.next_step, R.string.handoff, R.drawable.journal)
             Button(
                 onClick = {

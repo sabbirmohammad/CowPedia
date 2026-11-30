@@ -36,10 +36,12 @@ private val typography = defaults.copy(
     bodySmall = defaults.bodySmall.copy(fontSize = 13.sp, lineHeight = 19.sp)
 )
 
+internal fun cowPediaColors(dark: Boolean) = if (dark) night else daylight
+
 @Composable
 fun CowPediaTheme(dark: Boolean, content: @Composable () -> Unit) {
     MaterialTheme(
-        colorScheme = if (dark) night else daylight,
+        colorScheme = cowPediaColors(dark),
         typography = typography,
         content = content
     )

@@ -14,6 +14,8 @@ import java.security.MessageDigest
 import java.util.concurrent.TimeUnit
 import javax.net.ssl.HttpsURLConnection
 import kotlinx.coroutines.channels.awaitClose
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.withContext
 import kotlinx.coroutines.flow.callbackFlow
 import kotlinx.coroutines.flow.distinctUntilChanged
 import org.cowpedia.app.ReleaseWorker
@@ -93,19 +95,20 @@ internal object ReleaseUpdates {
             identity.isNotEmpty() && signers(candidate) == identity
     }
 
-    // Both the periodic and on-open workers can be due at once.
-    @Synchronized
-    @Suppress("DEPRECATION")
-    fun check(c: Context) {
-        val prefs = prefs(c)
-        val installed = installedVersion(c)
-        val dir = File(c.filesDir, "updates")
-        val previous = prefs.getInt(ready, 0)
-        if (previous > 0 && previous <= installed) {
-            prefs.edit().remove(ready).apply()
-            apk(c, previous).delete()
+    data class UpdateAvailability(val installed: Long, val published: Int) {
+        val newer get() = published > installed
+    }
+
+    suspend fun availability(context: Context): UpdateAvailability = withContext(Dispatchers.IO) {
+        val release = readManifest()
+        UpdateAvailability(installedVersion(context), release.first)
+    }
+
+    private fun readManifest(): Pair<Int, String> {
+        val metadata = connection("$latest/update.json").apply {
+            connectTimeout = 7000
+            readTimeout = 7000
         }
-        val metadata = connection("$latest/update.json")
         val release = try {
             metadata.inputStream.bufferedReader().use { reader ->
                 val json = StringBuilder()
@@ -122,6 +125,22 @@ internal object ReleaseUpdates {
         val code = release.getInt("versionCode")
         val hash = release.getString("sha256")
         require(code > 0 && hash.matches(Regex("[0-9a-f]{64}")))
+        return code to hash
+    }
+
+    // Both the periodic and on-open workers can be due at once.
+    @Synchronized
+    @Suppress("DEPRECATION")
+    fun check(c: Context) {
+        val prefs = prefs(c)
+        val installed = installedVersion(c)
+        val dir = File(c.filesDir, "updates")
+        val previous = prefs.getInt(ready, 0)
+        if (previous > 0 && previous <= installed) {
+            prefs.edit().remove(ready).apply()
+            apk(c, previous).delete()
+        }
+        val (code, hash) = readManifest()
         if (code > installed && code >= previous && !(previous == code && apk(c, code).isFile)) {
             require(dir.isDirectory || dir.mkdirs())
             val tmp = File.createTempFile("download-", ".apk", dir)

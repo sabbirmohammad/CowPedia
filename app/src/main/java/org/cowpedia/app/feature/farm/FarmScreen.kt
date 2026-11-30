@@ -2,6 +2,10 @@ package org.cowpedia.app.feature.farm
 
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.lazy.LazyListScope
+import androidx.compose.foundation.selection.selectable
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.semantics.Role
 import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.RoundedCornerShape
@@ -21,29 +25,36 @@ import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import java.text.DateFormat
 import java.util.Date
 import org.cowpedia.app.R
+import org.cowpedia.app.data.farm.CattleProfile
 import org.cowpedia.app.data.farm.FarmRecord
 import org.cowpedia.app.data.farm.RecordRules
 import org.cowpedia.app.ui.InfoPanel
+import org.cowpedia.app.ui.ActionCard
 
 @Composable
-internal fun FarmRecords(model: FarmViewModel) {
+internal fun FarmRecords(model: FarmViewModel, openCattle: () -> Unit, openFarmTools: () -> Unit) {
     var query by rememberSaveable { mutableStateOf("") }
     val state by model.uiState.collectAsStateWithLifecycle()
     val (records, animal, note, selectedId) = state
+    val cattle by model.cattle.collectAsStateWithLifecycle()
+    val byId = cattle.associateBy { it.id }
+    val draftPhoto by model.draftPhoto.collectAsStateWithLifecycle()
+    val photoLoading by model.photoLoading.collectAsStateWithLifecycle()
+    val photoFailed by model.photoFailed.collectAsStateWithLifecycle()
     val saving = state.saving
     val failed = state.failed
-    val locale = LocalConfiguration.current.locales[0]
-    val dateFormat = remember(locale) { DateFormat.getDateTimeInstance(DateFormat.MEDIUM, DateFormat.SHORT, locale) }
+    val dateFormat = rememberFarmDateFormat()
+    val term = query.trim()
     val matches = records.filter {
-        val term = query.trim()
-        it.animal.contains(term, ignoreCase = true) || it.note.contains(term, ignoreCase = true)
+        val profile = byId[it.cattleId]
+        it.animal.contains(term, ignoreCase = true) || it.note.contains(term, ignoreCase = true) ||
+            profile?.name?.contains(term, ignoreCase = true) == true ||
+            profile?.tag?.contains(term, ignoreCase = true) == true
     }
     val selected = records.firstOrNull { it.id == selectedId }
-    LazyColumn(
-        modifier = Modifier.fillMaxSize().imePadding(),
-        contentPadding = PaddingValues(start = 20.dp, end = 20.dp, top = 12.dp, bottom = 24.dp),
-        verticalArrangement = Arrangement.spacedBy(14.dp)
-    ) {
+    FarmList {
+        item { ActionCard(R.string.cattle_profiles, R.string.cattle_profiles_description, R.drawable.journal, onClick = openCattle) }
+        item { ActionCard(R.string.farm_tools, R.string.farm_tools_description, R.drawable.pulse, onClick = openFarmTools) }
         item { Text(stringResource(R.string.new_observation), style = MaterialTheme.typography.titleLarge) }
         item {
             OutlinedTextField(animal, model::animal, Modifier.fillMaxWidth(), singleLine = true,
@@ -53,9 +64,11 @@ internal fun FarmRecords(model: FarmViewModel) {
             OutlinedTextField(note, model::note, Modifier.fillMaxWidth(), minLines = 3,
                 shape = RoundedCornerShape(16.dp), enabled = !saving, label = { Text(stringResource(R.string.note)) })
         }
+        item { PhotoAttachment(draftPhoto, photo = model::photo, reading = photoLoading, failed = photoFailed,
+            enabled = !saving, select = model::choosePhoto, remove = model::removePhoto) }
         item {
             Button(model::save, Modifier.fillMaxWidth().heightIn(min = 48.dp),
-                enabled = !saving && RecordRules.valid(animal, note)) {
+                enabled = !saving && !photoLoading && RecordRules.valid(animal, note)) {
                 Text(stringResource(if (saving) R.string.saving_record else R.string.save))
             }
         }
@@ -83,7 +96,7 @@ internal fun FarmRecords(model: FarmViewModel) {
             }, modifier = Modifier.fillMaxWidth(), shape = RoundedCornerShape(18.dp),
                 colors = CardDefaults.elevatedCardColors(containerColor = MaterialTheme.colorScheme.surfaceContainerLowest)) {
                 Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
-                    Text(record.animal, style = MaterialTheme.typography.titleMedium)
+                    Text(byId[record.cattleId]?.title ?: record.animal, style = MaterialTheme.typography.titleMedium)
                     Text(record.note, maxLines = 2, overflow = TextOverflow.Ellipsis)
                     Text(dateFormat.format(Date(record.createdAt)), style = MaterialTheme.typography.labelMedium)
                 }
@@ -91,7 +104,7 @@ internal fun FarmRecords(model: FarmViewModel) {
         }
     }
     if (selected != null) key(selected.id) {
-        RecordDetails(selected, model, saving, failed) {
+        RecordDetails(selected, cattle, model, saving, failed) {
             model.select(0)
         }
     }
@@ -100,7 +113,17 @@ internal fun FarmRecords(model: FarmViewModel) {
 
 
 @Composable
-private fun RecordDetails(record: FarmRecord, model: FarmViewModel, saving: Boolean, failed: Boolean, close: () -> Unit) {
+private fun RecordDetails(
+    record: FarmRecord,
+    cattle: List<CattleProfile>,
+    model: FarmViewModel,
+    saving: Boolean,
+    failed: Boolean,
+    close: () -> Unit
+) {
+    var linking by rememberSaveable { mutableStateOf(false) }
+    var cattleChoice by rememberSaveable { mutableLongStateOf(record.cattleId ?: 0L) }
+    val linked = cattle.firstOrNull { it.id == record.cattleId }
     var editing by rememberSaveable { mutableStateOf(false) }
     var confirmingDelete by rememberSaveable { mutableStateOf(false) }
     var animal by rememberSaveable { mutableStateOf(record.animal) }
@@ -109,6 +132,7 @@ private fun RecordDetails(record: FarmRecord, model: FarmViewModel, saving: Bool
         onDismissRequest = {
             if (!saving) {
                 when {
+                    linking -> linking = false
                     confirmingDelete -> confirmingDelete = false
                     editing -> editing = false
                     else -> close()
@@ -117,6 +141,7 @@ private fun RecordDetails(record: FarmRecord, model: FarmViewModel, saving: Bool
             }
         },
         title = { Text(stringResource(when {
+            linking -> R.string.link_to_cattle
             confirmingDelete -> R.string.delete_record
             editing -> R.string.edit_record
             else -> R.string.record_details
@@ -124,9 +149,25 @@ private fun RecordDetails(record: FarmRecord, model: FarmViewModel, saving: Bool
         text = {
             Column(Modifier.verticalScroll(rememberScrollState()), verticalArrangement = Arrangement.spacedBy(12.dp)) {
                 when {
+                    linking -> {
+                        if (cattle.isEmpty()) Text(stringResource(R.string.link_cattle_empty))
+                        cattle.forEach { profile ->
+                            Row(
+                                Modifier.fillMaxWidth().selectable(cattleChoice == profile.id,
+                                    enabled = !saving, role = Role.RadioButton, onClick = { cattleChoice = profile.id })
+                                    .padding(vertical = 12.dp),
+                                verticalAlignment = Alignment.CenterVertically,
+                                horizontalArrangement = Arrangement.spacedBy(10.dp)
+                            ) {
+                                RadioButton(cattleChoice == profile.id, null)
+                                Text(if (profile.name.isBlank()) profile.tag
+                                    else stringResource(R.string.cattle_name_and_tag, profile.name, profile.tag))
+                            }
+                        }
+                    }
                     confirmingDelete -> Text(stringResource(R.string.delete_confirmation, record.animal))
                     editing -> {
-                        OutlinedTextField(animal, { animal = it.take(RecordRules.animalLimit) },
+                        if (linked == null) OutlinedTextField(animal, { animal = it.take(RecordRules.animalLimit) },
                             enabled = !saving, singleLine = true, label = { Text(stringResource(R.string.animal)) })
                         OutlinedTextField(note, { note = it.take(RecordRules.noteLimit) },
                             enabled = !saving, minLines = 3, label = { Text(stringResource(R.string.note)) })
@@ -134,6 +175,13 @@ private fun RecordDetails(record: FarmRecord, model: FarmViewModel, saving: Bool
                     else -> {
                         Text(record.animal, style = MaterialTheme.typography.titleMedium)
                         Text(record.note)
+                        record.photoId?.let { StoredFarmPhoto(it, model::photo, Modifier.fillMaxWidth().heightIn(max = 220.dp)) }
+                        if (linked != null) Text(stringResource(R.string.linked_cattle, linked.title, linked.tag),
+                            style = MaterialTheme.typography.bodySmall)
+                        OutlinedButton(onClick = {
+                            cattleChoice = record.cattleId ?: 0L
+                            linking = true
+                        }) { Text(stringResource(if (linked == null) R.string.link_to_cattle else R.string.change_linked_cattle)) }
                     }
                 }
                 if (failed) Text(stringResource(R.string.record_change_error), color = MaterialTheme.colorScheme.error)
@@ -141,6 +189,10 @@ private fun RecordDetails(record: FarmRecord, model: FarmViewModel, saving: Bool
         },
         confirmButton = {
             when {
+                linking -> TextButton(
+                    onClick = { model.link(record.id, cattleChoice) },
+                    enabled = !saving && cattleChoice != record.cattleId && cattle.any { it.id == cattleChoice }
+                ) { Text(stringResource(R.string.link_observation)) }
                 confirmingDelete -> TextButton(onClick = { model.delete(record.id) }, enabled = !saving) {
                     Text(stringResource(R.string.delete_action), color = MaterialTheme.colorScheme.error)
                 }
@@ -157,20 +209,38 @@ private fun RecordDetails(record: FarmRecord, model: FarmViewModel, saving: Bool
         },
         dismissButton = {
             Row {
-                if (!editing && !confirmingDelete) TextButton(onClick = { confirmingDelete = true }) {
+                if (!linking && !editing && !confirmingDelete) TextButton(onClick = { confirmingDelete = true }) {
                     Text(stringResource(R.string.delete_action))
                 }
                 TextButton(onClick = {
                     when {
+                        linking -> linking = false
                         confirmingDelete -> confirmingDelete = false
                         editing -> editing = false
                         else -> close()
                     }
                     model.clearError()
                 }, enabled = !saving) {
-                    Text(stringResource(if (editing || confirmingDelete) R.string.cancel else R.string.close))
+                    Text(stringResource(if (linking || editing || confirmingDelete) R.string.cancel else R.string.close))
                 }
             }
         }
     )
+}
+
+
+@Composable
+internal fun FarmList(content: LazyListScope.() -> Unit) {
+    LazyColumn(
+        modifier = Modifier.fillMaxSize().imePadding(),
+        contentPadding = PaddingValues(start = 20.dp, end = 20.dp, top = 12.dp, bottom = 24.dp),
+        verticalArrangement = Arrangement.spacedBy(14.dp),
+        content = content
+    )
+}
+
+@Composable
+internal fun rememberFarmDateFormat(): DateFormat {
+    val locale = LocalConfiguration.current.locales[0]
+    return remember(locale) { DateFormat.getDateTimeInstance(DateFormat.MEDIUM, DateFormat.SHORT, locale) }
 }

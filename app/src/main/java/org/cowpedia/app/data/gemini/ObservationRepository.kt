@@ -20,7 +20,7 @@ internal fun serverEndpoint(value: String, allowLoopback: Boolean): URI? {
 }
 
 internal data class OrganizedLine(val text: String, val category: String)
-internal enum class OrganizerFailure { AUTHORIZATION, BUSY, SERVICE, NETWORK }
+internal enum class OrganizerFailure { AUTHORIZATION, BUSY, SERVICE, NETWORK, TEMPORARY }
 
 internal class OrganizerError(val failure: OrganizerFailure) : IOException()
 
@@ -49,6 +49,7 @@ internal class HttpObservationRepository : ObservationRepository {
                     200 -> Unit
                     401, 403 -> throw OrganizerError(OrganizerFailure.AUTHORIZATION)
                     429 -> throw OrganizerError(OrganizerFailure.BUSY)
+                    503, 504 -> throw OrganizerError(OrganizerFailure.TEMPORARY)
                     else -> throw OrganizerError(OrganizerFailure.SERVICE)
                 }
                 val response = connection.inputStream.bufferedReader(Charsets.UTF_8).use { reader ->

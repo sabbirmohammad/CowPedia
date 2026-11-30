@@ -12,7 +12,7 @@
   <string name="hero">গবাদিপশুর স্বাস্থ্য খাতা</string>
   <string name="herodesc">পশুর অবস্থা লিখে রাখুন এবং পশুচিকিৎসকের সঙ্গে আলোচনার প্রস্তুতি নিন।</string>
   <string name="start">লক্ষণ পর্যালোচনা করুন</string>
-  <string name="diseasedesc">রোগের নমুনা পরিচিতি দেখুন</string>
+  <string name="diseasedesc">রোগ, লক্ষণ ও তথ্যসূত্র দেখুন</string>
   <string name="meddesc">ওষুধের নমুনা পরিচিতি দেখুন</string>
   <string name="farmdesc">এই ডিভাইসে সংরক্ষিত পর্যবেক্ষণ</string>
   <string name="sample">নমুনা তথ্য</string>
@@ -52,7 +52,7 @@
     <string name="update_later">পরে</string>
     <string name="update_unavailable">আপডেটটি ইনস্টল করতে GitHub-এ CowPedia রিলিজ খুলুন।</string>
     <string name="home_tab">হোম</string>
-    <string name="library_tab">তথ্যভান্ডার</string>
+    <string name="library_tab">স্টাডি</string>
     <string name="farm_tab">খামার</string>
     <string name="clear_search">অনুসন্ধান মুছুন</string>
     <string name="next_step">যা জানাবেন</string>
@@ -75,10 +75,10 @@
     <string name="cancel">বাতিল</string>
     <string name="save_changes">পরিবর্তন সংরক্ষণ করুন</string>
     <string name="record_change_error">রেকর্ডটি পরিবর্তন করা যায়নি। আবার চেষ্টা করুন।</string>
-    <string name="appearance">চেহারা</string>
+    <string name="appearance">থিম</string>
     <string name="theme_system">ডিভাইসের সেটিং অনুসরণ করুন</string>
-    <string name="theme_light">হালকা</string>
-    <string name="theme_dark">গাঢ়</string>
+    <string name="theme_light">লাইট মোড</string>
+    <string name="theme_dark">ডার্ক মোড</string>
     <string name="gemini_title">Gemini দিয়ে সাজান</string>
     <string name="gemini_privacy_title">পাঠানোর আগে দেখে নিন</string>
     <string name="gemini_privacy">পাঠান চাপলে শুধু এই বাক্সের পর্যবেক্ষণগুলো আপনার সার্ভার ও Google Gemini-তে যাবে। নাম, পশুর ট্যাগ ও যোগাযোগের তথ্য সরিয়ে দিন। Gemini পশুচিকিৎসকের জন্য নোটগুলো সাজায়। শেয়ার করার আগে ফল দেখে নিন।</string>
@@ -98,4 +98,196 @@
     <string name="gemini_busy">পরিষেবাটি ব্যস্ত। এক মিনিট পরে আবার চেষ্টা করুন।</string>
     <string name="gemini_error">Gemini এই নোটগুলো সাজাতে পারেনি। আপনি মূল তালিকাটি কপি করতে পারবেন।</string>
     <string name="gemini_network_error">সার্ভারে সংযোগ করা যায়নি। ঠিকানা ও ইন্টারনেট সংযোগ পরীক্ষা করুন।</string>
+    <string name="language_from_device">ডিভাইসের ভাষা অনুসরণ করুন</string>
+    <string name="settings_app_section">CowPedia সম্পর্কে</string>
+    <string name="settings_data_privacy">ডেটা ও গোপনীয়তা</string>
+    <string name="settings_data_summary">ডিভাইস স্টোরেজ ও Gemini-তে তথ্য পাঠানো</string>
+    <string name="settings_release_history">রিলিজের ইতিহাস</string>
+    <string name="settings_app_version">সংস্করণ %1$s</string>
+    <string name="settings_open_failed">রিলিজের ইতিহাস খোলা যায়নি।</string>
+    <string name="settings_optional_gemini">Gemini-তে তথ্য পাঠানো</string>
+    <string name="settings_gemini_explanation">Gemini দিয়ে সাজান বিভাগে দেখে পাঠানো পর্যবেক্ষণগুলোই নির্ধারিত সার্ভার ও Google Gemini-তে যায়। লক্ষণের তালিকা ও খামারের রেকর্ড অফলাইনেও ব্যবহার করা যায়।</string>
+    <string name="cattle_profiles">গরুর প্রোফাইলসমূহ</string>
+    <string name="cattle_profiles_description">গরু খুঁজুন ও তার পর্যবেক্ষণের ইতিহাস দেখুন</string>
+    <string name="cattle_profile">গরুর প্রোফাইল</string>
+    <string name="add_cattle">গরু যোগ করুন</string>
+    <string name="cattle_tag">কানের ট্যাগ বা খামারের আইডি</string>
+    <string name="cattle_name_optional">নাম (ঐচ্ছিক)</string>
+    <string name="cattle_tag_value">ট্যাগ %1$s</string>
+    <string name="cattle_name_and_tag">%1$s · %2$s</string>
+    <string name="cattle_empty">একটি গরুর সব পর্যবেক্ষণ এক জায়গায় রাখতে তার প্রোফাইল যোগ করুন।</string>
+    <string name="search_cattle">নাম বা ট্যাগ দিয়ে খুঁজুন</string>
+    <string name="no_cattle_found">আপনার অনুসন্ধানের সঙ্গে কোনো গরুর প্রোফাইল মেলেনি।</string>
+    <string name="save_cattle">প্রোফাইল সংরক্ষণ করুন</string>
+    <string name="cattle_duplicate">এই ট্যাগ দিয়ে একটি প্রোফাইল আছে। অন্য ট্যাগ ব্যবহার করুন।</string>
+    <string name="cattle_save_failed">প্রোফাইলটি সংরক্ষণ করা যায়নি। আবার চেষ্টা করুন।</string>
+    <string name="cattle_timeline">পর্যবেক্ষণের ইতিহাস</string>
+    <string name="link_to_cattle">গরুর প্রোফাইলে যুক্ত করুন</string>
+    <string name="change_linked_cattle">যুক্ত প্রোফাইল বদলান</string>
+    <string name="link_cattle_empty">আগে খামার → গরুর প্রোফাইলসমূহ থেকে একটি প্রোফাইল তৈরি করুন।</string>
+    <string name="link_observation">পর্যবেক্ষণ যুক্ত করুন</string>
+    <string name="linked_cattle">%1$s-এর প্রোফাইলে যুক্ত (ট্যাগ %2$s)</string>
+    <string name="add_farm_event">খামারের তথ্য যোগ করুন</string>
+    <string name="add_farm_photo">ছবি যোগ করুন</string>
+    <string name="add_farm_reminder">রিমাইন্ডার দিন</string>
+    <string name="archive_cattle">প্রোফাইল আর্কাইভ করুন</string>
+    <string name="archive_cattle_message">প্রোফাইলটি আর্কাইভে যাবে। আগের পর্যবেক্ষণ ও রেকর্ড দেখা যাবে। বাকি রিমাইন্ডার সাময়িকভাবে বন্ধ থাকবে।</string>
+    <string name="archive_empty">আর্কাইভে কোনো প্রোফাইল নেই।</string>
+    <string name="archived_description">প্রোফাইলটি আর্কাইভে আছে। নতুন রেকর্ড বা রিমাইন্ডার যোগ করতে ফিরিয়ে আনুন।</string>
+    <string name="birth_date">জন্মতারিখ (ঐচ্ছিক)</string>
+    <string name="birth_date_value">জন্ম %1$s</string>
+    <string name="cattle_active">সক্রিয়</string>
+    <string name="cattle_archived">আর্কাইভে</string>
+    <string name="change_farm_photo">ছবি বদলান</string>
+    <string name="choose_farm_date">তারিখ বাছুন</string>
+    <string name="choose_farm_time">সময় বাছুন</string>
+    <string name="choose_future_time">সামনের কোনো সময় বেছে নিন।</string>
+    <string name="clear_farm_date">তারিখ মুছুন</string>
+    <string name="complete_reminder">কাজ শেষ হিসেবে চিহ্নিত করুন</string>
+    <string name="dial_vet">ফোনের ডায়ালার খুলুন</string>
+    <string name="edit_cattle">প্রোফাইল সম্পাদনা</string>
+    <string name="enable_farm_notifications">নোটিফিকেশন চালু করুন</string>
+    <string name="event_note">নোট (ঐচ্ছিক)</string>
+    <string name="export_farm_backup">ব্যাকআপ ফাইল সংরক্ষণ করুন</string>
+    <string name="farm_amount_kg">%1$s কেজি</string>
+    <string name="farm_amount_l">%1$s লিটার</string>
+    <string name="farm_backup">ব্যাকআপ</string>
+    <string name="farm_backup_contents">প্রোফাইল, পর্যবেক্ষণ, রিমাইন্ডার, খামারের রেকর্ড, ছবি ও ভেটের যোগাযোগ একটি ব্যাকআপ ফাইলে রাখুন। নতুন ফোন থেকেও পাওয়া যাবে এমন জায়গায় ফাইলটি রাখুন।</string>
+    <string name="farm_backup_counts">প্রোফাইল: %1$d\nপর্যবেক্ষণ: %2$d\nখামারের রেকর্ড ও রিমাইন্ডার: %3$d\nছবি: %4$d</string>
+    <string name="farm_backup_failed">ব্যাকআপ পড়া বা সংরক্ষণ করা যায়নি। ৩২ মেগাবাইটের কম একটি সঠিক CowPedia ব্যাকআপ ফাইল বেছে আবার চেষ্টা করুন।</string>
+    <string name="farm_backup_replace_warning">রিস্টোর করলে এই ডিভাইসের বর্তমান খামারের তথ্য বদলে যাবে। সেগুলো রাখতে চাইলে আগে ব্যাকআপ নিন।</string>
+    <string name="farm_backup_restored">খামারের তথ্য ফেরত এসেছে।</string>
+    <string name="farm_backup_saved">ব্যাকআপ ফাইল সংরক্ষণ হয়েছে।</string>
+    <string name="farm_breeding">প্রজনন</string>
+    <string name="farm_calving">বাচ্চা হওয়া</string>
+    <string name="farm_event_history">খামারের তথ্যের ইতিহাস</string>
+    <string name="farm_kg">ওজন (কেজি)</string>
+    <string name="farm_litres">দুধ (লিটার)</string>
+    <string name="farm_milk">দুধের পরিমাণ</string>
+    <string name="farm_operation_failed">কাজটি করা যায়নি। আবার চেষ্টা করুন।</string>
+    <string name="farm_photo">খামারের ছবি</string>
+    <string name="farm_photo_error">ছবিটি খোলা যায়নি। অন্য ছবি বেছে নিন।</string>
+    <string name="farm_reminders">রিমাইন্ডার</string>
+    <string name="farm_report_contents">PDF-এ এই প্রোফাইল, সর্বোচ্চ আটটি সাম্প্রতিক পর্যবেক্ষণ ও সেগুলোর ছবি থাকবে। পশুচিকিৎসককে পাঠানোর আগে তথ্য দেখে নিন।</string>
+    <string name="farm_tools">খামারের সরঞ্জাম</string>
+    <string name="farm_tools_description">রিমাইন্ডার, ভেটের যোগাযোগ ও ব্যাকআপ দেখুন</string>
+    <string name="farm_vet">ভেট</string>
+    <string name="farm_vet_contact">পশুচিকিৎসকের যোগাযোগ</string>
+    <string name="farm_vet_phone">ফোন নম্বর</string>
+    <string name="farm_vet_report">পশুচিকিৎসকের ভিজিট রিপোর্ট</string>
+    <string name="farm_weight">ওজন</string>
+    <string name="preview_farm_backup">ব্যাকআপ দেখে নিন</string>
+    <string name="reminder_done">সম্পন্ন</string>
+    <string name="reminder_overdue">সময় পেরিয়েছে</string>
+    <string name="reminder_task_name">কাজের নাম, যেমন ভেটের ফলোআপ</string>
+    <string name="reminder_upcoming">আসন্ন</string>
+    <string name="reminders_empty">রিমাইন্ডার দিতে একটি গরুর প্রোফাইল খুলুন।</string>
+    <string name="reminders_today">আজকের বা সময় পেরোনো কাজ: %1$d</string>
+    <string name="remove_farm_photo">ছবি সরান</string>
+    <string name="replace_farm_data">খামারের তথ্য বদলান</string>
+    <string name="restore_cattle">প্রোফাইল ফিরিয়ে আনুন</string>
+    <string name="restore_cattle_message">প্রোফাইলটি সক্রিয় গরুর তালিকায় ফিরিয়ে আনুন।</string>
+    <string name="restore_farm_backup">রিস্টোর করতে ব্যাকআপ খুলুন</string>
+    <string name="save_vet">যোগাযোগ সংরক্ষণ করুন</string>
+    <string name="share_farm_report">PDF রিপোর্ট শেয়ার করুন</string>
+    <string name="gemini_setup_needed">CowPedia পরিচালকের দেওয়া HTTPS ঠিকানা লিখুন।</string>
+    <string name="gemini_remember_access">এই ডিভাইসে অ্যাক্সেস কোড মনে রাখুন</string>
+    <string name="gemini_forget_access">সংরক্ষিত কোড মুছুন</string>
+    <string name="gemini_remember_failed">নোটগুলো সাজানো হয়েছে। এই ডিভাইসে অ্যাক্সেস কোড সংরক্ষণ করা যায়নি।</string>
+    <string name="gemini_temporary_error">Gemini সাময়িকভাবে সাড়া দিচ্ছে না। আপনার নোট এখানে আছে। আবার চেষ্টা করতে পাঠান চাপুন।</string>
+    <string name="farm_report_preview">রিপোর্ট দেখে নিন</string>
+    <string name="farm_report_page">পৃষ্ঠা %1$d / %2$d</string>
+    <string name="farm_report_previous">আগের পৃষ্ঠা</string>
+    <string name="farm_report_next">পরের পৃষ্ঠা</string>
+    <string name="farm_report_preview_failed">রিপোর্ট খোলা যায়নি। প্রিভিউ বন্ধ করে আবার তৈরি করুন।</string>
+    <string name="farm_report_share_failed">শেয়ার করার মেনু খোলা যায়নি।</string>
+    <string name="farm_report_zoom">বড় করে দেখুন</string>
+    <string name="farm_report_fit">পুরো পৃষ্ঠা</string>
+    <string name="study_mastitis">গরুর মাস্টাইটিস</string>
+    <string name="study_mastitis_photo">বাচ্চা হওয়ার পর গরুর ওলান লাল হওয়ার একটি ঐতিহাসিক CDC ছবি। শুধু ছবি থেকে কারণ নির্ধারণ করা যায় না।</string>
+    <string name="study_signs">লক্ষণসমূহ</string>
+    <string name="study_medicine_doses">ওষুধ ও ডোজ</string>
+    <string name="study_dose_status">এই বিষয়ে CowPedia বইয়ের ডোজ এখনো যোগ হয়নি। পশুচিকিৎসক ও অনুমোদিত পণ্যের লেবেল থেকে ওষুধ, ঘনত্ব, ডোজ, প্রয়োগপথ এবং দুধ বা মাংস ব্যবহারের বিরতিকাল নিশ্চিত করুন।</string>
+    <string name="study_no_photo">এই বিষয়ে ব্যবহারের অনুমতিসহ ক্লিনিক্যাল ছবি এখনো যোগ হয়নি।</string>
+    <string name="study_sources">তথ্যসূত্র</string>
+    <string name="study_link_failed">উৎসের লিংক খোলা যায়নি।</string>
+    <string name="settings_check_update">আপডেট চেক করুন</string>
+    <string name="settings_update_new">GitHub বিল্ড %1$d পাওয়া যাচ্ছে। দেখতে রিলিজের ইতিহাস খুলুন।</string>
+    <string name="settings_update_current">সর্বশেষ সংস্করণ আছে। GitHub বিল্ড %1$d।</string>
+    <string name="settings_update_failed">GitHub-এ আপডেট চেক করা যায়নি। সংযোগ দেখে আবার চেষ্টা করুন।</string>
+    <string name="settings_release_summary">GitHub-এ প্রকাশিত সংস্করণ দেখুন</string>
+    <string name="farm_groups">খামারসমূহ</string>
+    <string name="add_farm">খামার যোগ করুন</string>
+    <string name="farm_name">খামারের নাম</string>
+    <string name="save_farm">খামার সংরক্ষণ করুন</string>
+    <string name="farm_duplicate">এই নামে একটি খামার আছে।</string>
+    <string name="farm_all">সব খামার</string>
+    <string name="farm_unassigned">খামার নির্ধারিত নয়</string>
+    <string name="farm_selector">খামার: %1$s</string>
+    <string name="farm_empty_cattle">এই খামারে এখনো সক্রিয় গরুর প্রোফাইল নেই।</string>
+    <string name="smart_suggestions">নোটের জন্য স্মার্ট সাজেশন</string>
+    <string name="suggest_onset">কখন প্রথম পরিবর্তনটি দেখেছেন এবং তা কমছে না বাড়ছে, লিখুন।</string>
+    <string name="suggest_eating">পশুটি কী খেল বা কতটা পানি খেল এবং সম্প্রতি খাবার বদলেছে কি না, লিখুন।</string>
+    <string name="suggest_movement">কোন চলাফেরায় পরিবর্তন দেখেছেন এবং দাঁড়ানো বা হাঁটার সময় তা বোঝা যায় কি না, লিখুন।</string>
+    <string name="suggest_behavior">পশুটির স্বাভাবিক আচরণের সঙ্গে কী পার্থক্য এবং কখন তা দেখা যায়, লিখুন।</string>
+    <string name="lesson_edition">CowPedia ব্যক্তিগত অধ্যয়ন সংস্করণ</string>
+    <string name="lesson_title">রোগভিত্তিক পাঠ</string>
+    <string name="lesson_counts">পাঠ তৈরি হয়েছে %1$dটি · সূচিতে %2$dটি</string>
+    <string name="lesson_ready">পাঠ</string>
+    <string name="lesson_catalog">পুরো সূচি</string>
+    <string name="lesson_saved">সংরক্ষিত</string>
+    <string name="lesson_search">রোগ, লক্ষণ বা CAT কোড খুঁজুন</string>
+    <string name="lesson_all_chapters">সব অধ্যায়</string>
+    <string name="lesson_index_only">সূচির অন্তর্ভুক্ত</string>
+    <string name="lesson_pending_body">এই রোগের ইন্টারেক্টিভ পাঠ তৈরির কাজ বাকি। নিচে মূল সংস্করণের পৃষ্ঠা ও তথ্যসূত্র রয়েছে।</string>
+    <string name="lesson_empty_saved">আপনার সংরক্ষিত পাঠ এখানে দেখা যাবে।</string>
+    <string name="lesson_load_failed">স্টাডি সূচি খোলা যায়নি।</string>
+    <string name="lesson_save">পরে পড়তে রাখুন</string>
+    <string name="lesson_unsave">সংরক্ষণ থেকে সরান</string>
+    <string name="lesson_care">চিকিৎসা</string>
+    <string name="lesson_visuals">চিত্র</string>
+    <string name="lesson_clinical_status">২০২৬ সংস্করণ থেকে পাঠ তৈরি হয়েছে। স্বাধীন ক্লিনিক্যাল পর্যালোচনা বাকি।</string>
+    <string name="lesson_dose_status">ডোজ যাচাই বাকি</string>
+    <string name="lesson_show_takeaway">মনে রাখার বিষয় দেখুন</string>
+    <string name="lesson_hide_takeaway">মনে রাখার বিষয় লুকান</string>
+    <string name="lesson_takeaway">মনে রাখার বিষয়</string>
+    <string name="lesson_observation">একই লক্ষণ একাধিক রোগে দেখা যেতে পারে। পশুচিকিৎসক পশুর ইতিহাসের সঙ্গে লক্ষণ মিলিয়ে মূল্যায়ন করেন।</string>
+    <string name="lesson_source_pages">২০২৬ সংস্করণ · প্রোফাইল পৃষ্ঠা %1$s · চিকিৎসার নোট পৃষ্ঠা %2$d</string>
+    <string name="lesson_art_page">বইয়ের শিক্ষামূলক চিত্র · পৃষ্ঠা %1$d</string>
+    <string name="lesson_art_17">চিত্রে মুখ, ক্ষুর ও বাটে ক্ষত দেখা যেতে পারে এমন স্থান নম্বর দিয়ে দেখানো হয়েছে।</string>
+    <string name="lesson_art_20">চিত্রে ত্বকের গুটি এবং শরীর ও পায়ে গুটি দেখা যেতে পারে এমন স্থান নম্বর দিয়ে দেখানো হয়েছে।</string>
+    <string name="lesson_art_23">চিত্রে আচরণের পরিবর্তন, অতিরিক্ত লালা ও টলমল হাঁটা দেখানো হয়েছে।</string>
+    <string name="lesson_art_44">চিত্রে হঠাৎ মৃত্যু, মৃতদেহ থেকে দূরে থাকা ও প্রাণিসম্পদ কর্তৃপক্ষকে জানানোর বিষয় দেখানো হয়েছে।</string>
+    <string name="lesson_art_46">চিত্রে গলা ও বুকের সামনের ফোলা এবং মুখে লালা দেখানো হয়েছে।</string>
+    <string name="lesson_art_48">চিত্রে বড় পেশির ফোলা ও আক্রান্ত পা দেখানো হয়েছে।</string>
+    <string name="lesson_art_192">পানিশূন্যতা পর্যবেক্ষণে চোখ ও ত্বকের ভাঁজের সম্ভাব্য পরিবর্তন চিত্রে তুলনা করা হয়েছে।</string>
+    <string name="lesson_art_198">চিত্রে দাঁড়াতে অক্ষম গাভীর কান ও শোয়ার ভঙ্গি দেখানো হয়েছে।</string>
+    <string name="lesson_no_ready">প্রস্তুত পাঠে মেলেনি। পুরো সূচিতে মিল আছে।</string>
+    <string name="lesson_show_index">পুরো সূচিতে মিল দেখুন</string>
+    <string-array name="lesson_chapters">
+        <item>ভাইরাসজনিত রোগ</item>
+        <item>ব্যাকটেরিয়াজনিত রোগ</item>
+        <item>ছত্রাকজনিত রোগ</item>
+        <item>দেহের ভেতরের পরজীবী</item>
+        <item>বাহ্যিক পরজীবী</item>
+        <item>রক্তের পরজীবী</item>
+        <item>পরিপাকতন্ত্র</item>
+        <item>শ্বাসতন্ত্র</item>
+        <item>ওলান ও বাট</item>
+        <item>প্রজনন</item>
+        <item>প্রসব ও প্রসূতি</item>
+        <item>বাছুরের স্বাস্থ্য</item>
+        <item>বিপাকজনিত সমস্যা</item>
+        <item>পুষ্টি ও ঘাটতি</item>
+        <item>ত্বকের সমস্যা</item>
+        <item>ক্ষুর ও পা</item>
+        <item>চোখ, কান ও মুখ</item>
+        <item>স্নায়ুতন্ত্র</item>
+        <item>বিষক্রিয়া</item>
+        <item>গরম ও ঠান্ডাজনিত সমস্যা</item>
+        <item>আঘাত ও জরুরি অবস্থা</item>
+        <item>মূত্রতন্ত্র</item>
+    </string-array>
+    <string name="ringworm_photo">দাদ আক্রান্ত বাছুর। আলোকচিত্রী Uberprutser। অ্যাপের জন্য ছবির আকার কমানো হয়েছে।</string>
+    <string name="related_study">পর্যবেক্ষণের সঙ্গে সম্পর্কিত অধ্যায়</string>
 </resources>

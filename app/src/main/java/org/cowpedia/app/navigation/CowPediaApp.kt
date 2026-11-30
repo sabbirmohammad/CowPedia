@@ -19,23 +19,30 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.ViewModelProvider
+import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.lifecycle.viewmodel.compose.viewModel
 import androidx.navigation.compose.*
+import androidx.navigation.NavType
+import androidx.navigation.navArgument
 import org.cowpedia.app.R
 import org.cowpedia.app.data.settings.Appearance
+import org.cowpedia.app.feature.farm.CattleRoster
+import org.cowpedia.app.feature.farm.CattleTimeline
 import org.cowpedia.app.feature.farm.FarmRecords
+import org.cowpedia.app.feature.farm.FarmTools
 import org.cowpedia.app.feature.farm.FarmViewModel
 import org.cowpedia.app.feature.home.Dashboard
 import org.cowpedia.app.feature.library.Library
+import org.cowpedia.app.feature.library.StudyScreen
 import org.cowpedia.app.feature.settings.Settings
 import org.cowpedia.app.feature.triage.Triage
 import org.cowpedia.app.ui.ActionCard
-import org.cowpedia.app.ui.Page
 
 private val titles = mapOf(
-    "home" to R.string.home, "library" to R.string.guide, "disease" to R.string.disease,
-    "medicine" to R.string.medicine, "triage" to R.string.triage,
-    "farm" to R.string.farm, "settings" to R.string.settings
+    "home" to R.string.home, "library" to R.string.library_tab, "disease" to R.string.disease,
+    "medicine" to R.string.medicine, "triage" to R.string.triage, "reading/{chapter}" to R.string.library_tab,
+    "farm" to R.string.farm, "settings" to R.string.settings,
+    "cattle" to R.string.cattle_profiles, "cattle/{cattleId}" to R.string.cattle_profile, "farmTools" to R.string.farm_tools
 )
 private val destinations = listOf("home" to R.string.home_tab, "library" to R.string.library_tab, "farm" to R.string.farm_tab)
 
@@ -45,8 +52,9 @@ internal fun CowPediaApp(
     farm: FarmViewModel,
     viewModels: ViewModelProvider.Factory,
     appearance: Appearance,
+    language: String?,
     changeAppearance: (Appearance) -> Unit,
-    changeLanguage: (String) -> Unit
+    changeLanguage: (String?) -> Unit
 ) {
     val back = LocalOnBackPressedDispatcherOwner.current?.onBackPressedDispatcher
     val nav = rememberNavController()
@@ -114,20 +122,30 @@ internal fun CowPediaApp(
         Box(Modifier.fillMaxSize().padding(padding), contentAlignment = Alignment.TopCenter) {
             NavHost(nav, "home", Modifier.widthIn(max = 720.dp).fillMaxSize()) {
                 composable("home") {
-                    Dashboard(openTriage = { open("triage") }, openFarm = { open("farm") }) {
+                    val due by farm.dueReminders.collectAsStateWithLifecycle()
+                    Dashboard(openTriage = { open("triage") }, openFarm = { open("farm") },
+                        openFarmTools = { open("farmTools") }, dueReminders = due) {
                         ReferenceCards(open)
                     }
                 }
-                composable("library") {
-                    Page {
-                        ReferenceCards(open)
-                    }
-                }
-                composable("disease") { Library(true) }
+                composable("library") { StudyScreen { open("medicine") } }
+                composable("disease") { StudyScreen() }
                 composable("medicine") { Library(false) }
-                composable("triage") { Triage(viewModel(factory = viewModels)) }
-                composable("farm") { FarmRecords(farm) }
-                composable("settings") { Settings(appearance, changeAppearance, changeLanguage) }
+                composable("triage") { Triage(viewModel(factory = viewModels)) { chapter -> open("reading/$chapter") } }
+                composable("reading/{chapter}", arguments = listOf(navArgument("chapter") { type = NavType.IntType })) {
+                    StudyScreen(initialChapter = it.arguments?.getInt("chapter") ?: 0)
+                }
+                composable("farm") {
+                    FarmRecords(farm, openCattle = { open("cattle") }, openFarmTools = { open("farmTools") })
+                }
+                composable("farmTools") { Column(Modifier.fillMaxSize()) { FarmTools(viewModel(factory = viewModels)) } }
+                composable("cattle") {
+                    CattleRoster(viewModel(factory = viewModels)) { id -> open("cattle/$id") }
+                }
+                composable("cattle/{cattleId}", arguments = listOf(navArgument("cattleId") { type = NavType.LongType })) {
+                    CattleTimeline(viewModel(factory = viewModels))
+                }
+                composable("settings") { Settings(viewModel(factory = viewModels), appearance, language, changeAppearance, changeLanguage) }
             }
         }
     }

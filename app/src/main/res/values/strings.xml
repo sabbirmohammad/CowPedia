@@ -12,7 +12,7 @@
   <string name="hero">Cattle health journal</string>
   <string name="herodesc">Record what you see and prepare for your next veterinary visit.</string>
   <string name="start">Review symptoms</string>
-  <string name="diseasedesc">Browse sample disease profiles</string>
+  <string name="diseasedesc">Study diseases, signs and sources</string>
   <string name="meddesc">Browse sample medicine entries</string>
   <string name="farmdesc">Observations saved on this device</string>
   <string name="sample">Sample content</string>
@@ -52,7 +52,7 @@
     <string name="update_later">Later</string>
     <string name="update_unavailable">Open the CowPedia GitHub release to install this update.</string>
     <string name="home_tab">Home</string>
-    <string name="library_tab">Library</string>
+    <string name="library_tab">Study</string>
     <string name="farm_tab">Farm</string>
     <string name="clear_search">Clear search</string>
     <string name="next_step">What to share</string>
@@ -98,4 +98,196 @@
     <string name="gemini_busy">The service is busy. Try again in a minute.</string>
     <string name="gemini_error">Gemini could not organize these notes. You can still copy the original checklist.</string>
     <string name="gemini_network_error">Could not reach the server. Check its address and your connection.</string>
+    <string name="language_from_device">Use device language</string>
+    <string name="settings_app_section">About CowPedia</string>
+    <string name="settings_data_privacy">Data and privacy</string>
+    <string name="settings_data_summary">Device storage and Gemini sharing</string>
+    <string name="settings_release_history">Release history</string>
+    <string name="settings_app_version">Version %1$s</string>
+    <string name="settings_open_failed">Could not open the release history.</string>
+    <string name="settings_optional_gemini">Gemini sharing</string>
+    <string name="settings_gemini_explanation">Only the observations you review and submit in Organize with Gemini are sent to the configured server and Google Gemini. You can use the checklist and farm records offline.</string>
+    <string name="cattle_profiles">Cattle profiles</string>
+    <string name="cattle_profiles_description">Find your cattle and open their observation timelines</string>
+    <string name="cattle_profile">Cattle profile</string>
+    <string name="add_cattle">Add cattle</string>
+    <string name="cattle_tag">Ear tag or farm ID</string>
+    <string name="cattle_name_optional">Name (optional)</string>
+    <string name="cattle_tag_value">Tag %1$s</string>
+    <string name="cattle_name_and_tag">%1$s · %2$s</string>
+    <string name="cattle_empty">Add your first cattle profile to keep its observations together.</string>
+    <string name="search_cattle">Search by name or tag</string>
+    <string name="no_cattle_found">No cattle match your search.</string>
+    <string name="save_cattle">Save profile</string>
+    <string name="cattle_duplicate">This tag already belongs to a profile. Use a different tag.</string>
+    <string name="cattle_save_failed">Could not save this profile. Please try again.</string>
+    <string name="cattle_timeline">Observation timeline</string>
+    <string name="link_to_cattle">Link to a cattle profile</string>
+    <string name="change_linked_cattle">Change cattle profile</string>
+    <string name="link_cattle_empty">Create a cattle profile first from Farm → Cattle profiles.</string>
+    <string name="link_observation">Link observation</string>
+    <string name="linked_cattle">Linked to %1$s (tag %2$s)</string>
+    <string name="add_farm_event">Add farm record</string>
+    <string name="add_farm_photo">Add photo</string>
+    <string name="add_farm_reminder">Set reminder</string>
+    <string name="archive_cattle">Archive profile</string>
+    <string name="archive_cattle_message">This profile moves to the archive. Its observations and records remain available. Pending reminders are paused.</string>
+    <string name="archive_empty">There are no archived profiles.</string>
+    <string name="archived_description">This profile is archived. Restore it to add new records or reminders.</string>
+    <string name="birth_date">Birth date (optional)</string>
+    <string name="birth_date_value">Born %1$s</string>
+    <string name="cattle_active">Active</string>
+    <string name="cattle_archived">Archived</string>
+    <string name="change_farm_photo">Change photo</string>
+    <string name="choose_farm_date">Choose date</string>
+    <string name="choose_farm_time">Choose time</string>
+    <string name="choose_future_time">Choose a time in the future.</string>
+    <string name="clear_farm_date">Clear date</string>
+    <string name="complete_reminder">Mark complete</string>
+    <string name="dial_vet">Open phone dialer</string>
+    <string name="edit_cattle">Edit profile</string>
+    <string name="enable_farm_notifications">Enable notifications</string>
+    <string name="event_note">Note (optional)</string>
+    <string name="export_farm_backup">Save a backup file</string>
+    <string name="farm_amount_kg">%1$s kg</string>
+    <string name="farm_amount_l">%1$s L</string>
+    <string name="farm_backup">Backup</string>
+    <string name="farm_backup_contents">Save profiles, observations, reminders, farm records, photos and your vet contact in one backup file. Keep the file somewhere you can access from a new phone.</string>
+    <string name="farm_backup_counts">Profiles: %1$d\nObservations: %2$d\nFarm records and reminders: %3$d\nPhotos: %4$d</string>
+    <string name="farm_backup_failed">Could not read or save this backup. Choose a valid CowPedia backup file under 32 MB and try again.</string>
+    <string name="farm_backup_replace_warning">Restoring replaces the existing farm data on this device. Save a backup first if you need to keep it.</string>
+    <string name="farm_backup_restored">Farm data restored.</string>
+    <string name="farm_backup_saved">Backup file saved.</string>
+    <string name="farm_breeding">Breeding</string>
+    <string name="farm_calving">Calving</string>
+    <string name="farm_event_history">Farm record history</string>
+    <string name="farm_kg">Weight in kilograms</string>
+    <string name="farm_litres">Milk in litres</string>
+    <string name="farm_milk">Milk yield</string>
+    <string name="farm_operation_failed">Could not complete this action. Please try again.</string>
+    <string name="farm_photo">Farm photo</string>
+    <string name="farm_photo_error">Could not load that photo. Choose a different image.</string>
+    <string name="farm_reminders">Reminders</string>
+    <string name="farm_report_contents">The PDF includes this profile and up to eight recent observations with their photos. Review the information before sharing it with your veterinarian.</string>
+    <string name="farm_tools">Farm tools</string>
+    <string name="farm_tools_description">See reminders, vet contact and backups</string>
+    <string name="farm_vet">Vet</string>
+    <string name="farm_vet_contact">Veterinarian contact</string>
+    <string name="farm_vet_phone">Phone number</string>
+    <string name="farm_vet_report">Veterinary visit report</string>
+    <string name="farm_weight">Weight</string>
+    <string name="preview_farm_backup">Review backup</string>
+    <string name="reminder_done">Complete</string>
+    <string name="reminder_overdue">Overdue</string>
+    <string name="reminder_task_name">Task, such as a vet follow-up</string>
+    <string name="reminder_upcoming">Upcoming</string>
+    <string name="reminders_empty">Open a cattle profile to set a reminder.</string>
+    <string name="reminders_today">Due today or overdue: %1$d</string>
+    <string name="remove_farm_photo">Remove photo</string>
+    <string name="replace_farm_data">Replace farm data</string>
+    <string name="restore_cattle">Restore profile</string>
+    <string name="restore_cattle_message">Move this profile back to your active cattle list.</string>
+    <string name="restore_farm_backup">Open backup to restore</string>
+    <string name="save_vet">Save contact</string>
+    <string name="share_farm_report">Share PDF report</string>
+    <string name="gemini_setup_needed">Enter the HTTPS address supplied by your CowPedia administrator.</string>
+    <string name="gemini_remember_access">Remember this access code on this device</string>
+    <string name="gemini_forget_access">Forget saved code</string>
+    <string name="gemini_remember_failed">The notes were organized. This device could not save the access code.</string>
+    <string name="gemini_temporary_error">Gemini is temporarily unavailable. Your notes are still here. Tap Send to try again.</string>
+    <string name="farm_report_preview">Preview report</string>
+    <string name="farm_report_page">Page %1$d of %2$d</string>
+    <string name="farm_report_previous">Previous</string>
+    <string name="farm_report_next">Next</string>
+    <string name="farm_report_preview_failed">Could not open the report. Close this preview and create it again.</string>
+    <string name="farm_report_share_failed">Could not open the sharing menu.</string>
+    <string name="farm_report_zoom">Zoom in</string>
+    <string name="farm_report_fit">Fit page</string>
+    <string name="study_mastitis">Clinical mastitis</string>
+    <string name="study_mastitis_photo">A historical CDC example of a reddened udder in a cow after calving. A photograph alone cannot identify the cause.</string>
+    <string name="study_signs">Clinical signs</string>
+    <string name="study_medicine_doses">Medicines and doses</string>
+    <string name="study_dose_status">No CowPedia book dose has been added for this topic. Confirm the medicine, product strength, dose, route and milk or meat withdrawal period with a veterinarian and the approved product label.</string>
+    <string name="study_no_photo">A source-cleared clinical photo has not been added for this topic.</string>
+    <string name="study_sources">Sources</string>
+    <string name="study_link_failed">Could not open the source link.</string>
+    <string name="settings_check_update">Check for updates</string>
+    <string name="settings_update_new">GitHub build %1$d is available. Open release history to view it.</string>
+    <string name="settings_update_current">You have the latest version. GitHub build %1$d.</string>
+    <string name="settings_update_failed">Could not check GitHub. Check your connection and try again.</string>
+    <string name="settings_release_summary">View published GitHub versions</string>
+    <string name="farm_groups">Farms</string>
+    <string name="add_farm">Add farm</string>
+    <string name="farm_name">Farm name</string>
+    <string name="save_farm">Save farm</string>
+    <string name="farm_duplicate">A farm with that name already exists.</string>
+    <string name="farm_all">All farms</string>
+    <string name="farm_unassigned">Unassigned</string>
+    <string name="farm_selector">Farm: %1$s</string>
+    <string name="farm_empty_cattle">This farm has no active cattle profiles yet.</string>
+    <string name="smart_suggestions">Smart suggestions for your notes</string>
+    <string name="suggest_onset">Add when you first noticed each change and whether it is getting better or worse.</string>
+    <string name="suggest_eating">Record what the animal actually ate or drank and whether its feed changed recently.</string>
+    <string name="suggest_movement">Record which movements changed and whether the change is visible when standing or walking.</string>
+    <string name="suggest_behavior">Describe the change compared with this animal\'s usual behaviour and when you see it.</string>
+    <string name="lesson_edition">CowPedia Personal Study Edition</string>
+    <string name="lesson_title">Interactive disease guide</string>
+    <string name="lesson_counts">Lessons: %1$d · Catalog: %2$d</string>
+    <string name="lesson_ready">Lessons</string>
+    <string name="lesson_catalog">Full index</string>
+    <string name="lesson_saved">Saved</string>
+    <string name="lesson_search">Search name, sign or CAT code</string>
+    <string name="lesson_all_chapters">All chapters</string>
+    <string name="lesson_index_only">Index entry</string>
+    <string name="lesson_pending_body">The interactive lesson is in preparation. The original edition and references are listed below.</string>
+    <string name="lesson_empty_saved">Saved lessons will appear here.</string>
+    <string name="lesson_load_failed">The study catalog could not be opened.</string>
+    <string name="lesson_save">Save for later</string>
+    <string name="lesson_unsave">Remove from saved</string>
+    <string name="lesson_care">Treatment</string>
+    <string name="lesson_visuals">Visual guide</string>
+    <string name="lesson_clinical_status">Adapted for study from the 2026 edition. Independent clinical review is pending.</string>
+    <string name="lesson_dose_status">Dose review pending</string>
+    <string name="lesson_show_takeaway">Show study takeaway</string>
+    <string name="lesson_hide_takeaway">Hide study takeaway</string>
+    <string name="lesson_takeaway">Study takeaway</string>
+    <string name="lesson_observation">Signs can overlap across diseases. A veterinarian can interpret them alongside the animal’s history.</string>
+    <string name="lesson_source_pages">2026 edition · Profile pages %1$s · Treatment reference page %2$d</string>
+    <string name="lesson_art_page">Book illustration · page %1$d</string>
+    <string name="lesson_art_17">The numbered areas show the mouth, feet and teats where lesions can be seen.</string>
+    <string name="lesson_art_20">The numbered areas show raised skin nodules and examples of affected areas on the body and legs.</string>
+    <string name="lesson_art_23">The panels illustrate changes in behavior, excess saliva and unsteady walking.</string>
+    <string name="lesson_art_44">The panels illustrate sudden death, avoiding contact with the carcass and calling the livestock authority.</string>
+    <string name="lesson_art_46">The numbered areas show the throat, front of the chest and mouth where swelling or salivation can be noticed.</string>
+    <string name="lesson_art_48">The numbered areas show examples of swelling around large muscles and an affected leg.</string>
+    <string name="lesson_art_192">The panels compare the appearance of the eye and skin fold when checking for dehydration.</string>
+    <string name="lesson_art_198">The numbered areas show the ears and posture of a cow unable to stand.</string>
+    <string name="lesson_no_ready">No completed lesson matches. The full index has matching topics.</string>
+    <string name="lesson_show_index">See full index matches</string>
+    <string-array name="lesson_chapters">
+        <item>Viral diseases</item>
+        <item>Bacterial diseases</item>
+        <item>Fungal diseases</item>
+        <item>Internal parasites</item>
+        <item>External parasites</item>
+        <item>Blood parasites</item>
+        <item>Digestive health</item>
+        <item>Respiratory health</item>
+        <item>Udder health</item>
+        <item>Reproductive health</item>
+        <item>Calving and obstetrics</item>
+        <item>Calf health</item>
+        <item>Metabolic conditions</item>
+        <item>Nutrition and deficiencies</item>
+        <item>Skin conditions</item>
+        <item>Hoof and limb health</item>
+        <item>Eye, ear and mouth</item>
+        <item>Nervous system</item>
+        <item>Poisoning</item>
+        <item>Heat and cold</item>
+        <item>Trauma and emergencies</item>
+        <item>Urinary health</item>
+    </string-array>
+    <string name="ringworm_photo">Calf with ringworm, photographed by Uberprutser. Resized for this guide.</string>
+    <string name="related_study">Related chapters for study</string>
 </resources>

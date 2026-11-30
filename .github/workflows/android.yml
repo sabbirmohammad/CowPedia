@@ -32,6 +32,8 @@ jobs:
         with:
           persist-credentials: false
       - name: Build release APK
+        env:
+          COWPEDIA_GEMINI_URL: ${{ vars.COWPEDIA_GEMINI_URL }}
         run: |
           code=$((100 + GITHUB_RUN_NUMBER))
           echo "RELEASE_CODE=$code" >> "$GITHUB_ENV"

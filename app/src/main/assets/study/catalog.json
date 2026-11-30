@@ -1,0 +1,2378 @@
+[
+  {
+    "id": 1,
+    "title": "Foot-and-mouth disease (FMD)",
+    "bn": "ক্ষুরা রোগ",
+    "page": 15,
+    "end": 17,
+    "treatment": 275,
+    "visual": 17,
+    "chapter": 1,
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Foot_and_mouth_disease_in_mouth.jpg",
+      "https://www.woah.org/en/disease/foot-and-mouth-disease/",
+      "https://www.cfsph.iastate.edu/diseaseinfo/disease-images/?disease=foot-and-mouth-disease&lang=en",
+      "https://www.msdvetmanual.com/pharmacology/inflammation/nonsteroidal-anti-inflammatory-drugs-in-animals",
+      "https://dls.gov.bd/pages/publications/standard-treatment-guidelines-stg-for-large-animal-3p50va-69929db3ac9e46926884f4f5",
+      "https://www.msdvetmanual.com/infectious-diseases/foot-and-mouth-disease/foot-and-mouth-disease-in-animals"
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Lumpy skin disease (LSD)",
+    "bn": "লামপি স্কিন রোগ গুটি",
+    "page": 18,
+    "end": 20,
+    "treatment": 275,
+    "visual": 20,
+    "chapter": 1,
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Lumpy_Skin_disease_vetsci-12-01108-g001a.png",
+      "https://www.woah.org/en/disease/lumpy-skin-disease/",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC9698944/",
+      "https://dls.gov.bd/pages/static-pages/6922de12933eb65569e1805e",
+      "https://www.msdvetmanual.com/pharmacology/inflammation/nonsteroidal-anti-inflammatory-drugs-in-animals",
+      "https://www.msdvetmanual.com/integumentary-system/pox-diseases/lumpy-skin-disease-in-cattle"
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Rabies",
+    "bn": "জলাতঙ্ক",
+    "page": 21,
+    "end": 23,
+    "treatment": 276,
+    "visual": 23,
+    "chapter": 1,
+    "sources": [
+      "https://www.msdvetmanual.com/nervous-system/rabies/rabies-in-animals",
+      "https://pubmed.ncbi.nlm.nih.gov/25101836/",
+      "https://www.who.int/news-room/fact-sheets/detail/rabies/",
+      "https://www.woah.org/en/disease/rabies/"
+    ]
+  },
+  {
+    "id": 4,
+    "title": "Bovine ephemeral fever (BEF)",
+    "bn": "তিন দিনের জ্বর",
+    "page": 24,
+    "end": 25,
+    "treatment": 276,
+    "visual": 0,
+    "chapter": 1,
+    "sources": [
+      "https://anipedia.up.ac.za/resources/bovine-ephemeral-fever/1184.html",
+      "https://www.msdvetmanual.com/generalized-conditions/bovine-ephemeral-fever/bovine-ephemeral-fever",
+      "https://researcherslinks.com/current-issues/Prevalence-and-Associated-Risk-Factors/32/1/12237/html",
+      "https://www.msdvetmanual.com/pharmacology/inflammation/nonsteroidal-anti-inflammatory-drugs-in-animals"
+    ]
+  },
+  {
+    "id": 5,
+    "title": "BVD / mucosal disease",
+    "bn": "বোভাইন ভাইরাল ডায়রিয়া",
+    "page": 26,
+    "end": 27,
+    "treatment": 277,
+    "visual": 0,
+    "chapter": 1,
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Bovine_Virus_Diarrhea_tongue_ulcers.jpg",
+      "https://www.msdvetmanual.com/infectious-diseases/bovine-viral-diarrhea/bovine-viral-diarrhea-and-mucosal-disease-complex",
+      "https://pubmed.ncbi.nlm.nih.gov/41558100/",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC12389986/",
+      "https://www.msdvetmanual.com/respiratory-system/bovine-respiratory-disease-complex/viral-infections-associated-with-bovine-respiratory-disease-complex-in-cattle"
+    ]
+  },
+  {
+    "id": 6,
+    "title": "Infectious bovine rhinotracheitis (IBR)",
+    "bn": "",
+    "page": 28,
+    "end": 29,
+    "treatment": 277,
+    "visual": 0,
+    "chapter": 1,
+    "sources": [
+      "https://www.msdvetmanual.com/multimedia/image/infectious-bovine-rhinotracheitis-conjunctivitis-cow",
+      "https://www.msdvetmanual.com/respiratory-system/bovine-respiratory-disease-complex/viral-infections-associated-with-bovine-respiratory-disease-complex-in-cattle?mredirectid=1755",
+      "https://www.woah.org/en/disease/infectious-bovine-rhinotracheitis-infectious-pustular-vulvovaginitis/",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC12389986/",
+      "https://www.msdvetmanual.com/respiratory-system/bovine-respiratory-disease-complex/viral-infections-associated-with-bovine-respiratory-disease-complex-in-cattle",
+      "https://www.msdvetmanual.com/pharmacology/inflammation/nonsteroidal-anti-inflammatory-drugs-in-animals"
+    ]
+  },
+  {
+    "id": 7,
+    "title": "Bovine papillomatosis",
+    "bn": "আঁচিল",
+    "page": 30,
+    "end": 31,
+    "treatment": 278,
+    "visual": 0,
+    "chapter": 1,
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Bovine_warts.jpg",
+      "https://www.msdvetmanual.com/reproductive-system/udder-diseases-in-cows/overview-of-udder-diseases-in-cows",
+      "https://researcherslinks.com//current-issues/Epidemiology-Bovine-Diseases-Tangail-District-Bangladesh/33/1/5931/html",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC12300416/",
+      "https://www.msdvetmanual.com/reproductive-system/udder-diseases-in-cows/diseases-of-bovine-teats-and-skin"
+    ]
+  },
+  {
+    "id": 8,
+    "title": "Bovine respiratory syncytial virus (BRSV)",
+    "bn": "",
+    "page": 32,
+    "end": 33,
+    "treatment": 278,
+    "visual": 0,
+    "chapter": 1,
+    "sources": [
+      "https://www.msdvetmanual.com/multimedia/image/bovine-respiratory-syncytial-virus-pathological-lesions-steer",
+      "https://www.msdvetmanual.com/respiratory-system/bovine-respiratory-disease-complex/viral-infections-associated-with-bovine-respiratory-disease-complex-in-cattle",
+      "https://www.msdvetmanual.com/pharmacology/inflammation/nonsteroidal-anti-inflammatory-drugs-in-animals"
+    ]
+  },
+  {
+    "id": 9,
+    "title": "Bovine parainfluenza virus type 3 (BPIV3)",
+    "bn": "",
+    "page": 34,
+    "end": 35,
+    "treatment": 279,
+    "visual": 0,
+    "chapter": 1,
+    "sources": [
+      "https://www.msdvetmanual.com/respiratory-system/bovine-respiratory-disease-complex/viral-infections-associated-with-bovine-respiratory-disease-complex-in-cattle"
+    ]
+  },
+  {
+    "id": 10,
+    "title": "Enzootic bovine leukosis (EBL)",
+    "bn": "",
+    "page": 36,
+    "end": 37,
+    "treatment": 279,
+    "visual": 0,
+    "chapter": 1,
+    "sources": [
+      "https://www.msdvetmanual.com/generalized-conditions/bovine-leukosis/bovine-leukosis"
+    ]
+  },
+  {
+    "id": 11,
+    "title": "Malignant catarrhal fever (MCF)",
+    "bn": "",
+    "page": 38,
+    "end": 39,
+    "treatment": 280,
+    "visual": 0,
+    "chapter": 1,
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Cat%C3%A5re_mal%C3%A9n_tiesse.jpg",
+      "https://www.msdvetmanual.com/generalized-conditions/malignant-catarrhal-fever/malignant-catarrhal-fever-in-animals"
+    ]
+  },
+  {
+    "id": 12,
+    "title": "Rinderpest (eradicated)",
+    "bn": "",
+    "page": 40,
+    "end": 41,
+    "treatment": 280,
+    "visual": 0,
+    "chapter": 1,
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Rinderpest_milk_fever.jpg",
+      "https://www.woah.org/en/disease/rinderpest/",
+      "https://www.woah.org/fileadmin/Home/eng/Health_standards/tahc/current/en_chapitre_rinderpest.htm"
+    ]
+  },
+  {
+    "id": 13,
+    "title": "Anthrax",
+    "bn": "",
+    "page": 43,
+    "end": 44,
+    "treatment": 282,
+    "visual": 44,
+    "chapter": 2,
+    "sources": [
+      "https://wwwn.cdc.gov/phil/Details.aspx?pid=28208",
+      "https://www.msdvetmanual.com/infectious-diseases/anthrax/anthrax-in-animals",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC7118724/",
+      "https://www.cfsph.iastate.edu/diseaseinfo/disease-images/?disease=anthrax"
+    ]
+  },
+  {
+    "id": 14,
+    "title": "Hemorrhagic septicemia (HS)",
+    "bn": "",
+    "page": 45,
+    "end": 46,
+    "treatment": 282,
+    "visual": 46,
+    "chapter": 2,
+    "sources": [
+      "https://www.cfsph.iastate.edu/diseaseinfo/disease-images/?disease=hemorrhagic-septicemia",
+      "https://www.msdvetmanual.com/generalized-conditions/hemorrhagic-septicemia/hemorrhagic-septicemia-in-water-buffalo-and-cattle",
+      "https://pubmed.ncbi.nlm.nih.gov/25101836/"
+    ]
+  },
+  {
+    "id": 15,
+    "title": "Blackleg / Black quarter",
+    "bn": "",
+    "page": 47,
+    "end": 48,
+    "treatment": 283,
+    "visual": 48,
+    "chapter": 2,
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Tcherbon_tch%C3%A5s_fritches.jpg",
+      "https://www.msdvetmanual.com/infectious-diseases/clostridial-diseases/blackleg-in-animals",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC3843109/"
+    ]
+  },
+  {
+    "id": 16,
+    "title": "Bovine brucellosis",
+    "bn": "",
+    "page": 49,
+    "end": 49,
+    "treatment": 283,
+    "visual": 0,
+    "chapter": 2,
+    "sources": [
+      "https://wwwn.cdc.gov/phil/Details.aspx?pid=24687",
+      "https://www.msdvetmanual.com/reproductive-system/brucellosis-in-large-animals/brucellosis-in-cattle",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC7840193/",
+      "https://www.cfsph.iastate.edu/diseaseinfo/disease-images/?disease=brucella-abortus"
+    ]
+  },
+  {
+    "id": 17,
+    "title": "Bovine tuberculosis",
+    "bn": "",
+    "page": 50,
+    "end": 50,
+    "treatment": 284,
+    "visual": 0,
+    "chapter": 2,
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Bovine%3B_tuberculosis_(27763178425).jpg",
+      "https://www.msdvetmanual.com/generalized-conditions/overview-of-tuberculosis-in-animals/overview-of-tuberculosis-in-animals",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC11502424/",
+      "https://www.cfsph.iastate.edu/diseaseinfo/disease-images/?disease=bovine-tuberculosis"
+    ]
+  },
+  {
+    "id": 18,
+    "title": "Johne’s disease (paratuberculosis)",
+    "bn": "",
+    "page": 51,
+    "end": 52,
+    "treatment": 284,
+    "visual": 0,
+    "chapter": 2,
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:%E3%83%A8%E3%83%BC%E3%83%8D%E7%97%85%E7%89%9B.png"
+    ]
+  },
+  {
+    "id": 19,
+    "title": "Leptospirosis",
+    "bn": "",
+    "page": 53,
+    "end": 53,
+    "treatment": 285,
+    "visual": 0,
+    "chapter": 2,
+    "sources": [
+      "https://www.msdvetmanual.com/reproductive-system/abortion-in-large-animals/abortion-in-cattle",
+      "https://www.msdvetmanual.com/infectious-diseases/leptospirosis/leptospirosis-in-ruminants",
+      "https://psa.pastic.gov.pk/SearchArticleView.aspx?S_id=22168&articledetailId=33468"
+    ]
+  },
+  {
+    "id": 20,
+    "title": "Salmonellosis",
+    "bn": "সালমোনেলোসিস",
+    "page": 54,
+    "end": 54,
+    "treatment": 285,
+    "visual": 0,
+    "chapter": 2,
+    "sources": [
+      "https://www.msdvetmanual.com/multimedia/image/salmonella-enteritis-ileum-calf"
+    ]
+  },
+  {
+    "id": 21,
+    "title": "Listeriosis",
+    "bn": "",
+    "page": 55,
+    "end": 55,
+    "treatment": 286,
+    "visual": 0,
+    "chapter": 2,
+    "sources": []
+  },
+  {
+    "id": 22,
+    "title": "Tetanus",
+    "bn": "",
+    "page": 56,
+    "end": 57,
+    "treatment": 286,
+    "visual": 0,
+    "chapter": 2,
+    "sources": [
+      "https://www.frontiersin.org/journals/veterinary-science/articles/10.3389/fvets.2023.1142316/full"
+    ]
+  },
+  {
+    "id": 23,
+    "title": "Botulism",
+    "bn": "",
+    "page": 58,
+    "end": 59,
+    "treatment": 287,
+    "visual": 0,
+    "chapter": 2,
+    "sources": [
+      "https://www.gov.uk/government/publications/botulism-in-farmed-ruminants/botulism-in-farmed-ruminants"
+    ]
+  },
+  {
+    "id": 24,
+    "title": "Malignant edema / gas gangrene",
+    "bn": "",
+    "page": 60,
+    "end": 60,
+    "treatment": 287,
+    "visual": 0,
+    "chapter": 2,
+    "sources": []
+  },
+  {
+    "id": 25,
+    "title": "Bovine genital campylobacteriosis",
+    "bn": "",
+    "page": 61,
+    "end": 61,
+    "treatment": 288,
+    "visual": 0,
+    "chapter": 2,
+    "sources": [
+      "https://www.msdvetmanual.com/reproductive-system/abortion-in-large-animals/overview-of-abortion-in-large-animals"
+    ]
+  },
+  {
+    "id": 26,
+    "title": "Mycoplasma bovis infection",
+    "bn": "",
+    "page": 62,
+    "end": 63,
+    "treatment": 288,
+    "visual": 0,
+    "chapter": 2,
+    "sources": [
+      "https://www.msdvetmanual.com/multimedia/image/mycoplasma-bovis-lung-lesions"
+    ]
+  },
+  {
+    "id": 27,
+    "title": "Actinomycosis (lumpy jaw)",
+    "bn": "",
+    "page": 64,
+    "end": 65,
+    "treatment": 289,
+    "visual": 0,
+    "chapter": 2,
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Actinomic%C3%B4ze.jpg"
+    ]
+  },
+  {
+    "id": 28,
+    "title": "Actinobacillosis (wooden tongue)",
+    "bn": "",
+    "page": 66,
+    "end": 67,
+    "treatment": 289,
+    "visual": 0,
+    "chapter": 2,
+    "sources": [
+      "https://www.msdvetmanual.com/multimedia/image/wooden-tongue-cow"
+    ]
+  },
+  {
+    "id": 29,
+    "title": "Dermatophytosis (ringworm)",
+    "bn": "",
+    "page": 69,
+    "end": 70,
+    "treatment": 291,
+    "visual": 0,
+    "chapter": 3,
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Calf_with_ringworm_infection.JPG",
+      "https://www.msdvetmanual.com/integumentary-system/dermatophytosis/dermatophytosis-in-cattle",
+      "https://www.ebupress.com/journal/aajbb/wp-content/uploads/sites/3/2017/05/18-Short-Communication.pdf",
+      "https://wwwn.cdc.gov/phil/Details.aspx?pid=26679"
+    ]
+  },
+  {
+    "id": 30,
+    "title": "Mycotic abortion",
+    "bn": "",
+    "page": 71,
+    "end": 71,
+    "treatment": 291,
+    "visual": 0,
+    "chapter": 3,
+    "sources": [
+      "https://visgar.vetmed.ufl.edu/en_bovrep/infectious-causes/infectious-causes.html"
+    ]
+  },
+  {
+    "id": 31,
+    "title": "Mycotic rumenitis",
+    "bn": "",
+    "page": 72,
+    "end": 72,
+    "treatment": 292,
+    "visual": 0,
+    "chapter": 3,
+    "sources": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC7811793/"
+    ]
+  },
+  {
+    "id": 32,
+    "title": "Fasciolosis",
+    "bn": "",
+    "page": 74,
+    "end": 75,
+    "treatment": 294,
+    "visual": 0,
+    "chapter": 4,
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Fasciola_hepatica_egg_(10X).tif",
+      "https://www.msdvetmanual.com/digestive-system/fluke-infections-in-ruminants/fasciola-hepatica-in-ruminants"
+    ]
+  },
+  {
+    "id": 33,
+    "title": "Paramphistomosis",
+    "bn": "",
+    "page": 76,
+    "end": 76,
+    "treatment": 294,
+    "visual": 0,
+    "chapter": 4,
+    "sources": [
+      "https://www.frontiersin.org/journals/immunology/articles/10.3389/fimmu.2025.1515419/full"
+    ]
+  },
+  {
+    "id": 34,
+    "title": "Toxocara vitulorum infection",
+    "bn": "",
+    "page": 77,
+    "end": 78,
+    "treatment": 295,
+    "visual": 0,
+    "chapter": 4,
+    "sources": [
+      "https://www.msdvetmanual.com/multimedia/image/toxocara-vitulorum-adult-worms"
+    ]
+  },
+  {
+    "id": 35,
+    "title": "Gastrointestinal strongylosis",
+    "bn": "",
+    "page": 79,
+    "end": 79,
+    "treatment": 295,
+    "visual": 0,
+    "chapter": 4,
+    "sources": [
+      "https://www.msdvetmanual.com/multimedia/image/trichostrongyle-eggs"
+    ]
+  },
+  {
+    "id": 36,
+    "title": "Oesophagostomosis",
+    "bn": "",
+    "page": 80,
+    "end": 80,
+    "treatment": 296,
+    "visual": 0,
+    "chapter": 4,
+    "sources": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC12655471/"
+    ]
+  },
+  {
+    "id": 37,
+    "title": "Trichostrongylosis",
+    "bn": "",
+    "page": 81,
+    "end": 81,
+    "treatment": 296,
+    "visual": 0,
+    "chapter": 4,
+    "sources": []
+  },
+  {
+    "id": 38,
+    "title": "Monieziosis",
+    "bn": "",
+    "page": 82,
+    "end": 83,
+    "treatment": 297,
+    "visual": 0,
+    "chapter": 4,
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Parasitology_Lab_-_53061672165.jpg"
+    ]
+  },
+  {
+    "id": 39,
+    "title": "Bunostomosis",
+    "bn": "",
+    "page": 84,
+    "end": 84,
+    "treatment": 297,
+    "visual": 0,
+    "chapter": 4,
+    "sources": []
+  },
+  {
+    "id": 40,
+    "title": "Strongyloidosis",
+    "bn": "",
+    "page": 85,
+    "end": 85,
+    "treatment": 298,
+    "visual": 0,
+    "chapter": 4,
+    "sources": [
+      "https://www.vet.cornell.edu/animal-health-diagnostic-center/veterinary-resources/testing-guidelines/strongyloides-papillosus"
+    ]
+  },
+  {
+    "id": 41,
+    "title": "Schistosomosis",
+    "bn": "",
+    "page": 86,
+    "end": 86,
+    "treatment": 298,
+    "visual": 0,
+    "chapter": 4,
+    "sources": [
+      "https://www.msdvetmanual.com/multimedia/image/schistosoma-bovis-egg"
+    ]
+  },
+  {
+    "id": 42,
+    "title": "Bovine coccidiosis",
+    "bn": "",
+    "page": 87,
+    "end": 88,
+    "treatment": 299,
+    "visual": 0,
+    "chapter": 4,
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Eimeria_bovis_Fourrure.jpg",
+      "https://www.msdvetmanual.com/digestive-system/coccidiosis/coccidiosis-of-cattle",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC9122449/",
+      "https://www.skfbd.com/uploads/ahd/pdf/dKkBEG1648465343VJSrAmprol%20L%20Vet%20-%20Data%20Sheet.pdf"
+    ]
+  },
+  {
+    "id": 43,
+    "title": "Cryptosporidiosis",
+    "bn": "",
+    "page": 89,
+    "end": 90,
+    "treatment": 299,
+    "visual": 0,
+    "chapter": 4,
+    "sources": [
+      "https://www.msdvetmanual.com/multimedia/image/cryptosporidium-parvum-oocysts-fecal-smear-photomicrograph-calf"
+    ]
+  },
+  {
+    "id": 44,
+    "title": "Dictyocaulosis",
+    "bn": "",
+    "page": 91,
+    "end": 92,
+    "treatment": 300,
+    "visual": 0,
+    "chapter": 4,
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Dictyocaulus-viviparus-cattle.jpg"
+    ]
+  },
+  {
+    "id": 45,
+    "title": "Hydatidosis",
+    "bn": "",
+    "page": 93,
+    "end": 94,
+    "treatment": 300,
+    "visual": 0,
+    "chapter": 4,
+    "sources": [
+      "https://www.frontiersin.org/journals/veterinary-science/articles/10.3389/fvets.2021.750640/full"
+    ]
+  },
+  {
+    "id": 46,
+    "title": "Bovine cysticercosis",
+    "bn": "",
+    "page": 95,
+    "end": 96,
+    "treatment": 301,
+    "visual": 0,
+    "chapter": 4,
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Cysticercus_bovis.jpg"
+    ]
+  },
+  {
+    "id": 47,
+    "title": "Balantidiasis / Balantioides infection",
+    "bn": "",
+    "page": 97,
+    "end": 97,
+    "treatment": 301,
+    "visual": 0,
+    "chapter": 4,
+    "sources": []
+  },
+  {
+    "id": 48,
+    "title": "Tick infestation",
+    "bn": "আঁটুলি টিক",
+    "page": 99,
+    "end": 100,
+    "treatment": 303,
+    "visual": 0,
+    "chapter": 5,
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:CSIRO_ScienceImage_2842_Cow_infested_with_cattle_tick_Boophilus_microplusI.jpg",
+      "https://www.msdvetmanual.com/integumentary-system/ticks/tick-control",
+      "https://www.researcherslinks.com//current-issues/Updated-Investigation-on-Blood-Borne-Parasitic-Illnesses-and-Tick-Infestation-in-Daulatpur-Khulna-Bangladesh-Incidence-and-Determinants/34/1/9754"
+    ]
+  },
+  {
+    "id": 49,
+    "title": "Lice infestation / Pediculosis",
+    "bn": "উকুন",
+    "page": 101,
+    "end": 102,
+    "treatment": 303,
+    "visual": 0,
+    "chapter": 5,
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Bovicola-louse.JPG"
+    ]
+  },
+  {
+    "id": 50,
+    "title": "Mange (mite infestation)",
+    "bn": "খোসপাঁচড়া",
+    "page": 103,
+    "end": 104,
+    "treatment": 304,
+    "visual": 0,
+    "chapter": 5,
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Demodecosis-cattle.jpg"
+    ]
+  },
+  {
+    "id": 51,
+    "title": "Myiasis",
+    "bn": "",
+    "page": 105,
+    "end": 106,
+    "treatment": 304,
+    "visual": 0,
+    "chapter": 5,
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Dermatobia-hominis-infestation-cattle-2.jpg"
+    ]
+  },
+  {
+    "id": 52,
+    "title": "Biting-fly infestation",
+    "bn": "",
+    "page": 107,
+    "end": 107,
+    "treatment": 305,
+    "visual": 0,
+    "chapter": 5,
+    "sources": [
+      "https://beef.unl.edu/stable-flies-pastured-cattle/"
+    ]
+  },
+  {
+    "id": 53,
+    "title": "Stephanofilariasis (hump sore)",
+    "bn": "",
+    "page": 108,
+    "end": 108,
+    "treatment": 305,
+    "visual": 0,
+    "chapter": 5,
+    "sources": [
+      "https://www.merckvetmanual.com/integumentary-system/helminths-of-the-skin/stephanofilariasis-in-cattle"
+    ]
+  },
+  {
+    "id": 54,
+    "title": "Bovine babesiosis",
+    "bn": "বেবেসিওসিস",
+    "page": 110,
+    "end": 111,
+    "treatment": 307,
+    "visual": 0,
+    "chapter": 6,
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Babesia-bovis-piroplasms-cattle.jpg",
+      "https://www.msdvetmanual.com/circulatory-system/blood-parasites/babesiosis-in-animals",
+      "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dls/2026/1/28fff314-2297-4df9-9503-b85e7e82479b.pdf",
+      "https://www.cfsph.iastate.edu/diseaseinfo/disease-images/?disease=bovine-babesiosis&lang=en"
+    ]
+  },
+  {
+    "id": 55,
+    "title": "Bovine theileriosis",
+    "bn": "থাইলেরিওসিস",
+    "page": 112,
+    "end": 113,
+    "treatment": 307,
+    "visual": 0,
+    "chapter": 6,
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Bovine_Ocular_Mucosa-Petechiae.jpg",
+      "https://www.msdvetmanual.com/circulatory-system/blood-parasites/theileriosis-in-animals",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC6715906/",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC10301362/",
+      "https://www.cfsph.iastate.edu/diseaseinfo/disease-images/?disease=theileriosis&lang=en"
+    ]
+  },
+  {
+    "id": 56,
+    "title": "Bovine anaplasmosis",
+    "bn": "অ্যানাপ্লাজমোসিস",
+    "page": 114,
+    "end": 115,
+    "treatment": 308,
+    "visual": 0,
+    "chapter": 6,
+    "sources": [
+      "https://www.merckvetmanual.com/multimedia/image/anaplasma-marginale-bovine-blood-smear",
+      "https://www.msdvetmanual.com/circulatory-system/blood-parasites/anaplasmosis-in-ruminants",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC11770521/",
+      "https://pubmed.ncbi.nlm.nih.gov/37544642/"
+    ]
+  },
+  {
+    "id": 57,
+    "title": "Trypanosomosis (surra)",
+    "bn": "সুররা",
+    "page": 116,
+    "end": 116,
+    "treatment": 308,
+    "visual": 0,
+    "chapter": 6,
+    "sources": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC7896907/",
+      "https://www.msdvetmanual.com/circulatory-system/blood-parasites/trypanosomiasis-in-animals",
+      "https://bjvas.com/index.php/bjvas/article/view/86",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC6715906/"
+    ]
+  },
+  {
+    "id": 58,
+    "title": "Ruminal bloat",
+    "bn": "পেট ফাঁপা রুমেনে গ্যাস",
+    "page": 118,
+    "end": 118,
+    "treatment": 310,
+    "visual": 0,
+    "chapter": 7,
+    "sources": [
+      "https://www.msdvetmanual.com/digestive-system/diseases-of-the-ruminant-forestomach/bloat-in-ruminants"
+    ]
+  },
+  {
+    "id": 59,
+    "title": "Acute ruminal acidosis / grain overload",
+    "bn": "রুমেন অ্যাসিডোসিস",
+    "page": 119,
+    "end": 120,
+    "treatment": 310,
+    "visual": 0,
+    "chapter": 7,
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Diarreia_acidose.png",
+      "https://www.msdvetmanual.com/digestive-system/diseases-of-the-ruminant-forestomach/grain-overload-in-ruminants",
+      "https://researcherslinks.com//current-issues/Epidemiology-Bovine-Diseases-Tangail-District-Bangladesh/33/1/5931/html"
+    ]
+  },
+  {
+    "id": 60,
+    "title": "Subacute Ruminal Acidosis (SARA)",
+    "bn": "",
+    "page": 121,
+    "end": 121,
+    "treatment": 311,
+    "visual": 0,
+    "chapter": 7,
+    "sources": [
+      "https://www.msdvetmanual.com/digestive-system/diseases-of-the-ruminant-forestomach/subacute-ruminal-acidosis-in-cattle-and-sheep",
+      "https://www.msdvetmanual.com/management-and-nutrition/nutrition-beef-cattle/prevention-of-common-nutrition-related-disorders-in-beef-cattle"
+    ]
+  },
+  {
+    "id": 61,
+    "title": "Simple Indigestion",
+    "bn": "",
+    "page": 122,
+    "end": 122,
+    "treatment": 311,
+    "visual": 0,
+    "chapter": 7,
+    "sources": [
+      "https://www.merckvetmanual.com/digestive-system/diseases-of-the-ruminant-forestomach/simple-indigestion-in-ruminants",
+      "https://scispace.com/papers/prevalence-of-infectious-and-non-infectious-diseases-in-3l4k5br3e7"
+    ]
+  },
+  {
+    "id": 62,
+    "title": "Rumen Impaction",
+    "bn": "",
+    "page": 123,
+    "end": 123,
+    "treatment": 312,
+    "visual": 0,
+    "chapter": 7,
+    "sources": [
+      "https://openbooks.col.org/fluidtherapycattlesmallruminants/chapter_1-introduction-to-rumen-and-omasal-impaction-and-dysfunction-in-cattle.html",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC6200578/"
+    ]
+  },
+  {
+    "id": 63,
+    "title": "Traumatic reticuloperitonitis (TRP)",
+    "bn": "",
+    "page": 124,
+    "end": 124,
+    "treatment": 312,
+    "visual": 0,
+    "chapter": 7,
+    "sources": [
+      "https://www.msdvetmanual.com/multimedia/image/reticular-abscess-in-traumatic-reticuloperitonitis-cow",
+      "https://www.msdvetmanual.com/digestive-system/diseases-of-the-ruminant-forestomach/traumatic-reticuloperitonitis-in-cattle?ruleredirectid=445"
+    ]
+  },
+  {
+    "id": 64,
+    "title": "Vagal Indigestion / Chronic Indigestion Syndrome",
+    "bn": "",
+    "page": 125,
+    "end": 125,
+    "treatment": 313,
+    "visual": 0,
+    "chapter": 7,
+    "sources": [
+      "https://www.msdvetmanual.com/digestive-system/diseases-of-the-ruminant-forestomach/chronic-indigestion-syndrome-in-ruminants",
+      "https://www.mdpi.com/2673-933X/1/1/4"
+    ]
+  },
+  {
+    "id": 65,
+    "title": "Esophageal obstruction (choke)",
+    "bn": "",
+    "page": 126,
+    "end": 126,
+    "treatment": 313,
+    "visual": 0,
+    "chapter": 7,
+    "sources": [
+      "https://www.msdvetmanual.com/digestive-system/disorders-of-the-esophagus-in-large-animals/esophageal-obstruction-in-large-animals",
+      "https://www.msdvetmanual.com/respiratory-system/aspiration-pneumonia-in-large-animals/aspiration-pneumonia-in-large-animals"
+    ]
+  },
+  {
+    "id": 66,
+    "title": "Displaced abomasum (LDA / RDA)",
+    "bn": "",
+    "page": 127,
+    "end": 127,
+    "treatment": 314,
+    "visual": 0,
+    "chapter": 7,
+    "sources": [
+      "https://www.msdvetmanual.com/multimedia/image/left-displaced-abomasum-cow",
+      "https://www.msdvetmanual.com/digestive-system/diseases-of-the-abomasum-in-cattle/abomasal-displacement-and-volvulus-in-cattle"
+    ]
+  },
+  {
+    "id": 67,
+    "title": "Abomasal volvulus",
+    "bn": "",
+    "page": 128,
+    "end": 129,
+    "treatment": 314,
+    "visual": 0,
+    "chapter": 7,
+    "sources": [
+      "https://www.msdvetmanual.com/multimedia/image/right-displaced-abomasum-with-volvulus-cow",
+      "https://www.msdvetmanual.com/digestive-system/diseases-of-the-abomasum-in-cattle/abomasal-displacement-and-volvulus-in-cattle",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC9764744/",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC7873366/"
+    ]
+  },
+  {
+    "id": 68,
+    "title": "Abomasal ulcer",
+    "bn": "",
+    "page": 130,
+    "end": 130,
+    "treatment": 315,
+    "visual": 0,
+    "chapter": 7,
+    "sources": [
+      "https://www.msdvetmanual.com/multimedia/image/abomasal-ulcer-cow",
+      "https://www.msdvetmanual.com/digestive-system/diseases-of-the-abomasum-in-cattle/abomasal-ulcers-in-cattle",
+      "https://www.msdvetmanual.com/digestive-system/acute-intestinal-obstructions-in-large-animals/acute-intestinal-obstructions-in-large-animals"
+    ]
+  },
+  {
+    "id": 69,
+    "title": "Intestinal obstruction / intussusception",
+    "bn": "",
+    "page": 131,
+    "end": 131,
+    "treatment": 315,
+    "visual": 0,
+    "chapter": 7,
+    "sources": [
+      "https://www.msdvetmanual.com/multimedia/image/jejunoileal-flange-volvulus-mixed-breed-beef-cow",
+      "https://www.msdvetmanual.com/digestive-system/intestinal-diseases-in-ruminants/intestinal-diseases-in-cattle",
+      "https://www.msdvetmanual.com/digestive-system/acute-intestinal-obstructions-in-large-animals/acute-intestinal-obstructions-in-large-animals",
+      "https://open.lib.umn.edu/largeanimalsurgery/chapter/abdominal-ultrasound/"
+    ]
+  },
+  {
+    "id": 70,
+    "title": "Hemorrhagic bowel syndrome (HBS)",
+    "bn": "",
+    "page": 132,
+    "end": 133,
+    "treatment": 316,
+    "visual": 0,
+    "chapter": 7,
+    "sources": [
+      "https://www.msdvetmanual.com/multimedia/image/hemorrhagic-bowel-syndrome-bovine-small-intestine",
+      "https://www.msdvetmanual.com/digestive-system/intestinal-diseases-in-ruminants/intestinal-diseases-in-cattle",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC6875306/",
+      "https://open.lib.umn.edu/largeanimalsurgery/chapter/abdominal-ultrasound/"
+    ]
+  },
+  {
+    "id": 71,
+    "title": "Winter dysentery",
+    "bn": "",
+    "page": 134,
+    "end": 134,
+    "treatment": 316,
+    "visual": 0,
+    "chapter": 7,
+    "sources": [
+      "https://www.msdvetmanual.com/digestive-system/intestinal-diseases-in-ruminants/intestinal-diseases-in-cattle",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC7873366/"
+    ]
+  },
+  {
+    "id": 72,
+    "title": "Rectal prolapse",
+    "bn": "",
+    "page": 135,
+    "end": 135,
+    "treatment": 317,
+    "visual": 0,
+    "chapter": 7,
+    "sources": [
+      "https://www.openveterinaryjournal.com/index.php?html=1&mno=140346",
+      "https://www.msdvetmanual.com/digestive-system/diseases-of-the-rectum-and-anus/rectal-prolapse-in-animals",
+      "https://researcherslinks.com/current-issues/Prevalence-of-Cattle-Diseases-and/18/1/12039/html"
+    ]
+  },
+  {
+    "id": 73,
+    "title": "Bovine respiratory disease complex (BRD)",
+    "bn": "",
+    "page": 137,
+    "end": 137,
+    "treatment": 319,
+    "visual": 0,
+    "chapter": 8,
+    "sources": []
+  },
+  {
+    "id": 74,
+    "title": "Bacterial bronchopneumonia",
+    "bn": "",
+    "page": 138,
+    "end": 139,
+    "treatment": 319,
+    "visual": 0,
+    "chapter": 8,
+    "sources": [
+      "https://www.msdvetmanual.com/multimedia/image/bacterial-bronchopneumonia-lesions-cow",
+      "https://www.msdvetmanual.com/respiratory-system/bovine-respiratory-disease-complex/bacterial-pneumonia-in-cattle-with-bovine-respiratory-disease-complex",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC12335205/",
+      "https://www.acmeglobal.com/wp-content/uploads/2022/09/Amflor-Vet.pdf"
+    ]
+  },
+  {
+    "id": 75,
+    "title": "Aspiration pneumonia",
+    "bn": "",
+    "page": 140,
+    "end": 141,
+    "treatment": 320,
+    "visual": 0,
+    "chapter": 8,
+    "sources": [
+      "https://www.msdvetmanual.com/multimedia/image/aspiration-pneumonia-cow",
+      "https://www.msdvetmanual.com/respiratory-system/aspiration-pneumonia-in-large-animals/aspiration-pneumonia-in-large-animals",
+      "https://www.msdvetmanual.com/digestive-system/disorders-of-the-esophagus-in-large-animals/esophageal-obstruction-in-large-animals"
+    ]
+  },
+  {
+    "id": 76,
+    "title": "Laryngeal necrobacillosis / necrotic laryngitis",
+    "bn": "",
+    "page": 142,
+    "end": 142,
+    "treatment": 320,
+    "visual": 0,
+    "chapter": 8,
+    "sources": []
+  },
+  {
+    "id": 77,
+    "title": "Contagious bovine pleuropneumonia (CBPP)",
+    "bn": "",
+    "page": 143,
+    "end": 143,
+    "treatment": 321,
+    "visual": 0,
+    "chapter": 8,
+    "sources": [
+      "https://www.cfsph.iastate.edu/diseaseinfo/disease-images/?disease=contagious-bovine-pleuropneumonia"
+    ]
+  },
+  {
+    "id": 78,
+    "title": "Clinical mastitis",
+    "bn": "মাস্টাইটিস ওলান প্রদাহ",
+    "page": 145,
+    "end": 146,
+    "treatment": 323,
+    "visual": 0,
+    "chapter": 9,
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Mamite_pitits_matons.jpg",
+      "https://www.msdvetmanual.com/reproductive-system/mastitis-in-large-animals/mastitis-in-cattle",
+      "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dls/2026/1/28fff314-2297-4df9-9503-b85e7e82479b.pdf"
+    ]
+  },
+  {
+    "id": 79,
+    "title": "Subclinical mastitis",
+    "bn": "",
+    "page": 147,
+    "end": 148,
+    "treatment": 323,
+    "visual": 0,
+    "chapter": 9,
+    "sources": [
+      "https://www.msdvetmanual.com/reproductive-system/mastitis-in-large-animals/mastitis-in-cattle",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC12737437/",
+      "https://pubmed.ncbi.nlm.nih.gov/25326717/"
+    ]
+  },
+  {
+    "id": 80,
+    "title": "Severe toxic / gangrenous mastitis",
+    "bn": "গুরুতর মাস্টাইটিস",
+    "page": 149,
+    "end": 150,
+    "treatment": 324,
+    "visual": 0,
+    "chapter": 9,
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Cow_Gangrenous_mastitis.jpg",
+      "https://www.msdvetmanual.com/reproductive-system/mastitis-in-large-animals/mastitis-in-cattle"
+    ]
+  },
+  {
+    "id": 81,
+    "title": "Udder edema",
+    "bn": "ওলান ফোলা",
+    "page": 151,
+    "end": 151,
+    "treatment": 324,
+    "visual": 0,
+    "chapter": 9,
+    "sources": [
+      "https://www.msdvetmanual.com/reproductive-system/udder-diseases-in-cows/physiologic-disorders-of-the-udder-in-cows",
+      "https://staging.uhb.org.bd/udder-health/"
+    ]
+  },
+  {
+    "id": 82,
+    "title": "Teat injury",
+    "bn": "",
+    "page": 152,
+    "end": 152,
+    "treatment": 325,
+    "visual": 0,
+    "chapter": 9,
+    "sources": [
+      "https://www.msdvetmanual.com/reproductive-system/udder-diseases-in-cows/traumatic-and-structural-disorders-of-the-bovine-udder",
+      "https://staging.uhb.org.bd/udder-health/"
+    ]
+  },
+  {
+    "id": 83,
+    "title": "Teat stenosis / obstruction",
+    "bn": "",
+    "page": 153,
+    "end": 153,
+    "treatment": 325,
+    "visual": 0,
+    "chapter": 9,
+    "sources": []
+  },
+  {
+    "id": 84,
+    "title": "Anestrus",
+    "bn": "",
+    "page": 155,
+    "end": 155,
+    "treatment": 327,
+    "visual": 0,
+    "chapter": 10,
+    "sources": [
+      "https://www.msdvetmanual.com/management-and-nutrition/management-of-reproduction-cattle/breeding-programs-for-heifer-replacements-and-cows",
+      "https://www.msdvetmanual.com/reproductive-system/hormonal-control-of-the-estrous-cycle/hormonal-control-of-the-estrous-cycle-in-cattle",
+      "https://doi.org/10.9734/ajravs/2022/v5i3201"
+    ]
+  },
+  {
+    "id": 85,
+    "title": "Repeat breeding",
+    "bn": "",
+    "page": 156,
+    "end": 156,
+    "treatment": 327,
+    "visual": 0,
+    "chapter": 10,
+    "sources": [
+      "https://pubmed.ncbi.nlm.nih.gov/36930420/",
+      "https://doi.org/10.9734/ajravs/2022/v5i3201",
+      "https://www.msdvetmanual.com/management-and-nutrition/management-of-reproduction-cattle/breeding-programs-for-heifer-replacements-and-cows"
+    ]
+  },
+  {
+    "id": 86,
+    "title": "Acute puerperal metritis",
+    "bn": "",
+    "page": 157,
+    "end": 157,
+    "treatment": 328,
+    "visual": 0,
+    "chapter": 10,
+    "sources": [
+      "https://www.msdvetmanual.com/reproductive-system/uterine-diseases-in-production-animals/metritis-in-production-animals",
+      "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001890797",
+      "https://www.ebupress.com/journal/ajmbr/2020/07/08/article-a-cross-sectional-study-on-clinical-trends-of-reproductive-performances-and-reproductive-disorders-of-dairy-cows-in-rajshahi-district-of-bangladesh"
+    ]
+  },
+  {
+    "id": 87,
+    "title": "Clinical / subclinical endometritis",
+    "bn": "",
+    "page": 158,
+    "end": 159,
+    "treatment": 328,
+    "visual": 0,
+    "chapter": 10,
+    "sources": [
+      "https://visgar.vetmed.ufl.edu/en_bovrep/uterus/uterus.html",
+      "https://www.msdvetmanual.com/reproductive-system/uterine-diseases-in-production-animals/endometritis-in-production-animals",
+      "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001890797"
+    ]
+  },
+  {
+    "id": 88,
+    "title": "Pyometra",
+    "bn": "",
+    "page": 160,
+    "end": 161,
+    "treatment": 329,
+    "visual": 0,
+    "chapter": 10,
+    "sources": [
+      "https://visgar.vetmed.ufl.edu/en_bovrep/uterus/uterus.html",
+      "https://www.msdvetmanual.com/reproductive-system/uterine-diseases-in-production-animals/pyometra-in-production-animals?mredirectid=1752&ruleredirectid=1752",
+      "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001890797",
+      "https://www.ebupress.com/journal/ajmbr/2020/07/08/article-a-cross-sectional-study-on-clinical-trends-of-reproductive-performances-and-reproductive-disorders-of-dairy-cows-in-rajshahi-district-of-bangladesh"
+    ]
+  },
+  {
+    "id": 89,
+    "title": "Cystic ovarian disease",
+    "bn": "",
+    "page": 162,
+    "end": 162,
+    "treatment": 329,
+    "visual": 0,
+    "chapter": 10,
+    "sources": [
+      "https://visgar.vetmed.ufl.edu/en_bovrep/ovaries/ovaries.html",
+      "https://www.msdvetmanual.com/reproductive-system/cystic-ovary-disease/follicular-cystic-ovary-disease-in-cows",
+      "https://www.msdvetmanual.com/reproductive-system/cystic-ovary-disease/luteal-cystic-ovary-disease-in-cows",
+      "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001890797"
+    ]
+  },
+  {
+    "id": 90,
+    "title": "Bovine trichomonosis",
+    "bn": "ট্রাইকোমোনোসিস",
+    "page": 163,
+    "end": 163,
+    "treatment": 330,
+    "visual": 0,
+    "chapter": 10,
+    "sources": [
+      "https://visgar.vetmed.ufl.edu/en_bovrep/infectious-causes/infectious-causes.html",
+      "https://www.msdvetmanual.com/reproductive-system/trichomoniasis/trichomoniasis-in-cattle?ruleredirectid=445",
+      "https://www.msdvetmanual.com/reproductive-system/abortion-in-large-animals/abortion-in-cattle"
+    ]
+  },
+  {
+    "id": 91,
+    "title": "Neosporosis",
+    "bn": "",
+    "page": 164,
+    "end": 164,
+    "treatment": 330,
+    "visual": 0,
+    "chapter": 10,
+    "sources": [
+      "https://www.msdvetmanual.com/multimedia/image/neosporosis-histology-bovine-fetus",
+      "https://www.msdvetmanual.com/reproductive-system/neosporosis-in-cattle/neosporosis-in-cattle",
+      "https://bdvets.org/javar/11/3/7fmgbe"
+    ]
+  },
+  {
+    "id": 92,
+    "title": "Orchitis / epididymitis",
+    "bn": "",
+    "page": 165,
+    "end": 166,
+    "treatment": 331,
+    "visual": 0,
+    "chapter": 10,
+    "sources": [
+      "https://visgar.vetmed.ufl.edu/en_bovrep/infectious-causes/infectious-causes.html"
+    ]
+  },
+  {
+    "id": 93,
+    "title": "Balanoposthitis",
+    "bn": "",
+    "page": 167,
+    "end": 168,
+    "treatment": 331,
+    "visual": 0,
+    "chapter": 10,
+    "sources": [
+      "https://visgar.vetmed.ufl.edu/en_bovrep/infectious-causes/infectious-causes.html"
+    ]
+  },
+  {
+    "id": 94,
+    "title": "Dystocia",
+    "bn": "",
+    "page": 170,
+    "end": 171,
+    "treatment": 333,
+    "visual": 0,
+    "chapter": 11,
+    "sources": [
+      "https://visgar.vetmed.ufl.edu/en_bovrep/cesarean-section/cesarean-section.html",
+      "https://www.msdvetmanual.com/management-and-nutrition/management-of-reproduction-cattle/management-of-dystocia-in-cattle",
+      "https://www.ebupress.com/journal/ajmbr/2015/11/10/article-prevalence-of-obstetrical-disorders-in-dairy-cows-of-northern-bangladesh",
+      "https://bdvets.org/javar/5/1/5j3s35"
+    ]
+  },
+  {
+    "id": 95,
+    "title": "Retained fetal membranes (RFM)",
+    "bn": "",
+    "page": 172,
+    "end": 172,
+    "treatment": 333,
+    "visual": 0,
+    "chapter": 11,
+    "sources": [
+      "https://www.msdvetmanual.com/multimedia/image/retained-placenta-cow",
+      "https://www.msdvetmanual.com/reproductive-system/retained-fetal-membranes-in-large-animals-retained-placenta/retained-fetal-membranes-in-cows",
+      "https://www.ebupress.com/journal/ajmbr/2015/11/10/article-prevalence-of-obstetrical-disorders-in-dairy-cows-of-northern-bangladesh",
+      "https://researcherslinks.com//current-issues/Epidemiology-Bovine-Diseases-Tangail-District-Bangladesh/33/1/5931/html"
+    ]
+  },
+  {
+    "id": 96,
+    "title": "Uterine prolapse",
+    "bn": "",
+    "page": 173,
+    "end": 174,
+    "treatment": 334,
+    "visual": 0,
+    "chapter": 11,
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Forboutaedje_vatche_platea.jpg",
+      "https://www.msdvetmanual.com/reproductive-system/prolapses-of-the-reproductive-tract/uterine-prolapse-and-eversion-in-animals?mredirectid=4970",
+      "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001890797",
+      "https://www.ebupress.com/journal/ajmbr/2020/07/08/article-a-cross-sectional-study-on-clinical-trends-of-reproductive-performances-and-reproductive-disorders-of-dairy-cows-in-rajshahi-district-of-bangladesh"
+    ]
+  },
+  {
+    "id": 97,
+    "title": "Vaginal / cervical prolapse",
+    "bn": "",
+    "page": 175,
+    "end": 175,
+    "treatment": 334,
+    "visual": 0,
+    "chapter": 11,
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Forboutaedje_vatche_ro_ployons.jpg",
+      "https://www.msdvetmanual.com/reproductive-system/prolapses-of-the-reproductive-tract/vaginal-and-cervical-prolapse-in-cattle-and-sheep",
+      "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001890797",
+      "https://www.ebupress.com/journal/ajmbr/2020/07/08/article-a-cross-sectional-study-on-clinical-trends-of-reproductive-performances-and-reproductive-disorders-of-dairy-cows-in-rajshahi-district-of-bangladesh"
+    ]
+  },
+  {
+    "id": 98,
+    "title": "Uterine torsion",
+    "bn": "",
+    "page": 176,
+    "end": 176,
+    "treatment": 335,
+    "visual": 0,
+    "chapter": 11,
+    "sources": [
+      "https://visgar.vetmed.ufl.edu/en_bovrep/uterine-torsion/uterine-torsion.html",
+      "https://pubmed.ncbi.nlm.nih.gov/25327152/",
+      "https://onlinelibrary.wiley.com/doi/10.1002/9781394204007.ch24"
+    ]
+  },
+  {
+    "id": 99,
+    "title": "Abortion syndrome",
+    "bn": "",
+    "page": 177,
+    "end": 177,
+    "treatment": 335,
+    "visual": 0,
+    "chapter": 11,
+    "sources": [
+      "https://www.msdvetmanual.com/reproductive-system/abortion-in-large-animals/abortion-in-cattle",
+      "https://www.woah.org/en/disease/brucellosis/",
+      "https://www.cdc.gov/brucellosis/hcp/animals/",
+      "https://bdvets.org/javar/11/3/7fmgbe",
+      "https://doi.org/10.9734/ajravs/2022/v5i3201"
+    ]
+  },
+  {
+    "id": 100,
+    "title": "Stillbirth",
+    "bn": "মৃত বাছুর প্রসব",
+    "page": 178,
+    "end": 179,
+    "treatment": 336,
+    "visual": 0,
+    "chapter": 11,
+    "sources": []
+  },
+  {
+    "id": 101,
+    "title": "Postpartum hemorrhage",
+    "bn": "",
+    "page": 180,
+    "end": 181,
+    "treatment": 336,
+    "visual": 0,
+    "chapter": 11,
+    "sources": []
+  },
+  {
+    "id": 102,
+    "title": "Neonatal calf diarrhea",
+    "bn": "",
+    "page": 183,
+    "end": 183,
+    "treatment": 338,
+    "visual": 0,
+    "chapter": 12,
+    "sources": [
+      "https://www.msdvetmanual.com/digestive-system/intestinal-diseases-in-ruminants/diarrhea-in-neonatal-ruminants"
+    ]
+  },
+  {
+    "id": 103,
+    "title": "Enterotoxigenic E. coli (ETEC) diarrhea",
+    "bn": "",
+    "page": 184,
+    "end": 184,
+    "treatment": 338,
+    "visual": 0,
+    "chapter": 12,
+    "sources": [
+      "https://www.msdvetmanual.com/digestive-system/intestinal-diseases-in-ruminants/diarrhea-in-neonatal-ruminants",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC7125638/",
+      "https://pubmed.ncbi.nlm.nih.gov/42060047/",
+      "https://vetextension.wsu.edu/2015/05/20/calf-treatment-for-diarrhea/"
+    ]
+  },
+  {
+    "id": 104,
+    "title": "Rotaviral enteritis",
+    "bn": "",
+    "page": 185,
+    "end": 185,
+    "treatment": 339,
+    "visual": 0,
+    "chapter": 12,
+    "sources": [
+      "https://www.msdvetmanual.com/digestive-system/intestinal-diseases-in-ruminants/diarrhea-in-neonatal-ruminants",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC7125638/",
+      "https://doi.org/10.1371/journal.pone.0264577"
+    ]
+  },
+  {
+    "id": 105,
+    "title": "Bovine coronavirus enteritis",
+    "bn": "",
+    "page": 186,
+    "end": 186,
+    "treatment": 339,
+    "visual": 0,
+    "chapter": 12,
+    "sources": [
+      "https://www.msdvetmanual.com/digestive-system/intestinal-diseases-in-ruminants/diarrhea-in-neonatal-ruminants",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC7125638/"
+    ]
+  },
+  {
+    "id": 106,
+    "title": "Neonatal septicemia",
+    "bn": "",
+    "page": 187,
+    "end": 187,
+    "treatment": 340,
+    "visual": 0,
+    "chapter": 12,
+    "sources": [
+      "https://www.msdvetmanual.com/management-and-nutrition/management-of-the-neonate/neonatal-septicemia-in-bovine-neonates",
+      "https://www.msdvetmanual.com/generalized-conditions/colisepticemia-septicemic-colibacillosis-septicemic-disease/colisepticemia-in-animals",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC7125638/"
+    ]
+  },
+  {
+    "id": 107,
+    "title": "Omphalitis / navel ill",
+    "bn": "",
+    "page": 188,
+    "end": 189,
+    "treatment": 340,
+    "visual": 0,
+    "chapter": 12,
+    "sources": [
+      "https://nadis.org.uk/disease-a-z/cattle/joint-ill-navel-ill-of-calves/",
+      "https://www.acvs.org/large-animal/umbilical-masses-hernias-in-calves/",
+      "https://jbau.bau.edu.bd/index.php/home/article/view/409",
+      "https://doi.org/10.3389/fvets.2024.1362352",
+      "https://www.msdvetmanual.com/management-and-nutrition/management-of-the-neonate/neonatal-septicemia-in-bovine-neonates"
+    ]
+  },
+  {
+    "id": 108,
+    "title": "Failure of passive transfer (FPT)",
+    "bn": "",
+    "page": 190,
+    "end": 190,
+    "treatment": 341,
+    "visual": 0,
+    "chapter": 12,
+    "sources": [
+      "https://www.msdvetmanual.com/management-and-nutrition/nutrition-dairy-cattle/feeding-young-dairy-calves",
+      "https://pubmed.ncbi.nlm.nih.gov/32448583/",
+      "https://extension.usu.edu/dairy/research/colostrum-management-for-dairy-calves-key-practices-for-calf-health-and-performance",
+      "https://www.msdvetmanual.com/management-and-nutrition/management-of-the-neonate/neonatal-septicemia-in-bovine-neonates"
+    ]
+  },
+  {
+    "id": 109,
+    "title": "Calf dehydration",
+    "bn": "",
+    "page": 191,
+    "end": 192,
+    "treatment": 341,
+    "visual": 192,
+    "chapter": 12,
+    "sources": [
+      "https://news.okstate.edu/articles/veterinary-medicine/2019/how-to-asses-dehydration-in-scouring-calves",
+      "https://extension.psu.edu/electrolytes-for-dairy-calves",
+      "https://www.dairynz.co.nz/animal/calves/calf-scours/",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC7125638/"
+    ]
+  },
+  {
+    "id": 110,
+    "title": "Umbilical hernia",
+    "bn": "নাভির হার্নিয়া",
+    "page": 193,
+    "end": 194,
+    "treatment": 342,
+    "visual": 0,
+    "chapter": 12,
+    "sources": [
+      "https://www.acvs.org/large-animal/umbilical-masses-hernias-in-calves/",
+      "https://jbau.bau.edu.bd/index.php/home/article/view/409",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC2807272/"
+    ]
+  },
+  {
+    "id": 111,
+    "title": "Atresia ani",
+    "bn": "",
+    "page": 195,
+    "end": 195,
+    "treatment": 342,
+    "visual": 0,
+    "chapter": 12,
+    "sources": [
+      "https://link.springer.com/article/10.1186/s12917-025-04912-8",
+      "https://crimsonpublishers.com/apdv/fulltext/APDV.000536.php",
+      "https://doi.org/10.17582/journal.vsrr/2022/8.2.71.73",
+      "https://doi.org/10.1186/s12917-025-04912-8"
+    ]
+  },
+  {
+    "id": 112,
+    "title": "Parturient paresis / Hypocalcemia",
+    "bn": "",
+    "page": 197,
+    "end": 198,
+    "treatment": 344,
+    "visual": 198,
+    "chapter": 13,
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Touma_vel%C3%AAyes_36%C2%B0C.JPG",
+      "https://www.msdvetmanual.com/metabolic-disorders/parturient-paresis-in-ruminants/parturient-paresis-in-cows"
+    ]
+  },
+  {
+    "id": 113,
+    "title": "Ketosis / hyperketonemia",
+    "bn": "",
+    "page": 199,
+    "end": 199,
+    "treatment": 344,
+    "visual": 0,
+    "chapter": 13,
+    "sources": [
+      "https://www.msdvetmanual.com/metabolic-disorders/hyperketonemia-in-cattle/hyperketonemia-in-cattle",
+      "https://researcherslinks.com//current-issues/Epidemiology-Bovine-Diseases-Tangail-District-Bangladesh/33/1/5931/html"
+    ]
+  },
+  {
+    "id": 114,
+    "title": "Fatty liver disease / hepatic lipidosis",
+    "bn": "",
+    "page": 200,
+    "end": 200,
+    "treatment": 345,
+    "visual": 0,
+    "chapter": 13,
+    "sources": [
+      "https://www.msdvetmanual.com/metabolic-disorders/hepatic-lipidosis/fatty-liver-disease-of-cattle",
+      "https://www.msdvetmanual.com/management-and-nutrition/nutrition-dairy-cattle/nutrition-and-disease-in-dairy-cattle",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC11590593/"
+    ]
+  },
+  {
+    "id": 115,
+    "title": "Hypomagnesemic tetany / grass tetany",
+    "bn": "",
+    "page": 201,
+    "end": 201,
+    "treatment": 345,
+    "visual": 0,
+    "chapter": 13,
+    "sources": [
+      "https://www.msdvetmanual.com/metabolic-disorders/disorders-of-magnesium-metabolism/hypomagnesemic-tetany-in-cattle-and-sheep",
+      "https://www.msdvetmanual.com/management-and-nutrition/nutrition-beef-cattle/nutrient-requirements-of-beef-cattle"
+    ]
+  },
+  {
+    "id": 116,
+    "title": "Hypophosphatemia",
+    "bn": "",
+    "page": 202,
+    "end": 202,
+    "treatment": 346,
+    "visual": 0,
+    "chapter": 13,
+    "sources": [
+      "https://www.msdvetmanual.com/metabolic-disorders/disorders-of-phosphorus-metabolism/hypophosphatemia-in-animals",
+      "https://www.msdvetmanual.com/metabolic-disorders/disorders-of-phosphorus-metabolism/postparturient-hemoglobinuria-in-dairy-cows",
+      "https://www.msdvetmanual.com/management-and-nutrition/nutrition-dairy-cattle/nutrition-and-disease-in-dairy-cattle"
+    ]
+  },
+  {
+    "id": 117,
+    "title": "Downer cow syndrome / secondary recumbency",
+    "bn": "",
+    "page": 203,
+    "end": 203,
+    "treatment": 346,
+    "visual": 0,
+    "chapter": 13,
+    "sources": [
+      "https://www.msdvetmanual.com/musculoskeletal-system/bovine-secondary-recumbency/bovine-secondary-recumbency",
+      "https://www.msdvetmanual.com/metabolic-disorders/disorders-of-phosphorus-metabolism/hypophosphatemia-in-animals",
+      "https://www.msdvetmanual.com/metabolic-disorders/disorders-of-magnesium-metabolism/hypomagnesemic-tetany-in-cattle-and-sheep"
+    ]
+  },
+  {
+    "id": 118,
+    "title": "Postparturient hemoglobinuria",
+    "bn": "",
+    "page": 204,
+    "end": 204,
+    "treatment": 347,
+    "visual": 0,
+    "chapter": 13,
+    "sources": [
+      "https://www.msdvetmanual.com/metabolic-disorders/disorders-of-phosphorus-metabolism/postparturient-hemoglobinuria-in-dairy-cows",
+      "https://www.msdvetmanual.com/metabolic-disorders/disorders-of-phosphorus-metabolism/hypophosphatemia-in-animals"
+    ]
+  },
+  {
+    "id": 119,
+    "title": "Protein-energy malnutrition",
+    "bn": "",
+    "page": 206,
+    "end": 206,
+    "treatment": 349,
+    "visual": 0,
+    "chapter": 14,
+    "sources": [
+      "https://www.msdvetmanual.com/management-and-nutrition/nutrition-dairy-cattle/nutrition-and-disease-in-dairy-cattle",
+      "https://doi.org/10.11648/j.avs.20170504.12",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC7142729/",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC11590593/"
+    ]
+  },
+  {
+    "id": 120,
+    "title": "Vitamin A deficiency / hypovitaminosis A",
+    "bn": "ভিটামিন এ ঘাটতি",
+    "page": 207,
+    "end": 207,
+    "treatment": 349,
+    "visual": 0,
+    "chapter": 14,
+    "sources": [
+      "https://animalimagegallery.org/Gallery/ImageDetails/1140",
+      "https://www.msdvetmanual.com/management-and-nutrition/nutrition-dairy-cattle/nutrition-and-disease-in-dairy-cattle",
+      "https://www.msdvetmanual.com/management-and-nutrition/nutrition-beef-cattle/nutrient-requirements-of-beef-cattle"
+    ]
+  },
+  {
+    "id": 121,
+    "title": "Rickets / osteomalacia",
+    "bn": "",
+    "page": 208,
+    "end": 208,
+    "treatment": 350,
+    "visual": 0,
+    "chapter": 14,
+    "sources": [
+      "https://www.msdvetmanual.com/musculoskeletal-system/dystrophies-associated-with-calcium-phosphorus-and-vitamin-d/rickets-in-animals",
+      "https://www.msdvetmanual.com/musculoskeletal-system/dystrophies-associated-with-calcium-phosphorus-and-vitamin-d/osteomalacia-in-animals",
+      "https://www.msdvetmanual.com/management-and-nutrition/nutrition-beef-cattle/nutrient-requirements-of-beef-cattle"
+    ]
+  },
+  {
+    "id": 122,
+    "title": "White muscle disease / nutritional myodegeneration",
+    "bn": "",
+    "page": 209,
+    "end": 209,
+    "treatment": 350,
+    "visual": 0,
+    "chapter": 14,
+    "sources": [
+      "https://www.msdvetmanual.com/musculoskeletal-system/myopathies-in-ruminants-and-pigs/nutritional-myopathies-in-ruminants-and-pigs",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC12675219/",
+      "https://www.msdvetmanual.com/management-and-nutrition/nutrition-beef-cattle/nutrient-requirements-of-beef-cattle"
+    ]
+  },
+  {
+    "id": 123,
+    "title": "Copper deficiency / hypocuprosis",
+    "bn": "",
+    "page": 210,
+    "end": 210,
+    "treatment": 351,
+    "visual": 0,
+    "chapter": 14,
+    "sources": [
+      "https://content.www.wellcomecollection.org/works/c4cjv2az",
+      "https://www.msdvetmanual.com/multimedia/table/micromineral-functions-deficiency-diseases-and-interrelationships",
+      "https://www.msdvetmanual.com/management-and-nutrition/nutrition-dairy-cattle/nutritional-requirements-of-dairy-cattle",
+      "https://nadis.org.uk/disease-a-z/cattle/trace-element-deficiency-in-cattle/"
+    ]
+  },
+  {
+    "id": 124,
+    "title": "Cobalt deficiency / functional B12 deficiency",
+    "bn": "",
+    "page": 211,
+    "end": 211,
+    "treatment": 351,
+    "visual": 0,
+    "chapter": 14,
+    "sources": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC7601760/",
+      "https://extension.okstate.edu/fact-sheets/vitamin-and-mineral-nutrition-of-grazing-cattle",
+      "https://nadis.org.uk/disease-a-z/cattle/trace-element-deficiency-in-cattle/"
+    ]
+  },
+  {
+    "id": 125,
+    "title": "Iodine deficiency / nutritional goiter",
+    "bn": "",
+    "page": 212,
+    "end": 212,
+    "treatment": 352,
+    "visual": 0,
+    "chapter": 14,
+    "sources": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC7149768/",
+      "https://www.merckvetmanual.com/endocrine-system/the-thyroid-gland/goiter-in-animals",
+      "https://www.msdvetmanual.com/multimedia/table/micromineral-functions-deficiency-diseases-and-interrelationships",
+      "https://nadis.org.uk/disease-a-z/cattle/trace-element-deficiency-in-cattle/"
+    ]
+  },
+  {
+    "id": 126,
+    "title": "Zinc deficiency / hypozincosis",
+    "bn": "",
+    "page": 213,
+    "end": 213,
+    "treatment": 352,
+    "visual": 0,
+    "chapter": 14,
+    "sources": [
+      "https://www.msdvetmanual.com/multimedia/table/micromineral-functions-deficiency-diseases-and-interrelationships",
+      "https://www.msdvetmanual.com/management-and-nutrition/nutrition-dairy-cattle/nutrition-and-disease-in-dairy-cattle",
+      "https://extension.okstate.edu/fact-sheets/vitamin-and-mineral-nutrition-of-grazing-cattle"
+    ]
+  },
+  {
+    "id": 127,
+    "title": "Iron deficiency anemia",
+    "bn": "",
+    "page": 214,
+    "end": 214,
+    "treatment": 353,
+    "visual": 0,
+    "chapter": 14,
+    "sources": [
+      "https://www.msdvetmanual.com/management-and-nutrition/nutrition-dairy-cattle/nutrition-and-disease-in-dairy-cattle",
+      "https://www.msdvetmanual.com/management-and-nutrition/nutrition-dairy-cattle/nutritional-requirements-of-dairy-cattle",
+      "https://extension.okstate.edu/fact-sheets/vitamin-and-mineral-nutrition-of-grazing-cattle"
+    ]
+  },
+  {
+    "id": 128,
+    "title": "Dermatophilosis / rain scald",
+    "bn": "",
+    "page": 216,
+    "end": 216,
+    "treatment": 355,
+    "visual": 0,
+    "chapter": 15,
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Dermatophilosis-steer.jpg",
+      "https://www.msdvetmanual.com/integumentary-system/dermatophilosis/dermatophilosis-in-animals",
+      "https://www.banglajol.info/index.php/BJVM/article/view/6001"
+    ]
+  },
+  {
+    "id": 129,
+    "title": "Photosensitization",
+    "bn": "",
+    "page": 217,
+    "end": 218,
+    "treatment": 355,
+    "visual": 0,
+    "chapter": 15,
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Fototinr%C3%BBlijhaedje_vatche_hatrea.jpg",
+      "https://www.msdvetmanual.com/integumentary-system/photosensitization/overview-of-photosensitization-in-animals",
+      "https://www.msdvetmanual.com/reproductive-system/udder-diseases-in-cows/diseases-of-bovine-teats-and-skin"
+    ]
+  },
+  {
+    "id": 130,
+    "title": "Contact dermatitis",
+    "bn": "",
+    "page": 219,
+    "end": 219,
+    "treatment": 356,
+    "visual": 0,
+    "chapter": 15,
+    "sources": [
+      "https://www.msdvetmanual.com/reproductive-system/udder-diseases-in-cows/diseases-of-bovine-teats-and-skin",
+      "https://pubmed.ncbi.nlm.nih.gov/18836156/"
+    ]
+  },
+  {
+    "id": 131,
+    "title": "Urticaria / hives",
+    "bn": "",
+    "page": 220,
+    "end": 220,
+    "treatment": 356,
+    "visual": 0,
+    "chapter": 15,
+    "sources": [
+      "https://www.msdvetmanual.com/integumentary-system/urticaria/urticaria-hives-wheals-in-animals",
+      "https://www.msdvetmanual.com/reproductive-system/udder-diseases-in-cows/diseases-of-bovine-teats-and-skin"
+    ]
+  },
+  {
+    "id": 132,
+    "title": "Cutaneous abscess",
+    "bn": "",
+    "page": 221,
+    "end": 221,
+    "treatment": 357,
+    "visual": 0,
+    "chapter": 15,
+    "sources": [
+      "https://ask.ifas.ufl.edu/publication/UW552",
+      "https://researcherslinks.com/current-issues/Prevalence-and-Risk-Factors-Analysis-of-Bovine-Foot-Diseases-n-Certain-Milk-Pocket-Areas-of-Sirajganj-District-Bangladesh/18/1/3002/html"
+    ]
+  },
+  {
+    "id": 133,
+    "title": "Foot rot / interdigital necrobacillosis",
+    "bn": "",
+    "page": 223,
+    "end": 224,
+    "treatment": 359,
+    "visual": 0,
+    "chapter": 16,
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Blanc_m%C3%A5_%C3%A5mea_fritches.jpeg",
+      "https://www.msdvetmanual.com/musculoskeletal-system/lameness-in-cattle/lameness-originating-in-the-hoof-in-cattle",
+      "https://researcherslinks.com/current-issues/Prevalence-and-Risk-Factors-Analysis-of-Bovine-Foot-Diseases-n-Certain-Milk-Pocket-Areas-of-Sirajganj-District-Bangladesh/18/1/3002/html",
+      "https://news.okstate.edu/articles/veterinary-medicine/2018/what-if-it-is-foot-rot.html"
+    ]
+  },
+  {
+    "id": 134,
+    "title": "Digital dermatitis / Mortellaro disease",
+    "bn": "",
+    "page": 225,
+    "end": 226,
+    "treatment": 359,
+    "visual": 0,
+    "chapter": 16,
+    "sources": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC13761553/",
+      "https://www.msdvetmanual.com/musculoskeletal-system/lameness-in-cattle/lameness-originating-in-the-hoof-in-cattle",
+      "https://doi.org/10.3389/fmicb.2018.01586",
+      "https://researcherslinks.com/current-issues/Prevalence-and-Risk-Factors-Analysis-of-Bovine-Foot-Diseases-n-Certain-Milk-Pocket-Areas-of-Sirajganj-District-Bangladesh/18/1/3002/html",
+      "https://extension.usu.edu/dairy/research/three-common-hoof-problems-in-dairy-cows-what-to-look-for-and-how-to-prevent-them"
+    ]
+  },
+  {
+    "id": 135,
+    "title": "Laminitis / claw horn disruption",
+    "bn": "",
+    "page": 227,
+    "end": 227,
+    "treatment": 360,
+    "visual": 0,
+    "chapter": 16,
+    "sources": [
+      "https://www.msdvetmanual.com/musculoskeletal-system/lameness-in-cattle/lameness-originating-in-the-hoof-in-cattle",
+      "https://www.msdvetmanual.com/musculoskeletal-system/lameness-in-cattle/epidemiology-of-lameness-in-cattle",
+      "https://www.msdvetmanual.com/digestive-system/diseases-of-the-ruminant-forestomach/subacute-ruminal-acidosis-in-cattle-and-sheep",
+      "https://researcherslinks.com/articles/prevalence-and-risk-factors-analysis-of-bovine-foot-diseases-n-certain-milk-pocket-areas-of-sirajganj-district-bangladesh-2991"
+    ]
+  },
+  {
+    "id": 136,
+    "title": "Sole ulcer / claw horn lesion",
+    "bn": "",
+    "page": 228,
+    "end": 229,
+    "treatment": 360,
+    "visual": 0,
+    "chapter": 16,
+    "sources": [
+      "https://www.msdvetmanual.com/multimedia/image/sole-ulcer-cow",
+      "https://www.msdvetmanual.com/musculoskeletal-system/lameness-in-cattle/lameness-originating-in-the-hoof-in-cattle",
+      "https://researcherslinks.com/current-issues/Prevalence-and-Risk-Factors-Analysis-of-Bovine-Foot-Diseases-n-Certain-Milk-Pocket-Areas-of-Sirajganj-District-Bangladesh/18/1/3002/html",
+      "https://extension.usu.edu/dairy/research/three-common-hoof-problems-in-dairy-cows-what-to-look-for-and-how-to-prevent-them"
+    ]
+  },
+  {
+    "id": 137,
+    "title": "White line disease",
+    "bn": "",
+    "page": 230,
+    "end": 230,
+    "treatment": 361,
+    "visual": 0,
+    "chapter": 16,
+    "sources": [
+      "https://www.msdvetmanual.com/multimedia/image/white-line-disease-bubble-cow",
+      "https://www.msdvetmanual.com/musculoskeletal-system/lameness-in-cattle/lameness-originating-in-the-hoof-in-cattle",
+      "https://extension.usu.edu/dairy/research/digital-dermatitis-sole-ulcers-and-white-line-disease-in-dairy-cattle-pathogens-diagnosis-and-treatment"
+    ]
+  },
+  {
+    "id": 138,
+    "title": "Septic arthritis / joint ill",
+    "bn": "",
+    "page": 231,
+    "end": 232,
+    "treatment": 361,
+    "visual": 0,
+    "chapter": 16,
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Djonturite_2-3_eterdoetrece.jpg",
+      "https://www.msdvetmanual.com/musculoskeletal-system/lameness-in-cattle/upper-limb-lameness-in-cattle",
+      "https://www.nadis.org.uk/disease-a-z/cattle/joint-ill-navel-ill-of-calves/"
+    ]
+  },
+  {
+    "id": 139,
+    "title": "Interdigital hyperplasia / tyloma",
+    "bn": "",
+    "page": 233,
+    "end": 233,
+    "treatment": 362,
+    "visual": 0,
+    "chapter": 16,
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Crexhance_inte_ongletes_fritche.jpeg",
+      "https://www.msdvetmanual.com/musculoskeletal-system/lameness-in-cattle/lameness-originating-in-the-hoof-in-cattle",
+      "https://doi.org/10.3389/fgene.2019.01157"
+    ]
+  },
+  {
+    "id": 140,
+    "title": "Infectious bovine keratoconjunctivitis (IBK)",
+    "bn": "পিংক আই",
+    "page": 235,
+    "end": 236,
+    "treatment": 364,
+    "visual": 0,
+    "chapter": 17,
+    "sources": [
+      "https://www.msdvetmanual.com/multimedia/image/infectious-bovine-keratoconjunctivitis-corneal-ulceration-steers",
+      "https://www.msdvetmanual.com/eye-diseases-and-disorders/infectious-keratoconjunctivitis/infectious-keratoconjunctivitis-in-cattle-and-small-ruminants",
+      "https://researcherslinks.com/current-issues/Epidemiological-Assessment-of-Bovine-Diseases/33/1/11221/html",
+      "https://tvmdl.tamu.edu/case-studies/pinkeye-in-cattle/"
+    ]
+  },
+  {
+    "id": 141,
+    "title": "Corneal injury / ulcer",
+    "bn": "",
+    "page": 237,
+    "end": 237,
+    "treatment": 364,
+    "visual": 0,
+    "chapter": 17,
+    "sources": [
+      "https://www.msdvetmanual.com/en/eye-diseases-and-disorders/ophthalmology/the-cornea-in-animals",
+      "https://www.msdvetmanual.com/pharmacology/systemic-pharmacotherapeutics-of-the-eye/anti-inflammatory-agents-in-animals",
+      "https://www.msdvetmanual.com/eye-diseases-and-disorders/infectious-keratoconjunctivitis/infectious-keratoconjunctivitis-in-cattle-and-small-ruminants"
+    ]
+  },
+  {
+    "id": 142,
+    "title": "Otitis externa / media / interna",
+    "bn": "",
+    "page": 238,
+    "end": 238,
+    "treatment": 365,
+    "visual": 0,
+    "chapter": 17,
+    "sources": [
+      "https://www.msdvetmanual.com/ear-disorders/otitis-media-and-interna/otitis-media-and-interna-in-animals",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC3418781/"
+    ]
+  },
+  {
+    "id": 143,
+    "title": "Stomatitis",
+    "bn": "",
+    "page": 239,
+    "end": 239,
+    "treatment": 365,
+    "visual": 0,
+    "chapter": 17,
+    "sources": [
+      "https://www.msdvetmanual.com/digestive-system/diseases-of-the-mouth-in-large-animals/stomatitis-in-large-animals",
+      "https://www.outbreak.gov.au/prepare-respond/identify-pests-diseases/emergency-animal-diseases-field-guide",
+      "https://www.fao.org/4/t0756e/t0756e03.htm"
+    ]
+  },
+  {
+    "id": 144,
+    "title": "Polioencephalomalacia (PEM)",
+    "bn": "",
+    "page": 241,
+    "end": 241,
+    "treatment": 367,
+    "visual": 0,
+    "chapter": 18,
+    "sources": [
+      "https://www.msdvetmanual.com/multimedia/image/polioencephalomalacia-cortex-postmortem-feedlot-steer",
+      "https://www.msdvetmanual.com/nervous-system/polioencephalomalacia/polioencephalomalacia-in-ruminants",
+      "https://vivo.colostate.edu/livestock/pem.html"
+    ]
+  },
+  {
+    "id": 145,
+    "title": "Peripheral nerve injury",
+    "bn": "",
+    "page": 242,
+    "end": 242,
+    "treatment": 367,
+    "visual": 0,
+    "chapter": 18,
+    "sources": [
+      "https://www.msdvetmanual.com/musculoskeletal-system/lameness-in-cattle/calving-paralysis",
+      "https://www.msdvetmanual.com/nervous-system/diseases-of-the-peripheral-nerves-and-neuromuscular-junction/trauma-of-the-peripheral-nerves-in-animals"
+    ]
+  },
+  {
+    "id": 146,
+    "title": "Urea / ammonia poisoning",
+    "bn": "",
+    "page": 244,
+    "end": 244,
+    "treatment": 369,
+    "visual": 0,
+    "chapter": 19,
+    "sources": [
+      "https://www.msdvetmanual.com/toxicology/nonprotein-nitrogen-toxicosis/nonprotein-nitrogen-toxicosis-in-animals",
+      "https://www.nadis.org.uk/disease-a-z/cattle/poisoning-in-cattle-non-plant/"
+    ]
+  },
+  {
+    "id": 147,
+    "title": "Nitrate / nitrite poisoning",
+    "bn": "",
+    "page": 245,
+    "end": 245,
+    "treatment": 369,
+    "visual": 0,
+    "chapter": 19,
+    "sources": [
+      "https://www.msdvetmanual.com/toxicology/nitrate-and-nitrite-poisoning/nitrate-and-nitrite-poisoning-in-animals",
+      "https://www.msdvetmanual.com/toxicology/cyanide-poisoning/cyanide-poisoning-in-animals"
+    ]
+  },
+  {
+    "id": 148,
+    "title": "Organophosphate poisoning",
+    "bn": "",
+    "page": 246,
+    "end": 246,
+    "treatment": 370,
+    "visual": 0,
+    "chapter": 19,
+    "sources": [
+      "https://www.msdvetmanual.com/toxicology/insecticide-and-acaricide-organic-toxicity/organophosphate-toxicosis-in-animals",
+      "https://www.msdvetmanual.com/toxicology/insecticide-and-acaricide-organic-toxicity/carbamate-toxicosis-in-animals"
+    ]
+  },
+  {
+    "id": 149,
+    "title": "Aflatoxicosis",
+    "bn": "",
+    "page": 247,
+    "end": 247,
+    "treatment": 370,
+    "visual": 0,
+    "chapter": 19,
+    "sources": [
+      "https://www.msdvetmanual.com/toxicology/mycotoxicoses/aflatoxicosis-in-animals",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC8309891/",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC13674741/",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC11945779/"
+    ]
+  },
+  {
+    "id": 150,
+    "title": "Lead poisoning",
+    "bn": "সিসা বিষক্রিয়া",
+    "page": 248,
+    "end": 248,
+    "treatment": 371,
+    "visual": 0,
+    "chapter": 19,
+    "sources": [
+      "https://www.msdvetmanual.com/toxicology/lead-poisoning/lead-poisoning-in-animals",
+      "https://pubmed.ncbi.nlm.nih.gov/33409305/",
+      "https://www.nadis.org.uk/disease-a-z/cattle/poisoning-in-cattle-non-plant/"
+    ]
+  },
+  {
+    "id": 151,
+    "title": "Salt poisoning / water deprivation",
+    "bn": "",
+    "page": 249,
+    "end": 249,
+    "treatment": 371,
+    "visual": 0,
+    "chapter": 19,
+    "sources": [
+      "https://www.msdvetmanual.com/toxicology/salt-toxicosis/salt-toxicosis-in-animals",
+      "https://www.msdvetmanual.com/special-pet-topics/poisoning/salt-poisoning"
+    ]
+  },
+  {
+    "id": 152,
+    "title": "Cyanide poisoning",
+    "bn": "",
+    "page": 250,
+    "end": 250,
+    "treatment": 372,
+    "visual": 0,
+    "chapter": 19,
+    "sources": [
+      "https://www.msdvetmanual.com/toxicology/cyanide-poisoning/cyanide-poisoning-in-animals",
+      "https://www.msdvetmanual.com/toxicology/nitrate-and-nitrite-poisoning/nitrate-and-nitrite-poisoning-in-animals"
+    ]
+  },
+  {
+    "id": 153,
+    "title": "Heat Stress",
+    "bn": "",
+    "page": 252,
+    "end": 252,
+    "treatment": 374,
+    "visual": 0,
+    "chapter": 20,
+    "sources": [
+      "https://extension.umn.edu/agriculture/animals-and-livestock/dairy/heat-stress-in-dairy-cattle",
+      "https://www.mdpi.com/2225-1154/13/1/18",
+      "https://dairy.extension.wisc.edu/articles/heat-stress-abatement-in-dairy-facilities/"
+    ]
+  },
+  {
+    "id": 154,
+    "title": "Hypothermia",
+    "bn": "",
+    "page": 253,
+    "end": 253,
+    "treatment": 374,
+    "visual": 0,
+    "chapter": 20,
+    "sources": [
+      "https://beef.unl.edu/beefwatch/2023/managing-hypothermia-newborn-calves/",
+      "https://extension.usu.edu/beef/research/warming-a-calf"
+    ]
+  },
+  {
+    "id": 155,
+    "title": "Fracture",
+    "bn": "",
+    "page": 255,
+    "end": 255,
+    "treatment": 376,
+    "visual": 0,
+    "chapter": 21,
+    "sources": [
+      "https://pubmed.ncbi.nlm.nih.gov/18929962/",
+      "https://bdvets.org/javar/5/1/5j3s35",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC6612496/",
+      "https://utbeef.tennessee.edu/livestock-health-limb-fractures-in-calves-repairs-and-outcomes/"
+    ]
+  },
+  {
+    "id": 156,
+    "title": "Dislocation / Luxation",
+    "bn": "",
+    "page": 256,
+    "end": 256,
+    "treatment": 376,
+    "visual": 0,
+    "chapter": 21,
+    "sources": [
+      "https://www.msdvetmanual.com/musculoskeletal-system/lameness-in-cattle/upper-limb-lameness-in-cattle",
+      "https://pubmed.ncbi.nlm.nih.gov/18929962/"
+    ]
+  },
+  {
+    "id": 157,
+    "title": "Traumatic Wounds",
+    "bn": "",
+    "page": 257,
+    "end": 257,
+    "treatment": 377,
+    "visual": 0,
+    "chapter": 21,
+    "sources": [
+      "https://www.fao.org/4/T0690E/t0690e0b.htm",
+      "https://agris.fao.org/search/en/providers/126227/records/691da96911fe42d0c7732e32"
+    ]
+  },
+  {
+    "id": 158,
+    "title": "Severe Hemorrhage",
+    "bn": "তীব্র রক্তপাত",
+    "page": 258,
+    "end": 258,
+    "treatment": 377,
+    "visual": 0,
+    "chapter": 21,
+    "sources": [
+      "https://www.fao.org/4/T0690E/t0690e0b.htm"
+    ]
+  },
+  {
+    "id": 159,
+    "title": "Anaphylaxis",
+    "bn": "অ্যানাফাইল্যাক্সিস",
+    "page": 259,
+    "end": 259,
+    "treatment": 378,
+    "visual": 0,
+    "chapter": 21,
+    "sources": [
+      "https://www.msdvetmanual.com/respiratory-system/non-infectious-respiratory-system-diseases-in-cattle/anaphylaxis-in-cattle",
+      "https://www.squarepharma.com.bd/downloads/Antihista-Vet%20Injection.pdf",
+      "https://www.acmeglobal.com/wp-content/uploads/2021/02/Phenadryl-Vet.pdf"
+    ]
+  },
+  {
+    "id": 160,
+    "title": "Snake Envenomation",
+    "bn": "সাপের কামড়",
+    "page": 260,
+    "end": 260,
+    "treatment": 378,
+    "visual": 0,
+    "chapter": 21,
+    "sources": [
+      "https://www.msdvetmanual.com/toxicology/snakebite/snakebites-in-animals"
+    ]
+  },
+  {
+    "id": 161,
+    "title": "Obstructive Urolithiasis",
+    "bn": "প্রস্রাবের নালিতে পাথর",
+    "page": 262,
+    "end": 263,
+    "treatment": 380,
+    "visual": 0,
+    "chapter": 22,
+    "sources": [
+      "https://www.msdvetmanual.com/urinary-system/noninfectious-diseases-of-the-urinary-system-in-large-animals/urolithiasis-in-ruminants",
+      "https://www.banglajol.info/index.php/BJVM/article/view/26630/17869",
+      "https://pubmed.ncbi.nlm.nih.gov/19825438/"
+    ]
+  },
+  {
+    "id": 162,
+    "title": "Cystitis",
+    "bn": "মূত্রথলির প্রদাহ",
+    "page": 264,
+    "end": 265,
+    "treatment": 380,
+    "visual": 0,
+    "chapter": 22,
+    "sources": [
+      "https://www.msdvetmanual.com/urinary-system/infectious-diseases-of-the-urinary-system-in-large-animals/bovine-cystitis-and-pyelonephritis",
+      "https://doi.org/10.1111/avj.13311",
+      "https://pubmed.ncbi.nlm.nih.gov/19825438/"
+    ]
+  },
+  {
+    "id": 163,
+    "title": "Pyelonephritis",
+    "bn": "কিডনির সংক্রমণ",
+    "page": 266,
+    "end": 267,
+    "treatment": 381,
+    "visual": 0,
+    "chapter": 22,
+    "sources": [
+      "https://www.msdvetmanual.com/multimedia/image/acute-and-chronic-pyelonephritis-cow",
+      "https://www.msdvetmanual.com/urinary-system/infectious-diseases-of-the-urinary-system-in-large-animals/bovine-cystitis-and-pyelonephritis",
+      "https://doi.org/10.1111/avj.13311",
+      "https://pubmed.ncbi.nlm.nih.gov/17363303/",
+      "https://www.mdpi.com/2673-933X/1/1/4"
+    ]
+  },
+  {
+    "id": 164,
+    "title": "Acute Kidney Injury (AKI)",
+    "bn": "কিডনির তীব্র ক্ষতি",
+    "page": 268,
+    "end": 269,
+    "treatment": 381,
+    "visual": 0,
+    "chapter": 22,
+    "sources": [
+      "https://pubmed.ncbi.nlm.nih.gov/29898249/",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC7873366/",
+      "https://pubmed.ncbi.nlm.nih.gov/3693019/",
+      "https://www.msdvetmanual.com/urinary-system/noninfectious-diseases-of-the-urinary-system-in-large-animals/urolithiasis-in-ruminants"
+    ]
+  }
+]

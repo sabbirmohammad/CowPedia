@@ -11,3 +11,6 @@ local.properties
 *.aab
 .env
 .DS_Store
+
+# Local copy of the supplied Personal Study Edition
+/app/src/main/assets/study/CowPedia_Clinical_Textbook_Edition.pdf

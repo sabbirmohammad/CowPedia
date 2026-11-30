@@ -35,3 +35,41 @@ test('preserves the provider quota error without returning any output', async ()
     { status: 429, code: 'rate_limited' }
   );
 });
+
+test('retries a transient Google outage once and preserves the original note', async () => {
+  let attempts = 0;
+  const fetchApi = async () => {
+    attempts++;
+    if (attempts === 1) return new Response(null, { status: 503 });
+    return Response.json({ candidates: [
+      { finishReason: 'STOP', content: { parts: [{ text: '{"assignments":[{"line":0,"category":"timing"}]}' }] } }
+    ] });
+  };
+  const result = await organizeWithGemini(['গতকাল থেকে'], { key: 'test-only', model: 'test', fetchApi, retryDelay: async () => {} });
+  assert.equal(attempts, 2);
+  assert.deepEqual(result, [{ text: 'গতকাল থেকে', category: 'timing' }]);
+});
+
+test('does not retry a blocked or quota-limited request', async () => {
+  const outcomes = [
+    [() => new Response(null, { status: 429 }), 'rate_limited'],
+    [() => Response.json({ promptFeedback: { blockReason: 'SAFETY' } }), 'provider_blocked']
+  ];
+  for (const [respond, code] of outcomes) {
+    let attempts = 0;
+    await assert.rejects(organizeWithGemini(['note'], {
+      key: 'test-only', model: 'test', fetchApi: async () => { attempts++; return respond(); }
+    }), { code });
+    assert.equal(attempts, 1);
+  }
+});
+
+test('surfaces the service outage after the retry budget is exhausted', async () => {
+  let attempts = 0;
+  await assert.rejects(organizeWithGemini(['note'], {
+    key: 'test-only', model: 'test',
+    fetchApi: async () => { attempts++; return new Response(null, { status: 504 }); },
+    retryDelay: async () => {}
+  }), { code: 'provider_unavailable', status: 503 });
+  assert.equal(attempts, 2);
+});

@@ -1,10 +1,14 @@
 package org.cowpedia.app.feature.farm
 
+import android.net.Uri
+import java.io.IOException
 import androidx.lifecycle.SavedStateHandle
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import kotlinx.coroutines.flow.*
 import kotlinx.coroutines.launch
+import kotlinx.coroutines.delay
+import org.cowpedia.app.data.farm.nextFarmDay
 import org.cowpedia.app.data.farm.FarmRecord
 import org.cowpedia.app.data.farm.FarmRepository
 import org.cowpedia.app.data.farm.FarmStorageException
@@ -24,6 +28,48 @@ internal data class FarmUiState(
 }
 
 internal class FarmViewModel(private val repository: FarmRepository, private val state: SavedStateHandle) : ViewModel() {
+    val cattle = repository.cattle.stateIn(viewModelScope, SharingStarted.WhileSubscribed(5000), emptyList())
+    val dueReminders = combine(repository.reminders, cattle, flow {
+        while (true) {
+            emit(nextFarmDay(System.currentTimeMillis()))
+            delay(30_000)
+        }
+    }) { reminders, profiles, cutoff ->
+        val active = profiles.filterNot { it.archived }.map { it.id }.toHashSet()
+        reminders.count { !it.done && it.at < cutoff && it.cattleId in active }
+    }.stateIn(viewModelScope, SharingStarted.WhileSubscribed(5000), 0)
+
+    private val photoDraft = MutableStateFlow<ByteArray?>(null)
+    val draftPhoto = photoDraft.asStateFlow()
+    private val readingPhoto = MutableStateFlow(false)
+    val photoLoading = readingPhoto.asStateFlow()
+    private val mutablePhotoFailed = MutableStateFlow(false)
+    val photoFailed = mutablePhotoFailed.asStateFlow()
+
+    fun choosePhoto(uri: Uri) {
+        if (readingPhoto.value || status.value == WriteStatus.WRITING) return
+        mutablePhotoFailed.value = false
+        readingPhoto.value = true
+        viewModelScope.launch {
+            try {
+                photoDraft.value = repository.copyPhoto(uri)
+            } catch (_: IOException) {
+                mutablePhotoFailed.value = true
+            } catch (_: SecurityException) {
+                mutablePhotoFailed.value = true
+            } finally {
+                readingPhoto.value = false
+            }
+        }
+    }
+
+    fun removePhoto() {
+        photoDraft.value = null
+        mutablePhotoFailed.value = false
+    }
+
+    suspend fun photo(id: String) = repository.photo(id)
+
     private val animal = state.getStateFlow("animal", "")
     private val note = state.getStateFlow("note", "")
     private val selectedId = state.getStateFlow("recordId", 0L)
@@ -52,9 +98,10 @@ internal class FarmViewModel(private val repository: FarmRepository, private val
     fun save() {
         val tag = animal.value
         val text = note.value
-        if (!RecordRules.valid(tag, text)) return
+        if (readingPhoto.value || !RecordRules.valid(tag, text)) return
         write {
-            repository.save(tag, text)
+            repository.save(tag, text, photoDraft.value)
+            removePhoto()
             state["animal"] = ""
             state["note"] = ""
         }
@@ -66,6 +113,11 @@ internal class FarmViewModel(private val repository: FarmRepository, private val
             if (repository.update(id, tag, text)) state["recordId"] = 0L
             else status.value = WriteStatus.FAILED
         }
+    }
+
+    fun link(id: Long, cattleId: Long) = write {
+        if (repository.link(id, cattleId)) state["recordId"] = 0L
+        else status.value = WriteStatus.FAILED
     }
 
     fun delete(id: Long) = write {

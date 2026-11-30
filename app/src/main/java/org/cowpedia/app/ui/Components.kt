@@ -33,6 +33,16 @@ internal fun ActionCard(
     ink: Color = MaterialTheme.colorScheme.onPrimaryContainer,
     onClick: () -> Unit
 ) {
+    ActionCard(title, stringResource(description), icon, tone, ink, onClick)
+}
+
+@Composable
+internal fun ActionCard(
+    title: Int, description: String, icon: Int,
+    tone: Color = MaterialTheme.colorScheme.primaryContainer,
+    ink: Color = MaterialTheme.colorScheme.onPrimaryContainer,
+    onClick: () -> Unit
+) {
     OutlinedCard(
         onClick = onClick, modifier = Modifier.fillMaxWidth(), shape = RoundedCornerShape(20.dp),
         colors = CardDefaults.outlinedCardColors(containerColor = MaterialTheme.colorScheme.surfaceContainerLowest),
@@ -45,7 +55,7 @@ internal fun ActionCard(
             }
             Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(3.dp)) {
                 Text(stringResource(title), style = MaterialTheme.typography.titleMedium)
-                Text(stringResource(description), style = MaterialTheme.typography.bodySmall,
+                Text(description, style = MaterialTheme.typography.bodySmall,
                     color = MaterialTheme.colorScheme.onSurfaceVariant)
             }
             Icon(Icons.AutoMirrored.Filled.KeyboardArrowRight, null, tint = MaterialTheme.colorScheme.onSurfaceVariant)

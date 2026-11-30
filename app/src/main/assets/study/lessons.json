@@ -1,0 +1,4216 @@
+{
+  "1": {
+    "name": "ক্ষুরা রোগ",
+    "bn": {
+      "overview": "মুখ ও ক্ষুরে ব্যথাযুক্ত ফোসকা বা ক্ষত হতে পারে।",
+      "signs": [
+        "জ্বর",
+        "অতিরিক্ত লালা",
+        "মুখ বা ক্ষুরে ফোসকা",
+        "খোঁড়ানো",
+        "দুধ কমে যাওয়া"
+      ],
+      "care": "সন্দেহ হলে পশুর চলাচল সীমিত করে প্রাণিসম্পদ কর্তৃপক্ষকে জানান। চিকিৎসক ব্যথা, পানিশূন্যতা ও জটিলতা মূল্যায়ন করেন।",
+      "medicine": "ওষুধের আলোচনা মূলত ব্যথা ও জটিলতা নিয়ন্ত্রণ নিয়ে।",
+      "takeaway": "মুখ ও ক্ষুরের ক্ষত একসঙ্গে দেখা গেলে খামারের অন্য পশুকেও পর্যবেক্ষণ করা জরুরি।"
+    },
+    "en": {
+      "overview": "Painful blisters and erosions can affect the mouth and feet.",
+      "signs": [
+        "Fever",
+        "Excess salivation",
+        "Blisters around the mouth or feet",
+        "Lameness",
+        "Reduced milk yield"
+      ],
+      "care": "On suspicion, limit animal movement and notify the livestock authority. A veterinarian assesses pain, dehydration and complications.",
+      "medicine": "The book discusses medicines for pain and complications.",
+      "takeaway": "Similar signs across several animals are important to report."
+    }
+  },
+  "2": {
+    "name": "লামপি স্কিন রোগ",
+    "bn": {
+      "overview": "ত্বকের গভীরে শক্ত গুটি দেখা যায়। গুটির কিছু অংশ পরে ক্ষতে পরিণত হতে পারে।",
+      "signs": [
+        "জ্বর",
+        "ত্বকে শক্ত গুটি",
+        "লসিকাগ্রন্থি ফোলা",
+        "পা বা ওলান ফোলা",
+        "দুধ কমে যাওয়া"
+      ],
+      "care": "পশুচিকিৎসক ক্ষত, ব্যথা, পানিশূন্যতা ও দ্বিতীয় সংক্রমণ মূল্যায়ন করেন।",
+      "medicine": "ব্যথা ও ক্ষতের পরিচর্যা এবং প্রয়োজনে দ্বিতীয় সংক্রমণের চিকিৎসা বইয়ে আলোচিত।",
+      "takeaway": "গুটি কেটে বা ফাটিয়ে পরীক্ষা করবেন না।"
+    },
+    "en": {
+      "overview": "Firm skin nodules can develop into wounds.",
+      "signs": [
+        "Fever",
+        "Firm skin nodules",
+        "Enlarged lymph nodes",
+        "Swollen legs or udder",
+        "Reduced milk yield"
+      ],
+      "care": "A veterinarian assesses wounds, pain, hydration and secondary infection.",
+      "medicine": "The book discusses pain relief, wound care and treatment of secondary infection when indicated.",
+      "takeaway": "Avoid cutting or squeezing nodules."
+    }
+  },
+  "3": {
+    "name": "জলাতঙ্ক",
+    "bn": {
+      "overview": "আচরণ ও চলাফেরায় পরিবর্তন এবং গিলতে অসুবিধা হতে পারে।",
+      "signs": [
+        "আচরণ বদল",
+        "অস্বাভাবিক ডাক",
+        "গিলতে অসুবিধা",
+        "অতিরিক্ত লালা",
+        "টলমল হাঁটা"
+      ],
+      "care": "পশুর মুখ পরীক্ষা করতে যাবেন না। মানুষ ও অন্য পশুকে দূরে রেখে কর্তৃপক্ষ ও পশুচিকিৎসকের সঙ্গে যোগাযোগ করুন।",
+      "medicine": "বইয়ে টিকাদানকে প্রতিরোধের অংশ হিসেবে বর্ণনা করা হয়েছে।",
+      "takeaway": "অতিরিক্ত লালা ও গিলতে কষ্ট দেখা গেলে সরাসরি সংস্পর্শ এড়ানো জরুরি।"
+    },
+    "en": {
+      "overview": "Changes in behavior, gait and swallowing are possible.",
+      "signs": [
+        "Behavior changes",
+        "Unusual vocalization",
+        "Difficulty swallowing",
+        "Excess saliva",
+        "Unsteady gait"
+      ],
+      "care": "Keep people and other animals away and contact the livestock authority and veterinarian. Avoid examining the mouth.",
+      "medicine": "The book presents vaccination under prevention.",
+      "takeaway": "Excess saliva with impaired swallowing is a reason to avoid direct contact."
+    }
+  },
+  "4": {
+    "name": "তিন দিনের জ্বর",
+    "bn": {
+      "overview": "হঠাৎ জ্বর ও শরীর শক্ত হয়ে চলার অসুবিধা দেখা দিতে পারে।",
+      "signs": [
+        "হঠাৎ জ্বর",
+        "শক্ত হয়ে হাঁটা",
+        "কাঁপুনি",
+        "লালা পড়া",
+        "দুধ কমে যাওয়া"
+      ],
+      "care": "ব্যথা, পানিশূন্যতা এবং শুয়ে পড়া পশুর পরিচর্যা মূল্যায়ন করেন পশুচিকিৎসক।",
+      "medicine": "বইয়ে নির্বাচিত ব্যথা ও প্রদাহনাশকের কথা আছে।",
+      "takeaway": "পশু উঠে দাঁড়াতে না পারলে দ্রুত মূল্যায়ন জরুরি।"
+    },
+    "en": {
+      "overview": "Sudden fever and stiffness can make walking difficult.",
+      "signs": [
+        "Sudden fever",
+        "Stiff gait",
+        "Tremors",
+        "Salivation",
+        "Reduced milk yield"
+      ],
+      "care": "The veterinarian assesses pain, hydration and care for recumbency.",
+      "medicine": "The book discusses selected anti-inflammatory medicines for symptoms.",
+      "takeaway": "Inability to rise warrants prompt assessment."
+    }
+  },
+  "5": {
+    "name": "বোভাইন ভাইরাল ডায়রিয়া",
+    "bn": {
+      "overview": "রোগের লক্ষণ ও তীব্রতা ভিন্ন হতে পারে এবং কিছু পশু লক্ষণহীন থাকে।",
+      "signs": [
+        "জ্বর",
+        "ডায়রিয়া",
+        "মুখে ক্ষয়",
+        "দুধ কমে যাওয়া",
+        "গর্ভপাত"
+      ],
+      "care": "তরল, পুষ্টি ও জটিলতার সহায়ক পরিচর্যা এবং পালভিত্তিক পরিকল্পনা দরকার হতে পারে।",
+      "medicine": "বইয়ে দ্বিতীয় ব্যাকটেরিয়াল সংক্রমণের জন্য নির্বাচিত চিকিৎসার আলোচনা রয়েছে।",
+      "takeaway": "লক্ষণ ছাড়াও সংক্রমণ থাকতে পারে।"
+    },
+    "en": {
+      "overview": "Signs and severity vary. Some infected cattle show no outward signs.",
+      "signs": [
+        "Fever",
+        "Diarrhea",
+        "Mouth erosions",
+        "Reduced milk yield",
+        "Abortion"
+      ],
+      "care": "Veterinary care can include fluid and nutritional support as well as a herd-level plan.",
+      "medicine": "The book discusses selected treatment for secondary bacterial complications.",
+      "takeaway": "An absence of obvious signs does not establish infection status."
+    }
+  },
+  "6": {
+    "name": "সংক্রামক রাইনোট্রাকিয়াইটিস",
+    "bn": {
+      "overview": "সংক্রামক রাইনোট্রাকিয়াইটিস সম্পর্কে বইয়ে বর্ণিত লক্ষণগুলোর মধ্যে রয়েছে জ্বর ও নাক লাল হওয়া।",
+      "signs": [
+        "জ্বর",
+        "নাক লাল হওয়া",
+        "নাক দিয়ে স্রাব",
+        "কাশি"
+      ],
+      "care": "পশুচিকিৎসক শ্বাসের অবস্থা ও দ্বিতীয় সংক্রমণ মূল্যায়ন করেন।",
+      "medicine": "বইয়ে সহায়ক পরিচর্যা এবং ব্যাকটেরিয়াল জটিলতায় পশুচিকিৎসকের নির্বাচিত ওষুধের আলোচনা আছে।",
+      "takeaway": "পশুচিকিৎসক শ্বাসের অবস্থা ও দ্বিতীয় সংক্রমণ মূল্যায়ন করেন।"
+    },
+    "en": {
+      "overview": "The profile describes fever and red nose.",
+      "signs": [
+        "Fever",
+        "Red nose",
+        "Nasal discharge",
+        "Cough"
+      ],
+      "care": "Care addresses respiratory illness and possible secondary infection.",
+      "medicine": "The book discusses supportive care and veterinarian-selected antimicrobials for bacterial complications.",
+      "takeaway": "Care addresses respiratory illness and possible secondary infection."
+    }
+  },
+  "7": {
+    "name": "গরুর আঁচিল",
+    "bn": {
+      "overview": "ত্বকে গোল বা ফুলকপির মতো উঁচু বৃদ্ধি তৈরি হতে পারে।",
+      "signs": [
+        "গোল বা ফুলকপির মতো আঁচিল",
+        "মাথা বা ঘাড়ে বৃদ্ধি",
+        "ওলান বা বাটে আঁচিল",
+        "দোহনে বাধা"
+      ],
+      "care": "ছোট সমস্যাহীন আঁচিল পর্যবেক্ষণ করা হয়। ক্ষত বা দোহনের সমস্যা হলে পশুচিকিৎসক মূল্যায়ন করেন।",
+      "medicine": "ওষুধের আলোচনা মূলত জটিলতা বা দ্বিতীয় সংক্রমণ নিয়ে।",
+      "takeaway": "বাটের আঁচিলের ক্ষেত্রে দোহন বাধাগ্রস্ত হচ্ছে কি না লক্ষ্য করুন।"
+    },
+    "en": {
+      "overview": "Raised, round or cauliflower-like growths may form on the skin.",
+      "signs": [
+        "Round or cauliflower-like warts",
+        "Growths on the head or neck",
+        "Udder or teat warts",
+        "Difficulty milking"
+      ],
+      "care": "Small uncomplicated warts can be monitored. Trauma or interference with milking warrants veterinary evaluation.",
+      "medicine": "The book's medication discussion centers on complications or secondary infection.",
+      "takeaway": "Note whether teat lesions interfere with milking."
+    }
+  },
+  "8": {
+    "name": "রেসপিরেটরি সিনসিশিয়াল ভাইরাস সংক্রমণ",
+    "bn": {
+      "overview": "রেসপিরেটরি সিনসিশিয়াল ভাইরাস সংক্রমণ সম্পর্কে বইয়ে বর্ণিত লক্ষণগুলোর মধ্যে রয়েছে কাশি ও জ্বর।",
+      "signs": [
+        "কাশি",
+        "জ্বর",
+        "নাক দিয়ে পানি",
+        "খাদ্য গ্রহণ কম"
+      ],
+      "care": "শ্বাসকষ্ট বাড়ছে কি না দেখে সহায়ক চিকিৎসার প্রয়োজন নির্ধারণ করা হয়।",
+      "medicine": "বইয়ে সহায়ক পরিচর্যা এবং ব্যাকটেরিয়াল জটিলতায় পশুচিকিৎসকের নির্বাচিত ওষুধের আলোচনা আছে।",
+      "takeaway": "শ্বাসকষ্ট বাড়ছে কি না দেখে সহায়ক চিকিৎসার প্রয়োজন নির্ধারণ করা হয়।"
+    },
+    "en": {
+      "overview": "The profile describes cough and fever.",
+      "signs": [
+        "Cough",
+        "Fever",
+        "Runny nose",
+        "Reduced intake"
+      ],
+      "care": "Worsening respiratory effort guides assessment for supportive care.",
+      "medicine": "The book discusses supportive care and veterinarian-selected antimicrobials for bacterial complications.",
+      "takeaway": "Worsening respiratory effort guides assessment for supportive care."
+    }
+  },
+  "9": {
+    "name": "প্যারাইনফ্লুয়েঞ্জা ৩",
+    "bn": {
+      "overview": "প্যারাইনফ্লুয়েঞ্জা ৩ সম্পর্কে বইয়ে বর্ণিত লক্ষণগুলোর মধ্যে রয়েছে নাক ও চোখ দিয়ে পানি ও হালকা জ্বর।",
+      "signs": [
+        "নাক ও চোখ দিয়ে পানি",
+        "হালকা জ্বর",
+        "কাশি"
+      ],
+      "care": "মৃদু অসুস্থতায় পরিচর্যা এবং জটিলতা পর্যবেক্ষণ গুরুত্বপূর্ণ।",
+      "medicine": "বইয়ে সহায়ক পরিচর্যা এবং ব্যাকটেরিয়াল জটিলতায় পশুচিকিৎসকের নির্বাচিত ওষুধের আলোচনা আছে।",
+      "takeaway": "মৃদু অসুস্থতায় পরিচর্যা এবং জটিলতা পর্যবেক্ষণ গুরুত্বপূর্ণ।"
+    },
+    "en": {
+      "overview": "The profile describes nasal and eye discharge and mild fever.",
+      "signs": [
+        "Nasal and eye discharge",
+        "Mild fever",
+        "Cough"
+      ],
+      "care": "Mild illness calls for supportive care and monitoring for complications.",
+      "medicine": "The book discusses supportive care and veterinarian-selected antimicrobials for bacterial complications.",
+      "takeaway": "Mild illness calls for supportive care and monitoring for complications."
+    }
+  },
+  "10": {
+    "name": "বোভাইন লিউকোসিস",
+    "bn": {
+      "overview": "বোভাইন লিউকোসিস সম্পর্কে বইয়ে বর্ণিত লক্ষণগুলোর মধ্যে রয়েছে দীর্ঘদিন লক্ষণহীন ও ওজন কমা।",
+      "signs": [
+        "দীর্ঘদিন লক্ষণহীন",
+        "ওজন কমা",
+        "লসিকাগ্রন্থি বড় হওয়া"
+      ],
+      "care": "পালের ব্যবস্থাপনা পরীক্ষার ফল ও আক্রান্ত পশুর অবস্থা অনুযায়ী হয়।",
+      "medicine": "বইয়ে পাল ব্যবস্থাপনা বা সরকারি নিয়ন্ত্রণকে গুরুত্ব দেওয়া হয়েছে। নিয়মিত ব্যবহারের নিরাময়কারী ওষুধ প্রতিষ্ঠিত নয়।",
+      "takeaway": "পালের ব্যবস্থাপনা পরীক্ষার ফল ও আক্রান্ত পশুর অবস্থা অনুযায়ী হয়।"
+    },
+    "en": {
+      "overview": "The profile describes long symptom-free period and weight loss.",
+      "signs": [
+        "Long symptom-free period",
+        "Weight loss",
+        "Enlarged lymph nodes"
+      ],
+      "care": "Testing and the condition of affected cattle guide herd management.",
+      "medicine": "The book emphasizes herd management or official control. It does not establish a routine curative medicine for this condition.",
+      "takeaway": "Testing and the condition of affected cattle guide herd management."
+    }
+  },
+  "11": {
+    "name": "ম্যালিগন্যান্ট ক্যাটারাল ফিভার",
+    "bn": {
+      "overview": "ম্যালিগন্যান্ট ক্যাটারাল ফিভার সম্পর্কে বইয়ে বর্ণিত লক্ষণগুলোর মধ্যে রয়েছে তীব্র জ্বর ও চোখ ও নাক দিয়ে পানি।",
+      "signs": [
+        "তীব্র জ্বর",
+        "চোখ ও নাক দিয়ে পানি",
+        "আলো সহ্য না হওয়া"
+      ],
+      "care": "খাবার গ্রহণ ও ব্যথা মূল্যায়ন করে পশুর আরাম ও কল্যাণকে অগ্রাধিকার দেওয়া হয়।",
+      "medicine": "বইয়ে পাল ব্যবস্থাপনা বা সরকারি নিয়ন্ত্রণকে গুরুত্ব দেওয়া হয়েছে। নিয়মিত ব্যবহারের নিরাময়কারী ওষুধ প্রতিষ্ঠিত নয়।",
+      "takeaway": "খাবার গ্রহণ ও ব্যথা মূল্যায়ন করে পশুর আরাম ও কল্যাণকে অগ্রাধিকার দেওয়া হয়।"
+    },
+    "en": {
+      "overview": "The profile describes high fever and eye and nasal discharge.",
+      "signs": [
+        "High fever",
+        "Eye and nasal discharge",
+        "Light sensitivity"
+      ],
+      "care": "Assess intake and pain to guide comfort and welfare decisions.",
+      "medicine": "The book emphasizes herd management or official control. It does not establish a routine curative medicine for this condition.",
+      "takeaway": "Assess intake and pain to guide comfort and welfare decisions."
+    }
+  },
+  "12": {
+    "name": "বিলুপ্ত গোপ্লেগ",
+    "bn": {
+      "overview": "বিলুপ্ত গোপ্লেগ সম্পর্কে বইয়ে বর্ণিত লক্ষণগুলোর মধ্যে রয়েছে ঐতিহাসিক বিবরণে জ্বর ও চোখ ও নাক দিয়ে স্রাব।",
+      "signs": [
+        "ঐতিহাসিক বিবরণে জ্বর",
+        "চোখ ও নাক দিয়ে স্রাব",
+        "মুখে ক্ষত"
+      ],
+      "care": "এটি বিলুপ্ত রোগের ঐতিহাসিক পাঠ। সন্দেহজনক ঘটনা সরকারি প্রাণিসম্পদ কর্তৃপক্ষ মূল্যায়ন করে।",
+      "medicine": "বইয়ে পাল ব্যবস্থাপনা বা সরকারি নিয়ন্ত্রণকে গুরুত্ব দেওয়া হয়েছে। নিয়মিত ব্যবহারের নিরাময়কারী ওষুধ প্রতিষ্ঠিত নয়।",
+      "takeaway": "এটি বিলুপ্ত রোগের ঐতিহাসিক পাঠ। সন্দেহজনক ঘটনা সরকারি প্রাণিসম্পদ কর্তৃপক্ষ মূল্যায়ন করে।"
+    },
+    "en": {
+      "overview": "The profile describes historical fever and eye and nasal discharge.",
+      "signs": [
+        "Historical fever",
+        "Eye and nasal discharge",
+        "Oral lesions"
+      ],
+      "care": "This historical lesson concerns an eradicated disease. Suspected events require official veterinary assessment.",
+      "medicine": "The book emphasizes herd management or official control. It does not establish a routine curative medicine for this condition.",
+      "takeaway": "This historical lesson concerns an eradicated disease. Suspected events require official veterinary assessment."
+    }
+  },
+  "13": {
+    "name": "তড়কা বা অ্যানথ্রাক্স",
+    "bn": {
+      "overview": "কখনও আগাম লক্ষণ ছাড়াই পশু মারা যেতে পারে।",
+      "signs": [
+        "হঠাৎ মৃত্যু",
+        "জ্বর",
+        "দুর্বলতা",
+        "শ্বাসকষ্ট",
+        "দেহের ছিদ্র দিয়ে কখনও রক্তপাত"
+      ],
+      "care": "মৃতদেহ স্পর্শ বা কাটাছেঁড়া না করে প্রাণিসম্পদ কর্তৃপক্ষের সঙ্গে যোগাযোগ করুন।",
+      "medicine": "জীবিত পশুর চিকিৎসা এবং খামারের ব্যবস্থাপনা কর্তৃপক্ষ ও পশুচিকিৎসকের তত্ত্বাবধানে হয়।",
+      "takeaway": "রক্তপাত দেখা না গেলেও সন্দেহ বাদ দেওয়া যায় না।"
+    },
+    "en": {
+      "overview": "Sudden death can occur before visible signs.",
+      "signs": [
+        "Sudden death",
+        "Fever",
+        "Weakness",
+        "Breathing difficulty",
+        "Occasional bleeding from body openings"
+      ],
+      "care": "Contact the livestock authority and avoid touching or opening the carcass.",
+      "medicine": "The livestock authority and veterinarian direct treatment and farm management.",
+      "takeaway": "Visible bleeding may be absent."
+    }
+  },
+  "14": {
+    "name": "গলাফোলা",
+    "bn": {
+      "overview": "গলা ও বুকের সামনের অংশ দ্রুত ফুলতে পারে।",
+      "signs": [
+        "হঠাৎ জ্বর",
+        "গলা ফোলা",
+        "বুকের সামনে ফোলা",
+        "অতিরিক্ত লালা",
+        "শ্বাসকষ্ট"
+      ],
+      "care": "শ্বাসকষ্ট বা দ্রুত বাড়তে থাকা ফোলায় জরুরি পশুচিকিৎসা দরকার। শ্বাস ও শকের চিকিৎসা প্রয়োজন হতে পারে।",
+      "medicine": "বইয়ে প্রাথমিক পর্যায়ে পশুচিকিৎসকের নির্বাচিত অ্যান্টিমাইক্রোবিয়াল চিকিৎসার কথা আছে।",
+      "takeaway": "গলা ফোলা ও শ্বাসকষ্ট একসঙ্গে হলে দেরি করা বিপজ্জনক।"
+    },
+    "en": {
+      "overview": "Swelling around the throat and brisket can progress rapidly.",
+      "signs": [
+        "Sudden fever",
+        "Throat swelling",
+        "Brisket swelling",
+        "Salivation",
+        "Breathing difficulty"
+      ],
+      "care": "Rapid swelling or breathing difficulty needs urgent veterinary assessment. Respiratory or shock support may be needed.",
+      "medicine": "The book discusses early, veterinarian-selected antimicrobial care.",
+      "takeaway": "Rapid throat swelling with respiratory distress is urgent."
+    }
+  },
+  "15": {
+    "name": "বাদলা রোগ",
+    "bn": {
+      "overview": "বড় পেশিতে ব্যথাযুক্ত ফোলা ও হঠাৎ খোঁড়ানো দেখা যায়।",
+      "signs": [
+        "জ্বর",
+        "হঠাৎ খোঁড়ানো",
+        "পেশি ফুলে ব্যথা",
+        "দ্রুত দুর্বল হয়ে পড়া"
+      ],
+      "care": "দ্রুত পশুচিকিৎসকের মূল্যায়ন প্রয়োজন। রোগ বাড়লে চিকিৎসার ফল খারাপ হতে পারে।",
+      "medicine": "বইয়ে দ্রুত শুরু করা পশুচিকিৎসকের নির্বাচিত অ্যান্টিবায়োটিক এবং সহায়ক পরিচর্যার আলোচনা আছে।",
+      "takeaway": "মৃত পশুর দেহ পরীক্ষা করার সিদ্ধান্ত কর্তৃপক্ষ ও পশুচিকিৎসকের।"
+    },
+    "en": {
+      "overview": "Large muscle groups may swell painfully and lameness can begin suddenly.",
+      "signs": [
+        "Fever",
+        "Sudden lameness",
+        "Painful muscle swelling",
+        "Rapid deterioration"
+      ],
+      "care": "Seek urgent veterinary assessment. Advanced disease has a poor outlook.",
+      "medicine": "The book discusses early veterinarian-selected antibiotics and supportive care.",
+      "takeaway": "The livestock authority and veterinarian decide how to handle a carcass."
+    }
+  },
+  "16": {
+    "name": "ব্রুসেলোসিস",
+    "bn": {
+      "overview": "গর্ভপাতের সঙ্গে সম্পর্কিত। কিছু আক্রান্ত পশুর বাইরে থেকে লক্ষণ বোঝা যায় না।",
+      "signs": [
+        "গর্ভের শেষ দিকে গর্ভপাত",
+        "দুর্বল বা মৃত বাছুর",
+        "গর্ভফুল আটকে যাওয়া"
+      ],
+      "care": "গর্ভপাত হলে প্রাণিসম্পদ কর্তৃপক্ষ ও পশুচিকিৎসককে জানান। গর্ভপাতের উপাদান থেকে মানুষকে দূরে রাখুন।",
+      "medicine": "বইয়ে খামার ও প্রাণিসম্পদ কর্তৃপক্ষের নিয়ন্ত্রণ পরিকল্পনাকে অগ্রাধিকার দেওয়া হয়েছে।",
+      "takeaway": "গর্ভপাতের সময়, পশুর পরিচয় ও একই ধরনের ঘটনা লিখে রাখুন।"
+    },
+    "en": {
+      "overview": "It is associated with abortion, and outward signs may be absent.",
+      "signs": [
+        "Late abortion",
+        "Weak or stillborn calf",
+        "Retained fetal membranes"
+      ],
+      "care": "Report abortion to the veterinarian and livestock authority. Keep people away from abortion material.",
+      "medicine": "The book prioritizes herd management and official control programs.",
+      "takeaway": "Record when it occurred, which cow was affected and whether there were similar cases."
+    }
+  },
+  "17": {
+    "name": "গরুর যক্ষ্মা",
+    "bn": {
+      "overview": "গরুর যক্ষ্মা সম্পর্কে বইয়ে বর্ণিত লক্ষণগুলোর মধ্যে রয়েছে দীর্ঘস্থায়ী কাশি ও ওজন কমা।",
+      "signs": [
+        "দীর্ঘস্থায়ী কাশি",
+        "ওজন কমা",
+        "দুর্বলতা"
+      ],
+      "care": "পালের পরীক্ষা ও সরকারি রোগনিয়ন্ত্রণ কর্মসূচি ব্যবস্থাপনার ভিত্তি।",
+      "medicine": "বইয়ে পাল ব্যবস্থাপনা বা সরকারি নিয়ন্ত্রণকে গুরুত্ব দেওয়া হয়েছে। নিয়মিত ব্যবহারের নিরাময়কারী ওষুধ প্রতিষ্ঠিত নয়।",
+      "takeaway": "পালের পরীক্ষা ও সরকারি রোগনিয়ন্ত্রণ কর্মসূচি ব্যবস্থাপনার ভিত্তি।"
+    },
+    "en": {
+      "overview": "The profile describes chronic cough and weight loss.",
+      "signs": [
+        "Chronic cough",
+        "Weight loss",
+        "Weakness"
+      ],
+      "care": "Herd testing and official disease control guide management.",
+      "medicine": "The book emphasizes herd management or official control. It does not establish a routine curative medicine for this condition.",
+      "takeaway": "Herd testing and official disease control guide management."
+    }
+  },
+  "18": {
+    "name": "জনিস রোগ",
+    "bn": {
+      "overview": "খাওয়ার রুচি থাকা সত্ত্বেও দীর্ঘদিন ওজন কমতে পারে।",
+      "signs": [
+        "ক্রমশ ওজন কমা",
+        "দীর্ঘস্থায়ী পাতলা পায়খানা",
+        "দুধ কমে যাওয়া"
+      ],
+      "care": "পরীক্ষার ফল, পশুর কল্যাণ ও পালভিত্তিক ব্যবস্থাপনা বিবেচনা করা হয়।",
+      "medicine": "বইয়ে দীর্ঘমেয়াদি অ্যান্টিবায়োটিক দিয়ে পালকে রোগমুক্ত করার নির্ভরযোগ্যতার প্রমাণ নেই বলে উল্লেখ আছে।",
+      "takeaway": "ওজন ও মলের পরিবর্তনের সময়রেখা চিকিৎসকের কাজে লাগে।"
+    },
+    "en": {
+      "overview": "Persistent weight loss can occur despite continued appetite.",
+      "signs": [
+        "Progressive weight loss",
+        "Chronic loose stool",
+        "Falling milk yield"
+      ],
+      "care": "The veterinarian considers testing, animal welfare and herd management.",
+      "medicine": "The book describes a lack of dependable herd clearance through prolonged antibiotics.",
+      "takeaway": "A timeline of weight and stool changes helps the assessment."
+    }
+  },
+  "19": {
+    "name": "লেপ্টোস্পাইরোসিস",
+    "bn": {
+      "overview": "প্রজনন সমস্যা বা তীব্র অসুস্থতা দেখা দিতে পারে।",
+      "signs": [
+        "গর্ভপাত",
+        "দুর্বল বাছুর",
+        "দুধ কমা",
+        "জ্বর",
+        "কখনও জন্ডিস বা রক্তশূন্যতা"
+      ],
+      "care": "অসুস্থতার ধরন ও পরীক্ষার ভিত্তিতে পশুচিকিৎসক চিকিৎসা নির্ধারণ করেন।",
+      "medicine": "সংক্রমণের পর্যায় ও পশুর অবস্থা ওষুধ নির্বাচনে গুরুত্বপূর্ণ।",
+      "takeaway": "গর্ভপাত বা হঠাৎ দুধ কমে গেলে ঘটনাটি লিখে রাখুন।"
+    },
+    "en": {
+      "overview": "Reproductive problems or acute illness can occur.",
+      "signs": [
+        "Abortion",
+        "Weak calves",
+        "Reduced milk",
+        "Fever",
+        "Sometimes jaundice or anemia"
+      ],
+      "care": "The veterinarian assesses the presentation and tests before deciding on treatment.",
+      "medicine": "Stage of infection and clinical condition affect medicine selection.",
+      "takeaway": "Record abortions and sudden changes in milk production."
+    }
+  },
+  "20": {
+    "name": "সালমোনেলোসিস",
+    "bn": {
+      "overview": "সালমোনেলোসিস সম্পর্কে বইয়ে বর্ণিত লক্ষণগুলোর মধ্যে রয়েছে জ্বর ও রুচি কমা।",
+      "signs": [
+        "জ্বর",
+        "রুচি কমা",
+        "দুর্গন্ধযুক্ত পাতলা মল"
+      ],
+      "care": "পানিশূন্যতা মূল্যায়ন জরুরি। সার্বিক অসুস্থতা থাকলে পশুচিকিৎসক সেপসিস মূল্যায়ন করেন।",
+      "medicine": "তরল ও ইলেকট্রোলাইটের ঘাটতি পূরণ গুরুত্বপূর্ণ। পশুর অবস্থা দেখে চিকিৎসক প্রয়োগপথ ও পর্যবেক্ষণ নির্ধারণ করেন।",
+      "takeaway": "পানিশূন্যতা মূল্যায়ন জরুরি। সার্বিক অসুস্থতা থাকলে পশুচিকিৎসক সেপসিস মূল্যায়ন করেন।"
+    },
+    "en": {
+      "overview": "The profile describes fever and poor appetite.",
+      "signs": [
+        "Fever",
+        "Poor appetite",
+        "Foul diarrhea"
+      ],
+      "care": "Hydration is a priority. Systemic illness warrants assessment for sepsis.",
+      "medicine": "Fluid and electrolyte support is central. The calf or cow’s condition guides the route and monitoring.",
+      "takeaway": "Hydration is a priority. Systemic illness warrants assessment for sepsis."
+    }
+  },
+  "21": {
+    "name": "লিস্টেরিওসিস",
+    "bn": {
+      "overview": "লিস্টেরিওসিস সম্পর্কে বইয়ে বর্ণিত লক্ষণগুলোর মধ্যে রয়েছে একদিকে ঘোরা ও মাথা কাত।",
+      "signs": [
+        "একদিকে ঘোরা",
+        "মাথা কাত",
+        "মুখের একপাশ ঝুলে যাওয়া"
+      ],
+      "care": "স্নায়বিক পরিবর্তন দেখা দিলে দ্রুত পশুচিকিৎসা ও সহায়ক পরিচর্যা দরকার।",
+      "medicine": "সংক্রমণের স্থান, পশুর অবস্থা ও সংবেদনশীলতার ফল অনুসারে পশুচিকিৎসক অ্যান্টিমাইক্রোবিয়াল নির্বাচন করেন।",
+      "takeaway": "স্নায়বিক পরিবর্তন দেখা দিলে দ্রুত পশুচিকিৎসা ও সহায়ক পরিচর্যা দরকার।"
+    },
+    "en": {
+      "overview": "The profile describes circling and head tilt.",
+      "signs": [
+        "Circling",
+        "Head tilt",
+        "One-sided facial droop"
+      ],
+      "care": "Neurologic changes warrant rapid veterinary treatment and nursing care.",
+      "medicine": "Antimicrobial selection depends on veterinary assessment, the site of infection and available susceptibility results.",
+      "takeaway": "Neurologic changes warrant rapid veterinary treatment and nursing care."
+    }
+  },
+  "22": {
+    "name": "ধনুষ্টংকার",
+    "bn": {
+      "overview": "ধনুষ্টংকার সম্পর্কে বইয়ে বর্ণিত লক্ষণগুলোর মধ্যে রয়েছে শক্ত হয়ে হাঁটা ও চোয়াল আটকে যাওয়া।",
+      "signs": [
+        "শক্ত হয়ে হাঁটা",
+        "চোয়াল আটকে যাওয়া",
+        "শব্দে তীব্র প্রতিক্রিয়া"
+      ],
+      "care": "পশুচিকিৎসক ক্ষত, পেশির খিঁচুনি ও শ্বাসের অবস্থা মূল্যায়ন করেন।",
+      "medicine": "চিকিৎসার মূল আলোচনা বইয়ের 286 পৃষ্ঠায়। নির্দিষ্ট ওষুধ ও ডোজের স্বাধীন যাচাই বাকি।",
+      "takeaway": "পশুচিকিৎসক ক্ষত, পেশির খিঁচুনি ও শ্বাসের অবস্থা মূল্যায়ন করেন।"
+    },
+    "en": {
+      "overview": "The profile describes stiff gait and lockjaw.",
+      "signs": [
+        "Stiff gait",
+        "Lockjaw",
+        "Exaggerated response to sound"
+      ],
+      "care": "Veterinary care addresses wounds, muscle spasms and breathing.",
+      "medicine": "The treatment reference is on page 286. Product and dose verification is pending.",
+      "takeaway": "Veterinary care addresses wounds, muscle spasms and breathing."
+    }
+  },
+  "23": {
+    "name": "বটুলিজম",
+    "bn": {
+      "overview": "বটুলিজম সম্পর্কে বইয়ে বর্ণিত লক্ষণগুলোর মধ্যে রয়েছে দুর্বল চলাফেরা ও জিহ্বার শক্তি কম।",
+      "signs": [
+        "দুর্বল চলাফেরা",
+        "জিহ্বার শক্তি কম",
+        "গিলতে কষ্ট"
+      ],
+      "care": "গিলতে বা শ্বাস নিতে অসুবিধা হলে দ্রুত পশুচিকিৎসকের সহায়তা দরকার।",
+      "medicine": "চিকিৎসার মূল আলোচনা বইয়ের 287 পৃষ্ঠায়। নির্দিষ্ট ওষুধ ও ডোজের স্বাধীন যাচাই বাকি।",
+      "takeaway": "গিলতে বা শ্বাস নিতে অসুবিধা হলে দ্রুত পশুচিকিৎসকের সহায়তা দরকার।"
+    },
+    "en": {
+      "overview": "The profile describes weak gait and weak tongue.",
+      "signs": [
+        "Weak gait",
+        "Weak tongue",
+        "Difficulty swallowing"
+      ],
+      "care": "Impaired swallowing or breathing requires urgent veterinary care.",
+      "medicine": "The treatment reference is on page 287. Product and dose verification is pending.",
+      "takeaway": "Impaired swallowing or breathing requires urgent veterinary care."
+    }
+  },
+  "24": {
+    "name": "ম্যালিগন্যান্ট এডিমা",
+    "bn": {
+      "overview": "ম্যালিগন্যান্ট এডিমা সম্পর্কে বইয়ে বর্ণিত লক্ষণগুলোর মধ্যে রয়েছে ক্ষতের পাশে দ্রুত ফোলা ও ব্যথা।",
+      "signs": [
+        "ক্ষতের পাশে দ্রুত ফোলা",
+        "ব্যথা",
+        "জ্বর"
+      ],
+      "care": "দ্রুত বাড়তে থাকা ফোলায় টিস্যুর ক্ষতি ও শক মূল্যায়ন জরুরি।",
+      "medicine": "সংক্রমণের স্থান, পশুর অবস্থা ও সংবেদনশীলতার ফল অনুসারে পশুচিকিৎসক অ্যান্টিমাইক্রোবিয়াল নির্বাচন করেন।",
+      "takeaway": "দ্রুত বাড়তে থাকা ফোলায় টিস্যুর ক্ষতি ও শক মূল্যায়ন জরুরি।"
+    },
+    "en": {
+      "overview": "The profile describes rapid swelling near a wound and pain.",
+      "signs": [
+        "Rapid swelling near a wound",
+        "Pain",
+        "Fever"
+      ],
+      "care": "Rapid progression warrants urgent assessment for tissue damage and shock.",
+      "medicine": "Antimicrobial selection depends on veterinary assessment, the site of infection and available susceptibility results.",
+      "takeaway": "Rapid progression warrants urgent assessment for tissue damage and shock."
+    }
+  },
+  "25": {
+    "name": "জননতন্ত্রের ক্যাম্পাইলোব্যাক্টেরিওসিস",
+    "bn": {
+      "overview": "জননতন্ত্রের ক্যাম্পাইলোব্যাক্টেরিওসিস সম্পর্কে বইয়ে বর্ণিত লক্ষণগুলোর মধ্যে রয়েছে বারবার হিটে ফেরা ও গর্ভধারণে দেরি।",
+      "signs": [
+        "বারবার হিটে ফেরা",
+        "গর্ভধারণে দেরি",
+        "পালের গর্ভধারণ হার কমা"
+      ],
+      "care": "প্রজনন ইতিহাস ও পালের পরীক্ষা দেখে ব্যবস্থাপনা নির্ধারণ করা হয়।",
+      "medicine": "বইয়ে পাল ব্যবস্থাপনা বা সরকারি নিয়ন্ত্রণকে গুরুত্ব দেওয়া হয়েছে। নিয়মিত ব্যবহারের নিরাময়কারী ওষুধ প্রতিষ্ঠিত নয়।",
+      "takeaway": "প্রজনন ইতিহাস ও পালের পরীক্ষা দেখে ব্যবস্থাপনা নির্ধারণ করা হয়।"
+    },
+    "en": {
+      "overview": "The profile describes repeat estrus and delayed conception.",
+      "signs": [
+        "Repeat estrus",
+        "Delayed conception",
+        "Reduced herd conception"
+      ],
+      "care": "Breeding records and herd assessment guide reproductive management.",
+      "medicine": "The book emphasizes herd management or official control. It does not establish a routine curative medicine for this condition.",
+      "takeaway": "Breeding records and herd assessment guide reproductive management."
+    }
+  },
+  "26": {
+    "name": "মাইকোপ্লাজমা বোভিস সংক্রমণ",
+    "bn": {
+      "overview": "মাইকোপ্লাজমা বোভিস সংক্রমণ সম্পর্কে বইয়ে বর্ণিত লক্ষণগুলোর মধ্যে রয়েছে কাশি ও জ্বর।",
+      "signs": [
+        "কাশি",
+        "জ্বর",
+        "কান ঝোলা",
+        "সন্ধি ফোলা"
+      ],
+      "care": "শ্বাসতন্ত্রের সঙ্গে কান ও সন্ধির পরিবর্তনও পশুচিকিৎসককে জানান।",
+      "medicine": "সংক্রমণের স্থান, পশুর অবস্থা ও সংবেদনশীলতার ফল অনুসারে পশুচিকিৎসক অ্যান্টিমাইক্রোবিয়াল নির্বাচন করেন।",
+      "takeaway": "শ্বাসতন্ত্রের সঙ্গে কান ও সন্ধির পরিবর্তনও পশুচিকিৎসককে জানান।"
+    },
+    "en": {
+      "overview": "The profile describes cough and fever.",
+      "signs": [
+        "Cough",
+        "Fever",
+        "Drooping ear",
+        "Joint swelling"
+      ],
+      "care": "Report ear and joint changes alongside respiratory signs.",
+      "medicine": "Antimicrobial selection depends on veterinary assessment, the site of infection and available susceptibility results.",
+      "takeaway": "Report ear and joint changes alongside respiratory signs."
+    }
+  },
+  "27": {
+    "name": "চোয়ালের অ্যাক্টিনোমাইকোসিস",
+    "bn": {
+      "overview": "চোয়ালের অ্যাক্টিনোমাইকোসিস সম্পর্কে বইয়ে বর্ণিত লক্ষণগুলোর মধ্যে রয়েছে চোয়ালে শক্ত স্থির ফোলা ও চিবাতে কষ্ট।",
+      "signs": [
+        "চোয়ালে শক্ত স্থির ফোলা",
+        "চিবাতে কষ্ট",
+        "ওজন কমা"
+      ],
+      "care": "চোয়ালের হাড় কতটা আক্রান্ত তা প্রাথমিক অবস্থায় মূল্যায়ন গুরুত্বপূর্ণ।",
+      "medicine": "বইয়ে পশুচিকিৎসকের তত্ত্বাবধানে আয়োডাইড এবং নির্বাচিত ক্ষেত্রে জীবাণুর বিরুদ্ধে চিকিৎসা আলোচিত।",
+      "takeaway": "চোয়ালের হাড় কতটা আক্রান্ত তা প্রাথমিক অবস্থায় মূল্যায়ন গুরুত্বপূর্ণ।"
+    },
+    "en": {
+      "overview": "The profile describes hard fixed jaw swelling and difficulty chewing.",
+      "signs": [
+        "Hard fixed jaw swelling",
+        "Difficulty chewing",
+        "Weight loss"
+      ],
+      "care": "Early evaluation establishes the extent of jaw involvement.",
+      "medicine": "The text discusses iodide therapy under veterinary supervision, with antibacterial treatment in selected cases.",
+      "takeaway": "Early evaluation establishes the extent of jaw involvement."
+    }
+  },
+  "28": {
+    "name": "কাঠজিহ্বা রোগ",
+    "bn": {
+      "overview": "কাঠজিহ্বা রোগ সম্পর্কে বইয়ে বর্ণিত লক্ষণগুলোর মধ্যে রয়েছে লালা পড়া ও জিহ্বা শক্ত।",
+      "signs": [
+        "লালা পড়া",
+        "জিহ্বা শক্ত",
+        "খাবার ধরতে কষ্ট"
+      ],
+      "care": "জিহ্বার ফোলা এবং খাবার ও পানি গ্রহণের ক্ষমতা মূল্যায়ন করা হয়।",
+      "medicine": "বইয়ে পশুচিকিৎসকের তত্ত্বাবধানে আয়োডাইড এবং নির্বাচিত ক্ষেত্রে জীবাণুর বিরুদ্ধে চিকিৎসা আলোচিত।",
+      "takeaway": "জিহ্বার ফোলা এবং খাবার ও পানি গ্রহণের ক্ষমতা মূল্যায়ন করা হয়।"
+    },
+    "en": {
+      "overview": "The profile describes drooling and firm tongue.",
+      "signs": [
+        "Drooling",
+        "Firm tongue",
+        "Difficulty grasping feed"
+      ],
+      "care": "Assessment includes tongue swelling and ability to eat and drink.",
+      "medicine": "The text discusses iodide therapy under veterinary supervision, with antibacterial treatment in selected cases.",
+      "takeaway": "Assessment includes tongue swelling and ability to eat and drink."
+    }
+  },
+  "29": {
+    "name": "দাদ",
+    "bn": {
+      "overview": "চামড়ায় গোলাকার লোমহীন ক্ষত ও ধূসর খোসা দেখা যায়।",
+      "signs": [
+        "গোলাকার লোমহীন দাগ",
+        "ধূসর খোসা",
+        "চোখ-মুখ বা ঘাড়ে ক্ষত",
+        "কখনও চুলকানি"
+      ],
+      "care": "পশুচিকিৎসক ক্ষতের ধরন দেখে প্রয়োজনীয় পরীক্ষা ও পরিচর্যা নির্ধারণ করেন। ব্যবহৃত সরঞ্জাম পরিষ্কার রাখা গুরুত্বপূর্ণ।",
+      "medicine": "বইয়ে অনুমোদিত ত্বকে লাগানোর ছত্রাকনাশক নিয়ে আলোচনা আছে।",
+      "takeaway": "দাদ মানুষের মধ্যেও ছড়াতে পারে।"
+    },
+    "en": {
+      "overview": "Ringworm often causes round hairless patches with gray scale.",
+      "signs": [
+        "Round hairless patches",
+        "Gray crusts",
+        "Lesions around the face or neck",
+        "Occasional itching"
+      ],
+      "care": "A veterinarian distinguishes similar skin conditions and advises care. Cleaning shared equipment is part of management.",
+      "medicine": "The book discusses approved topical antifungal products.",
+      "takeaway": "Ringworm can also affect people."
+    }
+  },
+  "30": {
+    "name": "ছত্রাকজনিত গর্ভপাত",
+    "bn": {
+      "overview": "ছত্রাকজনিত গর্ভপাত সম্পর্কে বইয়ে বর্ণিত লক্ষণগুলোর মধ্যে রয়েছে গর্ভপাত ও গর্ভফুল মোটা হওয়া।",
+      "signs": [
+        "গর্ভপাত",
+        "গর্ভফুল মোটা হওয়া",
+        "গাভীর আগাম লক্ষণ অল্প"
+      ],
+      "care": "গর্ভপাতের পর গাভীর জরায়ু, গর্ভফুল ও সার্বিক অবস্থা মূল্যায়ন করেন পশুচিকিৎসক।",
+      "medicine": "চিকিৎসার মূল আলোচনা বইয়ের 291 পৃষ্ঠায়। নির্দিষ্ট ওষুধ ও ডোজের স্বাধীন যাচাই বাকি।",
+      "takeaway": "গর্ভপাতের পর গাভীর জরায়ু, গর্ভফুল ও সার্বিক অবস্থা মূল্যায়ন করেন পশুচিকিৎসক।"
+    },
+    "en": {
+      "overview": "The profile describes abortion and thickened placenta.",
+      "signs": [
+        "Abortion",
+        "Thickened placenta",
+        "Few preceding maternal signs"
+      ],
+      "care": "Veterinary assessment after abortion includes the uterus, placenta and cow’s general condition.",
+      "medicine": "The treatment reference is on page 291. Product and dose verification is pending.",
+      "takeaway": "Veterinary assessment after abortion includes the uterus, placenta and cow’s general condition."
+    }
+  },
+  "31": {
+    "name": "ছত্রাকজনিত রুমেন প্রদাহ",
+    "bn": {
+      "overview": "ছত্রাকজনিত রুমেন প্রদাহ সম্পর্কে বইয়ে বর্ণিত লক্ষণগুলোর মধ্যে রয়েছে খাবার বন্ধ ও জাবর কমা।",
+      "signs": [
+        "খাবার বন্ধ",
+        "জাবর কমা",
+        "অ্যাসিডোসিসের পর আবার অসুস্থতা"
+      ],
+      "care": "আগের রুমেন অ্যাসিডোসিস ও পরবর্তী অবনতির সময়রেখা চিকিৎসককে জানান।",
+      "medicine": "চিকিৎসার মূল আলোচনা বইয়ের 292 পৃষ্ঠায়। নির্দিষ্ট ওষুধ ও ডোজের স্বাধীন যাচাই বাকি।",
+      "takeaway": "আগের রুমেন অ্যাসিডোসিস ও পরবর্তী অবনতির সময়রেখা চিকিৎসককে জানান।"
+    },
+    "en": {
+      "overview": "The profile describes loss of appetite and reduced rumination.",
+      "signs": [
+        "Loss of appetite",
+        "Reduced rumination",
+        "Relapse after acidosis"
+      ],
+      "care": "Report the course of ruminal acidosis and subsequent deterioration.",
+      "medicine": "The treatment reference is on page 292. Product and dose verification is pending.",
+      "takeaway": "Report the course of ruminal acidosis and subsequent deterioration."
+    }
+  },
+  "32": {
+    "name": "যকৃতের পাতাকৃমি",
+    "bn": {
+      "overview": "যকৃতের কৃমি থাকলে রক্তশূন্যতা ও উৎপাদন কমে যেতে পারে।",
+      "signs": [
+        "ওজন কমা",
+        "ফ্যাকাশে শ্লেষ্মা",
+        "দুধ কমে যাওয়া",
+        "চোয়ালের নিচে ফোলা"
+      ],
+      "care": "কৃমির পর্যায় ও রক্তশূন্যতার তীব্রতা দেখে পশুচিকিৎসক চিকিৎসা ঠিক করেন।",
+      "medicine": "কৃমিনাশকের উপযুক্ততা কৃমির পর্যায় ও পণ্যের অনুমোদনের ওপর নির্ভর করে।",
+      "takeaway": "চোয়ালের নিচে ফোলা একাধিক সমস্যায় হতে পারে।"
+    },
+    "en": {
+      "overview": "Liver fluke infection can be associated with anemia and reduced production.",
+      "signs": [
+        "Weight loss",
+        "Pale mucous membranes",
+        "Reduced milk",
+        "Swelling beneath the jaw"
+      ],
+      "care": "Veterinary care considers fluke stage and the severity of anemia.",
+      "medicine": "Flukicide choice depends on the parasite stage and product approval.",
+      "takeaway": "Swelling beneath the jaw can have multiple causes."
+    }
+  },
+  "33": {
+    "name": "রুমেনের পাতাকৃমি",
+    "bn": {
+      "overview": "রুমেনের পাতাকৃমি সম্পর্কে বইয়ে বর্ণিত লক্ষণগুলোর মধ্যে রয়েছে পাতলা মল ও ওজন কমা।",
+      "signs": [
+        "পাতলা মল",
+        "ওজন কমা",
+        "রুচি কমা"
+      ],
+      "care": "পরজীবীর পর্যায় ও রোগের তীব্রতা কৃমিনাশক নির্বাচনে গুরুত্বপূর্ণ।",
+      "medicine": "পরজীবীর ধরন ও পর্যায় কৃমিনাশক নির্বাচনকে প্রভাবিত করে। স্থানীয় অনুমোদন ও দুধাল পশুর বিধিনিষেধ যাচাই দরকার।",
+      "takeaway": "পরজীবীর পর্যায় ও রোগের তীব্রতা কৃমিনাশক নির্বাচনে গুরুত্বপূর্ণ।"
+    },
+    "en": {
+      "overview": "The profile describes diarrhea and weight loss.",
+      "signs": [
+        "Diarrhea",
+        "Weight loss",
+        "Low appetite"
+      ],
+      "care": "Parasite stage and severity guide veterinary flukicide selection.",
+      "medicine": "The parasite and its life stage affect dewormer selection. Local authorization and dairy restrictions must be checked.",
+      "takeaway": "Parasite stage and severity guide veterinary flukicide selection."
+    }
+  },
+  "34": {
+    "name": "বাছুরের গোলকৃমি",
+    "bn": {
+      "overview": "বাছুরের গোলকৃমি সম্পর্কে বইয়ে বর্ণিত লক্ষণগুলোর মধ্যে রয়েছে পেট বড় ও বৃদ্ধি কম।",
+      "signs": [
+        "পেট বড়",
+        "বৃদ্ধি কম",
+        "রুক্ষ লোম"
+      ],
+      "care": "বাছুরের বয়স, পুষ্টি ও কৃমির উপস্থিতি মূল্যায়ন করা হয়।",
+      "medicine": "পরজীবীর ধরন ও পর্যায় কৃমিনাশক নির্বাচনকে প্রভাবিত করে। স্থানীয় অনুমোদন ও দুধাল পশুর বিধিনিষেধ যাচাই দরকার।",
+      "takeaway": "বাছুরের বয়স, পুষ্টি ও কৃমির উপস্থিতি মূল্যায়ন করা হয়।"
+    },
+    "en": {
+      "overview": "The profile describes pot belly and poor growth.",
+      "signs": [
+        "Pot belly",
+        "Poor growth",
+        "Rough coat"
+      ],
+      "care": "Calf age, nutrition and parasite assessment guide deworming.",
+      "medicine": "The parasite and its life stage affect dewormer selection. Local authorization and dairy restrictions must be checked.",
+      "takeaway": "Calf age, nutrition and parasite assessment guide deworming."
+    }
+  },
+  "35": {
+    "name": "পরিপাকতন্ত্রের স্ট্রংগাইলোসিস",
+    "bn": {
+      "overview": "পরিপাকতন্ত্রের স্ট্রংগাইলোসিস সম্পর্কে বইয়ে বর্ণিত লক্ষণগুলোর মধ্যে রয়েছে বৃদ্ধি কম ও পাতলা মল।",
+      "signs": [
+        "বৃদ্ধি কম",
+        "পাতলা মল",
+        "রুক্ষ লোম"
+      ],
+      "care": "স্থানীয় কৃমিনাশকের কার্যকারিতা ও রক্তশূন্যতার মাত্রা বিবেচনা করা হয়।",
+      "medicine": "পরজীবীর ধরন ও পর্যায় কৃমিনাশক নির্বাচনকে প্রভাবিত করে। স্থানীয় অনুমোদন ও দুধাল পশুর বিধিনিষেধ যাচাই দরকার।",
+      "takeaway": "স্থানীয় কৃমিনাশকের কার্যকারিতা ও রক্তশূন্যতার মাত্রা বিবেচনা করা হয়।"
+    },
+    "en": {
+      "overview": "The profile describes poor growth and loose stool.",
+      "signs": [
+        "Poor growth",
+        "Loose stool",
+        "Rough coat"
+      ],
+      "care": "Local dewormer efficacy and possible anemia affect management.",
+      "medicine": "The parasite and its life stage affect dewormer selection. Local authorization and dairy restrictions must be checked.",
+      "takeaway": "Local dewormer efficacy and possible anemia affect management."
+    }
+  },
+  "36": {
+    "name": "অন্ত্রের গুটিকৃমি",
+    "bn": {
+      "overview": "অন্ত্রের গুটিকৃমি সম্পর্কে বইয়ে বর্ণিত লক্ষণগুলোর মধ্যে রয়েছে দীর্ঘস্থায়ী পাতলা মল ও বৃদ্ধি কম।",
+      "signs": [
+        "দীর্ঘস্থায়ী পাতলা মল",
+        "বৃদ্ধি কম",
+        "ওজন কমা"
+      ],
+      "care": "কৃমির ধরন ও স্থানীয় ওষুধের কার্যকারিতা অনুযায়ী পশুচিকিৎসক ব্যবস্থা নেন।",
+      "medicine": "পরজীবীর ধরন ও পর্যায় কৃমিনাশক নির্বাচনকে প্রভাবিত করে। স্থানীয় অনুমোদন ও দুধাল পশুর বিধিনিষেধ যাচাই দরকার।",
+      "takeaway": "কৃমির ধরন ও স্থানীয় ওষুধের কার্যকারিতা অনুযায়ী পশুচিকিৎসক ব্যবস্থা নেন।"
+    },
+    "en": {
+      "overview": "The profile describes chronic diarrhea and poor growth.",
+      "signs": [
+        "Chronic diarrhea",
+        "Poor growth",
+        "Weight loss"
+      ],
+      "care": "Parasite assessment and local treatment efficacy guide care.",
+      "medicine": "The parasite and its life stage affect dewormer selection. Local authorization and dairy restrictions must be checked.",
+      "takeaway": "Parasite assessment and local treatment efficacy guide care."
+    }
+  },
+  "37": {
+    "name": "ট্রাইকোস্ট্রংগাইলোসিস",
+    "bn": {
+      "overview": "ট্রাইকোস্ট্রংগাইলোসিস সম্পর্কে বইয়ে বর্ণিত লক্ষণগুলোর মধ্যে রয়েছে ওজন না বাড়া ও রুচি কম।",
+      "signs": [
+        "ওজন না বাড়া",
+        "রুচি কম",
+        "রুক্ষ লোম",
+        "পাতলা মল"
+      ],
+      "care": "ওজন ও মলের পরিবর্তন নথিভুক্ত করলে চিকিৎসার ফল মূল্যায়নে সুবিধা হয়।",
+      "medicine": "পরজীবীর ধরন ও পর্যায় কৃমিনাশক নির্বাচনকে প্রভাবিত করে। স্থানীয় অনুমোদন ও দুধাল পশুর বিধিনিষেধ যাচাই দরকার।",
+      "takeaway": "ওজন ও মলের পরিবর্তন নথিভুক্ত করলে চিকিৎসার ফল মূল্যায়নে সুবিধা হয়।"
+    },
+    "en": {
+      "overview": "The profile describes poor weight gain and low appetite.",
+      "signs": [
+        "Poor weight gain",
+        "Low appetite",
+        "Rough coat",
+        "Loose stool"
+      ],
+      "care": "Weight and stool records help assess response to parasite treatment.",
+      "medicine": "The parasite and its life stage affect dewormer selection. Local authorization and dairy restrictions must be checked.",
+      "takeaway": "Weight and stool records help assess response to parasite treatment."
+    }
+  },
+  "38": {
+    "name": "ফিতাকৃমি",
+    "bn": {
+      "overview": "ফিতাকৃমি সম্পর্কে বইয়ে বর্ণিত লক্ষণগুলোর মধ্যে রয়েছে মলে সাদা চ্যাপ্টা খণ্ড ও কখনও অন্য লক্ষণ অনুপস্থিত।",
+      "signs": [
+        "মলে সাদা চ্যাপ্টা খণ্ড",
+        "কখনও অন্য লক্ষণ অনুপস্থিত"
+      ],
+      "care": "দৃশ্যমান খণ্ড ও পশুর অবস্থার ভিত্তিতে নির্দিষ্ট চিকিৎসার প্রয়োজন বিবেচনা করা হয়।",
+      "medicine": "পরজীবীর ধরন ও পর্যায় কৃমিনাশক নির্বাচনকে প্রভাবিত করে। স্থানীয় অনুমোদন ও দুধাল পশুর বিধিনিষেধ যাচাই দরকার।",
+      "takeaway": "দৃশ্যমান খণ্ড ও পশুর অবস্থার ভিত্তিতে নির্দিষ্ট চিকিৎসার প্রয়োজন বিবেচনা করা হয়।"
+    },
+    "en": {
+      "overview": "The profile describes flat white segments in manure and often no other signs.",
+      "signs": [
+        "Flat white segments in manure",
+        "Often no other signs"
+      ],
+      "care": "Visible segments and clinical findings inform whether targeted treatment is needed.",
+      "medicine": "The parasite and its life stage affect dewormer selection. Local authorization and dairy restrictions must be checked.",
+      "takeaway": "Visible segments and clinical findings inform whether targeted treatment is needed."
+    }
+  },
+  "39": {
+    "name": "হুকওয়ার্ম সংক্রমণ",
+    "bn": {
+      "overview": "হুকওয়ার্ম সংক্রমণ সম্পর্কে বইয়ে বর্ণিত লক্ষণগুলোর মধ্যে রয়েছে চোখের আবরণ ফ্যাকাশে ও ওজন কমা।",
+      "signs": [
+        "চোখের আবরণ ফ্যাকাশে",
+        "ওজন কমা",
+        "রুক্ষ লোম"
+      ],
+      "care": "রক্তশূন্যতা গুরুতর কি না মূল্যায়ন করে চিকিৎসা নির্ধারণ করা হয়।",
+      "medicine": "পরজীবীর ধরন ও পর্যায় কৃমিনাশক নির্বাচনকে প্রভাবিত করে। স্থানীয় অনুমোদন ও দুধাল পশুর বিধিনিষেধ যাচাই দরকার।",
+      "takeaway": "রক্তশূন্যতা গুরুতর কি না মূল্যায়ন করে চিকিৎসা নির্ধারণ করা হয়।"
+    },
+    "en": {
+      "overview": "The profile describes pale conjunctiva and weight loss.",
+      "signs": [
+        "Pale conjunctiva",
+        "Weight loss",
+        "Rough coat"
+      ],
+      "care": "Severity of anemia helps determine treatment needs.",
+      "medicine": "The parasite and its life stage affect dewormer selection. Local authorization and dairy restrictions must be checked.",
+      "takeaway": "Severity of anemia helps determine treatment needs."
+    }
+  },
+  "40": {
+    "name": "স্ট্রংগাইলয়ডোসিস",
+    "bn": {
+      "overview": "স্ট্রংগাইলয়ডোসিস সম্পর্কে বইয়ে বর্ণিত লক্ষণগুলোর মধ্যে রয়েছে পাতলা মল ও বৃদ্ধি কম।",
+      "signs": [
+        "পাতলা মল",
+        "বৃদ্ধি কম",
+        "রুচি কম"
+      ],
+      "care": "কৃমির চিকিৎসার পাশাপাশি পানিশূন্যতা মূল্যায়ন করা হয়।",
+      "medicine": "পরজীবীর ধরন ও পর্যায় কৃমিনাশক নির্বাচনকে প্রভাবিত করে। স্থানীয় অনুমোদন ও দুধাল পশুর বিধিনিষেধ যাচাই দরকার।",
+      "takeaway": "কৃমির চিকিৎসার পাশাপাশি পানিশূন্যতা মূল্যায়ন করা হয়।"
+    },
+    "en": {
+      "overview": "The profile describes diarrhea and poor growth.",
+      "signs": [
+        "Diarrhea",
+        "Poor growth",
+        "Reduced appetite"
+      ],
+      "care": "Hydration assessment accompanies parasite-directed treatment.",
+      "medicine": "The parasite and its life stage affect dewormer selection. Local authorization and dairy restrictions must be checked.",
+      "takeaway": "Hydration assessment accompanies parasite-directed treatment."
+    }
+  },
+  "41": {
+    "name": "শিস্টোসোমোসিস",
+    "bn": {
+      "overview": "শিস্টোসোমোসিস সম্পর্কে বইয়ে বর্ণিত লক্ষণগুলোর মধ্যে রয়েছে দীর্ঘস্থায়ী ডায়রিয়া ও ওজন কমা।",
+      "signs": [
+        "দীর্ঘস্থায়ী ডায়রিয়া",
+        "ওজন কমা",
+        "কখনও নাক দিয়ে স্রাব"
+      ],
+      "care": "প্রজাতি ও আক্রান্ত অঙ্গ শনাক্ত করে চিকিৎসা বাছাই করেন পশুচিকিৎসক।",
+      "medicine": "পরজীবীর ধরন ও পর্যায় কৃমিনাশক নির্বাচনকে প্রভাবিত করে। স্থানীয় অনুমোদন ও দুধাল পশুর বিধিনিষেধ যাচাই দরকার।",
+      "takeaway": "প্রজাতি ও আক্রান্ত অঙ্গ শনাক্ত করে চিকিৎসা বাছাই করেন পশুচিকিৎসক।"
+    },
+    "en": {
+      "overview": "The profile describes persistent diarrhea and weight loss.",
+      "signs": [
+        "Persistent diarrhea",
+        "Weight loss",
+        "Possible nasal discharge"
+      ],
+      "care": "Species and organ involvement guide veterinary treatment selection.",
+      "medicine": "The parasite and its life stage affect dewormer selection. Local authorization and dairy restrictions must be checked.",
+      "takeaway": "Species and organ involvement guide veterinary treatment selection."
+    }
+  },
+  "42": {
+    "name": "কক্সিডিওসিস",
+    "bn": {
+      "overview": "অন্ত্রের এই সমস্যায় পাতলা বা রক্তমিশ্রিত মল হতে পারে।",
+      "signs": [
+        "পাতলা বা রক্তমিশ্রিত মল",
+        "মলত্যাগের সময় চাপ",
+        "রুচি কম",
+        "পানিশূন্যতা"
+      ],
+      "care": "পশুচিকিৎসক তরল ঘাটতি এবং নির্দিষ্ট চিকিৎসার প্রয়োজন মূল্যায়ন করেন।",
+      "medicine": "নির্বাচিত কক্সিডিয়াবিরোধী ওষুধ বইয়ে আলোচিত। স্থানীয় পণ্যের লেবেল যাচাই প্রয়োজন।",
+      "takeaway": "বাছুরের মল, রুচি ও পানিশূন্যতা একসঙ্গে লক্ষ্য করুন।"
+    },
+    "en": {
+      "overview": "This intestinal condition can cause loose or bloody stool.",
+      "signs": [
+        "Loose or bloody stool",
+        "Straining",
+        "Reduced appetite",
+        "Dehydration"
+      ],
+      "care": "A veterinarian assesses fluid loss and the need for specific treatment.",
+      "medicine": "The book discusses selected anticoccidials. Verify the local product label.",
+      "takeaway": "Observe stool, appetite and hydration together."
+    }
+  },
+  "43": {
+    "name": "ক্রিপ্টোস্পোরিডিওসিস",
+    "bn": {
+      "overview": "ক্রিপ্টোস্পোরিডিওসিস সম্পর্কে বইয়ে বর্ণিত লক্ষণগুলোর মধ্যে রয়েছে পানির মতো মল ও চোখ বসা।",
+      "signs": [
+        "পানির মতো মল",
+        "চোখ বসা",
+        "রুচি কম"
+      ],
+      "care": "তরল ও ইলেকট্রোলাইটের ঘাটতি পূরণ এবং পুষ্টি পর্যবেক্ষণ গুরুত্বপূর্ণ।",
+      "medicine": "তরল ও ইলেকট্রোলাইটের ঘাটতি পূরণ গুরুত্বপূর্ণ। পশুর অবস্থা দেখে চিকিৎসক প্রয়োগপথ ও পর্যবেক্ষণ নির্ধারণ করেন।",
+      "takeaway": "তরল ও ইলেকট্রোলাইটের ঘাটতি পূরণ এবং পুষ্টি পর্যবেক্ষণ গুরুত্বপূর্ণ।"
+    },
+    "en": {
+      "overview": "The profile describes watery stool and sunken eyes.",
+      "signs": [
+        "Watery stool",
+        "Sunken eyes",
+        "Reduced appetite"
+      ],
+      "care": "Fluid and electrolyte losses and nutritional intake guide supportive care.",
+      "medicine": "Fluid and electrolyte support is central. The calf or cow’s condition guides the route and monitoring.",
+      "takeaway": "Fluid and electrolyte losses and nutritional intake guide supportive care."
+    }
+  },
+  "44": {
+    "name": "ফুসফুসের কৃমি",
+    "bn": {
+      "overview": "ফুসফুসের কৃমি সম্পর্কে বইয়ে বর্ণিত লক্ষণগুলোর মধ্যে রয়েছে দলে একাধিক পশুর কাশি ও চলাফেরায় দ্রুত শ্বাস।",
+      "signs": [
+        "দলে একাধিক পশুর কাশি",
+        "চলাফেরায় দ্রুত শ্বাস",
+        "ওজন কমা"
+      ],
+      "care": "শ্বাসকষ্টের তীব্রতা দেখে চিকিৎসা ও পরবর্তী পর্যবেক্ষণ করা হয়।",
+      "medicine": "পরজীবীর ধরন ও পর্যায় কৃমিনাশক নির্বাচনকে প্রভাবিত করে। স্থানীয় অনুমোদন ও দুধাল পশুর বিধিনিষেধ যাচাই দরকার।",
+      "takeaway": "শ্বাসকষ্টের তীব্রতা দেখে চিকিৎসা ও পরবর্তী পর্যবেক্ষণ করা হয়।"
+    },
+    "en": {
+      "overview": "The profile describes group coughing and rapid breathing on exertion.",
+      "signs": [
+        "Group coughing",
+        "Rapid breathing on exertion",
+        "Weight loss"
+      ],
+      "care": "Breathing difficulty influences treatment and follow-up monitoring.",
+      "medicine": "The parasite and its life stage affect dewormer selection. Local authorization and dairy restrictions must be checked.",
+      "takeaway": "Breathing difficulty influences treatment and follow-up monitoring."
+    }
+  },
+  "45": {
+    "name": "হাইডাটিড রোগ",
+    "bn": {
+      "overview": "হাইডাটিড রোগ সম্পর্কে বইয়ে বর্ণিত লক্ষণগুলোর মধ্যে রয়েছে জীবিত অবস্থায় সাধারণত দৃশ্যমান লক্ষণ নেই ও মাংস পরীক্ষায় ধরা পড়তে পারে।",
+      "signs": [
+        "জীবিত অবস্থায় সাধারণত দৃশ্যমান লক্ষণ নেই",
+        "মাংস পরীক্ষায় ধরা পড়তে পারে"
+      ],
+      "care": "খাদ্যনিরাপত্তা ও সরকারি পরিদর্শন এই পাঠের প্রধান বিষয়।",
+      "medicine": "বইয়ে পাল ব্যবস্থাপনা বা সরকারি নিয়ন্ত্রণকে গুরুত্ব দেওয়া হয়েছে। নিয়মিত ব্যবহারের নিরাময়কারী ওষুধ প্রতিষ্ঠিত নয়।",
+      "takeaway": "খাদ্যনিরাপত্তা ও সরকারি পরিদর্শন এই পাঠের প্রধান বিষয়।"
+    },
+    "en": {
+      "overview": "The profile describes usually no outward signs and may be detected during meat inspection.",
+      "signs": [
+        "Usually no outward signs",
+        "May be detected during meat inspection"
+      ],
+      "care": "Food safety and official inspection are central to management.",
+      "medicine": "The book emphasizes herd management or official control. It does not establish a routine curative medicine for this condition.",
+      "takeaway": "Food safety and official inspection are central to management."
+    }
+  },
+  "46": {
+    "name": "গরুর সিস্টিসারকোসিস",
+    "bn": {
+      "overview": "গরুর সিস্টিসারকোসিস সম্পর্কে বইয়ে বর্ণিত লক্ষণগুলোর মধ্যে রয়েছে অনেক ক্ষেত্রে বাহ্যিক লক্ষণ অনুপস্থিত ও সুস্থ মনে হতে পারে।",
+      "signs": [
+        "অনেক ক্ষেত্রে বাহ্যিক লক্ষণ অনুপস্থিত",
+        "সুস্থ মনে হতে পারে"
+      ],
+      "care": "মাংস পরিদর্শন ও খাদ্যনিরাপত্তার নিয়ম অনুসরণ গুরুত্বপূর্ণ।",
+      "medicine": "বইয়ে পাল ব্যবস্থাপনা বা সরকারি নিয়ন্ত্রণকে গুরুত্ব দেওয়া হয়েছে। নিয়মিত ব্যবহারের নিরাময়কারী ওষুধ প্রতিষ্ঠিত নয়।",
+      "takeaway": "মাংস পরিদর্শন ও খাদ্যনিরাপত্তার নিয়ম অনুসরণ গুরুত্বপূর্ণ।"
+    },
+    "en": {
+      "overview": "The profile describes often asymptomatic and apparently healthy cattle may be affected.",
+      "signs": [
+        "Often asymptomatic",
+        "Apparently healthy cattle may be affected"
+      ],
+      "care": "Meat inspection and food safety controls are important.",
+      "medicine": "The book emphasizes herd management or official control. It does not establish a routine curative medicine for this condition.",
+      "takeaway": "Meat inspection and food safety controls are important."
+    }
+  },
+  "47": {
+    "name": "ব্যালান্টিডিয়াসিস",
+    "bn": {
+      "overview": "ব্যালান্টিডিয়াসিস সম্পর্কে বইয়ে বর্ণিত লক্ষণগুলোর মধ্যে রয়েছে পাতলা বা শ্লেষ্মাযুক্ত মল ও রুচি কম।",
+      "signs": [
+        "পাতলা বা শ্লেষ্মাযুক্ত মল",
+        "রুচি কম",
+        "কখনও লক্ষণহীন"
+      ],
+      "care": "ডায়রিয়ার অন্যান্য কারণ ও পানিশূন্যতা মূল্যায়ন করতে হয়।",
+      "medicine": "চিকিৎসার মূল আলোচনা বইয়ের 301 পৃষ্ঠায়। নির্দিষ্ট ওষুধ ও ডোজের স্বাধীন যাচাই বাকি।",
+      "takeaway": "ডায়রিয়ার অন্যান্য কারণ ও পানিশূন্যতা মূল্যায়ন করতে হয়।"
+    },
+    "en": {
+      "overview": "The profile describes loose or mucoid stool and reduced appetite.",
+      "signs": [
+        "Loose or mucoid stool",
+        "Reduced appetite",
+        "Possible absence of signs"
+      ],
+      "care": "Assess dehydration and other possible causes of diarrhea.",
+      "medicine": "The treatment reference is on page 301. Product and dose verification is pending.",
+      "takeaway": "Assess dehydration and other possible causes of diarrhea."
+    }
+  },
+  "48": {
+    "name": "আঁটুলি পোকার উপদ্রব",
+    "bn": {
+      "overview": "গায়ে টিক দেখা যাওয়ার পাশাপাশি ত্বকে ক্ষত বা রক্তশূন্যতা হতে পারে।",
+      "signs": [
+        "ত্বকে টিক",
+        "চুলকানি",
+        "ত্বকে ক্ষত",
+        "ফ্যাকাশে ভাব",
+        "জ্বর"
+      ],
+      "care": "পশু ও পরিবেশের জন্য সমন্বিত পরিকল্পনা এবং জ্বর হলে টিকবাহিত রোগের মূল্যায়ন দরকার।",
+      "medicine": "অনুমোদিত টিকনাশক বাছাইয়ে দুধাল পশুর বিধিনিষেধ এবং স্থানীয় কার্যকারিতা বিবেচ্য।",
+      "takeaway": "জ্বর দেখা দিলে শুধু টিকের উপস্থিতি দেখে কারণ স্থির করবেন না।"
+    },
+    "en": {
+      "overview": "Visible ticks can be accompanied by skin damage or anemia.",
+      "signs": [
+        "Visible ticks",
+        "Itching",
+        "Skin lesions",
+        "Pallor",
+        "Fever"
+      ],
+      "care": "Management includes an animal and environment plan. Fever warrants assessment for tick-associated illness.",
+      "medicine": "Check approval for lactating cattle and local efficacy when selecting a product.",
+      "takeaway": "Fever warrants assessment of causes beyond the visible ticks."
+    }
+  },
+  "49": {
+    "name": "উকুনের উপদ্রব",
+    "bn": {
+      "overview": "উকুনের উপদ্রব সম্পর্কে বইয়ে বর্ণিত লক্ষণগুলোর মধ্যে রয়েছে চুলকানি ও গা ঘষা।",
+      "signs": [
+        "চুলকানি",
+        "গা ঘষা",
+        "লোমে ডিম"
+      ],
+      "care": "পশুর উৎপাদন পর্যায় ও উকুনের ধরন অনুসারে অনুমোদিত পণ্য বেছে নেওয়া হয়।",
+      "medicine": "পশু ও আশপাশের পরিবেশে পরজীবী নিয়ন্ত্রণের পরিকল্পনা করা হয়। পণ্যের অনুমোদন ও দুধাল পশুর বিধিনিষেধ গুরুত্বপূর্ণ।",
+      "takeaway": "পশুর উৎপাদন পর্যায় ও উকুনের ধরন অনুসারে অনুমোদিত পণ্য বেছে নেওয়া হয়।"
+    },
+    "en": {
+      "overview": "The profile describes itching and rubbing.",
+      "signs": [
+        "Itching",
+        "Rubbing",
+        "Eggs attached to hair"
+      ],
+      "care": "Louse type and production stage guide approved treatment choices.",
+      "medicine": "Parasite control is planned for the animal and its surroundings. Product approval and dairy restrictions matter.",
+      "takeaway": "Louse type and production stage guide approved treatment choices."
+    }
+  },
+  "50": {
+    "name": "খোসপাঁচড়া",
+    "bn": {
+      "overview": "মাইটের ধরন অনুসারে চুলকানি, খোসা বা গুটি দেখা দেয়।",
+      "signs": [
+        "চুলকানি",
+        "লোম ঝরা",
+        "ত্বকে খোসা",
+        "কখনও ছোট গুটি"
+      ],
+      "care": "পশুচিকিৎসক ত্বক পরীক্ষা করে মাইটের ধরন এবং আক্রান্ত পশুর পরিচর্যা নির্ধারণ করেন।",
+      "medicine": "অনুমোদিত মাইটনাশক নির্ভর করে পণ্য, মাইটের ধরন এবং দুধাল পশুর বিধিনিষেধের ওপর।",
+      "takeaway": "ঘন কীটনাশক বা কেরোসিন লাগালে ক্ষতি হতে পারে।"
+    },
+    "en": {
+      "overview": "Signs vary by mite species and can include itching, scale or nodules.",
+      "signs": [
+        "Itching",
+        "Hair loss",
+        "Scale",
+        "Occasional small nodules"
+      ],
+      "care": "A veterinarian examines the skin to identify the likely mite and appropriate care.",
+      "medicine": "Use depends on mite type, approved formulation and restrictions for dairy cattle.",
+      "takeaway": "Concentrated insecticides or kerosene can cause harm."
+    }
+  },
+  "51": {
+    "name": "ক্ষতে মাছির লার্ভা",
+    "bn": {
+      "overview": "ক্ষতে মাছির লার্ভা সম্পর্কে বইয়ে বর্ণিত লক্ষণগুলোর মধ্যে রয়েছে ক্ষতে নড়াচড়া করা লার্ভা ও দুর্গন্ধ।",
+      "signs": [
+        "ক্ষতে নড়াচড়া করা লার্ভা",
+        "দুর্গন্ধ",
+        "ক্ষত থেকে রস"
+      ],
+      "care": "ক্ষতের গভীরতা ও অবশিষ্ট লার্ভা পশুচিকিৎসকের মূল্যায়ন দরকার।",
+      "medicine": "চিকিৎসার মূল আলোচনা বইয়ের 304 পৃষ্ঠায়। নির্দিষ্ট ওষুধ ও ডোজের স্বাধীন যাচাই বাকি।",
+      "takeaway": "ক্ষতের গভীরতা ও অবশিষ্ট লার্ভা পশুচিকিৎসকের মূল্যায়ন দরকার।"
+    },
+    "en": {
+      "overview": "The profile describes visible moving larvae and wound odor.",
+      "signs": [
+        "Visible moving larvae",
+        "Wound odor",
+        "Discharge"
+      ],
+      "care": "The wound and remaining larvae need veterinary assessment and care.",
+      "medicine": "The treatment reference is on page 304. Product and dose verification is pending.",
+      "takeaway": "The wound and remaining larvae need veterinary assessment and care."
+    }
+  },
+  "52": {
+    "name": "কামড়ানো মাছির উপদ্রব",
+    "bn": {
+      "overview": "কামড়ানো মাছির উপদ্রব সম্পর্কে বইয়ে বর্ণিত লক্ষণগুলোর মধ্যে রয়েছে লেজ নাড়া ও পা ঠোকা।",
+      "signs": [
+        "লেজ নাড়া",
+        "পা ঠোকা",
+        "খাবার কম খাওয়া"
+      ],
+      "care": "মাছির ধরন ও পরিবেশ বিবেচনায় সমন্বিত নিয়ন্ত্রণ পরিকল্পনা করা হয়।",
+      "medicine": "পশু ও আশপাশের পরিবেশে পরজীবী নিয়ন্ত্রণের পরিকল্পনা করা হয়। পণ্যের অনুমোদন ও দুধাল পশুর বিধিনিষেধ গুরুত্বপূর্ণ।",
+      "takeaway": "মাছির ধরন ও পরিবেশ বিবেচনায় সমন্বিত নিয়ন্ত্রণ পরিকল্পনা করা হয়।"
+    },
+    "en": {
+      "overview": "The profile describes tail switching and foot stamping.",
+      "signs": [
+        "Tail switching",
+        "Foot stamping",
+        "Reduced feeding"
+      ],
+      "care": "Fly species and environment guide integrated control.",
+      "medicine": "Parasite control is planned for the animal and its surroundings. Product approval and dairy restrictions matter.",
+      "takeaway": "Fly species and environment guide integrated control."
+    }
+  },
+  "53": {
+    "name": "কুঁজের ক্ষত",
+    "bn": {
+      "overview": "কুঁজের ক্ষত সম্পর্কে বইয়ে বর্ণিত লক্ষণগুলোর মধ্যে রয়েছে কুঁজে লোমহীন ক্ষত ও চুলকানি।",
+      "signs": [
+        "কুঁজে লোমহীন ক্ষত",
+        "চুলকানি",
+        "ভেজা নিঃসরণ"
+      ],
+      "care": "ক্ষত পরিচর্যা ও মাছি নিয়ন্ত্রণের ফল পর্যবেক্ষণ করা হয়।",
+      "medicine": "পশু ও আশপাশের পরিবেশে পরজীবী নিয়ন্ত্রণের পরিকল্পনা করা হয়। পণ্যের অনুমোদন ও দুধাল পশুর বিধিনিষেধ গুরুত্বপূর্ণ।",
+      "takeaway": "ক্ষত পরিচর্যা ও মাছি নিয়ন্ত্রণের ফল পর্যবেক্ষণ করা হয়।"
+    },
+    "en": {
+      "overview": "The profile describes hairless hump lesion and itching.",
+      "signs": [
+        "Hairless hump lesion",
+        "Itching",
+        "Moist discharge"
+      ],
+      "care": "Monitor response to wound care and fly control.",
+      "medicine": "Parasite control is planned for the animal and its surroundings. Product approval and dairy restrictions matter.",
+      "takeaway": "Monitor response to wound care and fly control."
+    }
+  },
+  "54": {
+    "name": "বেবেসিওসিস",
+    "bn": {
+      "overview": "রক্তকণিকা ক্ষতিগ্রস্ত হলে রক্তশূন্যতা দেখা দিতে পারে।",
+      "signs": [
+        "জ্বর",
+        "দুর্বলতা",
+        "জন্ডিস",
+        "কখনও লালচে বা বাদামি প্রস্রাব",
+        "শ্বাসকষ্ট"
+      ],
+      "care": "পশুচিকিৎসক রক্তশূন্যতার তীব্রতা ও পরীক্ষার ফল দেখে চিকিৎসা ঠিক করেন। গুরুতর ক্ষেত্রে রক্তসঞ্চালন বিবেচিত হতে পারে।",
+      "medicine": "পরজীবীর বিরুদ্ধে ওষুধের নির্বাচন প্রজাতি, স্থানীয় অনুমোদন ও পণ্যের লেবেলের ওপর নির্ভর করে।",
+      "takeaway": "প্রস্রাবের রং স্বাভাবিক থাকলেও রোগটি বাদ যায় না।"
+    },
+    "en": {
+      "overview": "Damage to red blood cells can result in anemia.",
+      "signs": [
+        "Fever",
+        "Weakness",
+        "Jaundice",
+        "Sometimes red or brown urine",
+        "Breathing difficulty"
+      ],
+      "care": "The veterinarian assesses anemia and test results. Severe anemia can warrant consideration of transfusion.",
+      "medicine": "Antiprotozoal selection depends on the species, local approval and product label.",
+      "takeaway": "Normal-looking urine does not rule it out."
+    }
+  },
+  "55": {
+    "name": "থাইলেরিওসিস",
+    "bn": {
+      "overview": "জ্বরের সঙ্গে লসিকাগ্রন্থি ফোলা বা রক্তশূন্যতা হতে পারে।",
+      "signs": [
+        "জ্বর",
+        "লসিকাগ্রন্থি ফোলা",
+        "দুর্বলতা",
+        "রক্তশূন্যতা",
+        "কখনও শ্বাসকষ্ট"
+      ],
+      "care": "রক্তশূন্যতার তীব্রতা ও পরজীবীর ধরন দেখে পশুচিকিৎসক সিদ্ধান্ত নেন।",
+      "medicine": "সব প্রজাতির থাইলেরিয়ার জন্য একই ওষুধের কার্যকারিতা ধরে নেওয়া যায় না।",
+      "takeaway": "একই রকম লক্ষণ অন্য রক্তপরজীবী রোগেও দেখা যায়।"
+    },
+    "en": {
+      "overview": "Fever can occur alongside enlarged lymph nodes or anemia.",
+      "signs": [
+        "Fever",
+        "Enlarged lymph nodes",
+        "Weakness",
+        "Anemia",
+        "Sometimes breathing difficulty"
+      ],
+      "care": "Veterinary treatment depends on anemia severity and the parasite species.",
+      "medicine": "Effectiveness of a drug can differ among Theileria species.",
+      "takeaway": "Other blood-parasite diseases can look similar."
+    }
+  },
+  "56": {
+    "name": "অ্যানাপ্লাজমোসিস",
+    "bn": {
+      "overview": "অ্যানাপ্লাজমোসিস সম্পর্কে বইয়ে বর্ণিত লক্ষণগুলোর মধ্যে রয়েছে জ্বর ও ফ্যাকাশে বা হলদে আবরণ।",
+      "signs": [
+        "জ্বর",
+        "ফ্যাকাশে বা হলদে আবরণ",
+        "দ্রুত শ্বাস"
+      ],
+      "care": "রক্তশূন্যতার তীব্রতা অনুসারে সহায়ক চিকিৎসার প্রয়োজন নির্ধারিত হয়।",
+      "medicine": "বইয়ে নির্বাচিত টেট্রাসাইক্লিন ও গুরুতর রক্তশূন্যতার সহায়ক চিকিৎসা আলোচিত।",
+      "takeaway": "রক্তশূন্যতার তীব্রতা অনুসারে সহায়ক চিকিৎসার প্রয়োজন নির্ধারিত হয়।"
+    },
+    "en": {
+      "overview": "The profile describes fever and pale or yellow membranes.",
+      "signs": [
+        "Fever",
+        "Pale or yellow membranes",
+        "Rapid breathing"
+      ],
+      "care": "Anemia severity determines the level of supportive care.",
+      "medicine": "The source discusses selected tetracyclines and supportive care for severe anemia.",
+      "takeaway": "Anemia severity determines the level of supportive care."
+    }
+  },
+  "57": {
+    "name": "সুররা",
+    "bn": {
+      "overview": "সুররা সম্পর্কে বইয়ে বর্ণিত লক্ষণগুলোর মধ্যে রয়েছে বারবার জ্বর ও ওজন কমা।",
+      "signs": [
+        "বারবার জ্বর",
+        "ওজন কমা",
+        "ফোলা"
+      ],
+      "care": "চিকিৎসার পর পুনরায় লক্ষণ দেখা দিলে পুনর্মূল্যায়ন দরকার।",
+      "medicine": "বইয়ে পশুচিকিৎসকের নির্বাচিত ট্রিপানোসোমাবিরোধী ওষুধ ও পুনরায় লক্ষণ পর্যবেক্ষণের কথা আছে।",
+      "takeaway": "চিকিৎসার পর পুনরায় লক্ষণ দেখা দিলে পুনর্মূল্যায়ন দরকার।"
+    },
+    "en": {
+      "overview": "The profile describes recurrent fever and weight loss.",
+      "signs": [
+        "Recurrent fever",
+        "Weight loss",
+        "Swelling"
+      ],
+      "care": "Recurrence after treatment warrants reassessment.",
+      "medicine": "The text discusses veterinarian-selected trypanocidal therapy and monitoring for recurrence.",
+      "takeaway": "Recurrence after treatment warrants reassessment."
+    }
+  },
+  "58": {
+    "name": "পেট ফাঁপা",
+    "bn": {
+      "overview": "রুমেনে ফেনা বা মুক্ত গ্যাস জমে পেটের বাঁ দিক ফুলে যেতে পারে।",
+      "signs": [
+        "বাঁ পাশ ফুলে ওঠা",
+        "অস্থিরতা",
+        "বারবার ওঠাবসা",
+        "শ্বাসকষ্ট"
+      ],
+      "care": "ফেনাযুক্ত ও মুক্ত গ্যাসের ক্ষেত্রে চিকিৎসকের ব্যবস্থা আলাদা। শ্বাসকষ্ট হলে জরুরি মূল্যায়ন দরকার।",
+      "medicine": "পোলক্সালিন বইয়ে নির্দিষ্ট ফেনাযুক্ত ফাঁপার উদাহরণ হিসেবে আছে। মুক্ত গ্যাসের ক্ষেত্রে মূল কারণ মূল্যায়ন জরুরি।",
+      "takeaway": "চিকিৎসা বেছে নিতে ফাঁপার ধরন জানা গুরুত্বপূর্ণ।"
+    },
+    "en": {
+      "overview": "Froth or free gas trapped in the rumen can distend the left flank.",
+      "signs": [
+        "Left-sided distension",
+        "Restlessness",
+        "Repeated standing or lying down",
+        "Breathing difficulty"
+      ],
+      "care": "Veterinary treatment differs between frothy and free-gas bloat. Respiratory distress needs urgent assessment.",
+      "medicine": "The book mentions poloxalene for selected frothy bloat cases. Free-gas bloat requires assessment of the underlying cause.",
+      "takeaway": "Identifying the type of bloat guides treatment."
+    }
+  },
+  "59": {
+    "name": "তীব্র রুমেন অ্যাসিডোসিস",
+    "bn": {
+      "overview": "অতিরিক্ত দানাদার খাদ্যের পর রুমেনের স্বাভাবিক কাজ ব্যাহত হতে পারে।",
+      "signs": [
+        "জাবর বন্ধ",
+        "রুচি কম",
+        "ডায়রিয়া",
+        "পানিশূন্যতা",
+        "টলমল হাঁটা"
+      ],
+      "care": "তীব্রতা, পানিশূন্যতা ও অম্ল-ক্ষার ভারসাম্য পশুচিকিৎসক মূল্যায়ন করেন।",
+      "medicine": "শিরায় তরল ও অম্ল-ক্ষার সংশোধনের সিদ্ধান্ত পরীক্ষার ভিত্তিতে হয়।",
+      "takeaway": "সম্প্রতি খাদ্য বদল, অতিরিক্ত দানা খাওয়া এবং কখন লক্ষণ শুরু হয়েছে লিখুন।"
+    },
+    "en": {
+      "overview": "Excess grain can abruptly disturb normal rumen function.",
+      "signs": [
+        "Reduced rumination",
+        "Poor appetite",
+        "Diarrhea",
+        "Dehydration",
+        "Unsteady gait"
+      ],
+      "care": "Veterinary assessment covers severity, hydration and acid-base balance.",
+      "medicine": "Test results guide intravenous fluids and acid-base correction.",
+      "takeaway": "Record any recent feed change, grain access and the onset of signs."
+    }
+  },
+  "60": {
+    "name": "উপতীব্র রুমেন অ্যাসিডোসিস",
+    "bn": {
+      "overview": "উপতীব্র রুমেন অ্যাসিডোসিস সম্পর্কে বইয়ে বর্ণিত লক্ষণগুলোর মধ্যে রয়েছে খাদ্য গ্রহণে ওঠানামা ও নরম মল।",
+      "signs": [
+        "খাদ্য গ্রহণে ওঠানামা",
+        "নরম মল",
+        "দুধের চর্বি কমা"
+      ],
+      "care": "রেশনের আঁশ, মিশ্রণ ও খাওয়ানোর ধরন পুষ্টিবিদের সঙ্গে পর্যালোচনা করা হয়।",
+      "medicine": "রেশন মূল্যায়ন ও খাদ্য গ্রহণ স্বাভাবিক করা পরিচর্যার অংশ। অন্য চিকিৎসা মূল সমস্যার ওপর নির্ভর করে।",
+      "takeaway": "রেশনের আঁশ, মিশ্রণ ও খাওয়ানোর ধরন পুষ্টিবিদের সঙ্গে পর্যালোচনা করা হয়।"
+    },
+    "en": {
+      "overview": "The profile describes variable feed intake and soft manure.",
+      "signs": [
+        "Variable feed intake",
+        "Soft manure",
+        "Reduced milk fat"
+      ],
+      "care": "Review effective fiber, mixing and feeding practices with a nutritionist.",
+      "medicine": "Ration assessment and restoration of intake are part of care. Additional treatment depends on the underlying disorder.",
+      "takeaway": "Review effective fiber, mixing and feeding practices with a nutritionist."
+    }
+  },
+  "61": {
+    "name": "সাধারণ বদহজম",
+    "bn": {
+      "overview": "সাধারণ বদহজম সম্পর্কে বইয়ে বর্ণিত লক্ষণগুলোর মধ্যে রয়েছে জাবর কমা ও রুচি কমা।",
+      "signs": [
+        "জাবর কমা",
+        "রুচি কমা",
+        "মল বদল"
+      ],
+      "care": "সম্প্রতি খাদ্য বদল এবং রুমেনের কার্যক্রম মূল্যায়ন করা হয়।",
+      "medicine": "রেশন মূল্যায়ন ও খাদ্য গ্রহণ স্বাভাবিক করা পরিচর্যার অংশ। অন্য চিকিৎসা মূল সমস্যার ওপর নির্ভর করে।",
+      "takeaway": "সম্প্রতি খাদ্য বদল এবং রুমেনের কার্যক্রম মূল্যায়ন করা হয়।"
+    },
+    "en": {
+      "overview": "The profile describes reduced rumination and poor appetite.",
+      "signs": [
+        "Reduced rumination",
+        "Poor appetite",
+        "Changed stool"
+      ],
+      "care": "Review recent ration changes and rumen function.",
+      "medicine": "Ration assessment and restoration of intake are part of care. Additional treatment depends on the underlying disorder.",
+      "takeaway": "Review recent ration changes and rumen function."
+    }
+  },
+  "62": {
+    "name": "রুমেনে খাদ্য জমাট",
+    "bn": {
+      "overview": "রুমেনে খাদ্য জমাট সম্পর্কে বইয়ে বর্ণিত লক্ষণগুলোর মধ্যে রয়েছে বাঁ পেট ভরা ও জাবর বন্ধ।",
+      "signs": [
+        "বাঁ পেট ভরা",
+        "জাবর বন্ধ",
+        "মল কম"
+      ],
+      "care": "পানিশূন্যতা ও বাধার কারণ মূল্যায়ন করে পশুচিকিৎসক ব্যবস্থা নেন।",
+      "medicine": "ওষুধ ও তরল পশুর অবস্থা স্থিতিশীল করতে সহায়ক হতে পারে। বাধা, স্থানচ্যুতি বা রক্তপাত সংশোধনের প্রয়োজন চিকিৎসক মূল্যায়ন করেন।",
+      "takeaway": "পানিশূন্যতা ও বাধার কারণ মূল্যায়ন করে পশুচিকিৎসক ব্যবস্থা নেন।"
+    },
+    "en": {
+      "overview": "The profile describes full left abdomen and absent rumination.",
+      "signs": [
+        "Full left abdomen",
+        "Absent rumination",
+        "Scant manure"
+      ],
+      "care": "Hydration and the cause of impaction guide treatment.",
+      "medicine": "Medicines and fluids may support stabilization. The veterinarian assesses whether a mechanical problem or bleeding needs correction.",
+      "takeaway": "Hydration and the cause of impaction guide treatment."
+    }
+  },
+  "63": {
+    "name": "ধাতব বস্তুজনিত রেটিকুলোপেরিটোনাইটিস",
+    "bn": {
+      "overview": "ধাতব বস্তুজনিত রেটিকুলোপেরিটোনাইটিস সম্পর্কে বইয়ে বর্ণিত লক্ষণগুলোর মধ্যে রয়েছে পিঠ বাঁকানো ও নড়াচড়ায় ব্যথা।",
+      "signs": [
+        "পিঠ বাঁকানো",
+        "নড়াচড়ায় ব্যথা",
+        "জ্বর"
+      ],
+      "care": "ইতিহাস ও প্রদাহের মাত্রা দেখে চিকিৎসা বা অস্ত্রোপচারের প্রয়োজন নির্ধারণ করা হয়।",
+      "medicine": "চিকিৎসার মূল আলোচনা বইয়ের 312 পৃষ্ঠায়। নির্দিষ্ট ওষুধ ও ডোজের স্বাধীন যাচাই বাকি।",
+      "takeaway": "ইতিহাস ও প্রদাহের মাত্রা দেখে চিকিৎসা বা অস্ত্রোপচারের প্রয়োজন নির্ধারণ করা হয়।"
+    },
+    "en": {
+      "overview": "The profile describes arched back and pain on movement.",
+      "signs": [
+        "Arched back",
+        "Pain on movement",
+        "Fever"
+      ],
+      "care": "History and severity of inflammation guide medical or surgical assessment.",
+      "medicine": "The treatment reference is on page 312. Product and dose verification is pending.",
+      "takeaway": "History and severity of inflammation guide medical or surgical assessment."
+    }
+  },
+  "64": {
+    "name": "ভেগাল বদহজম",
+    "bn": {
+      "overview": "ভেগাল বদহজম সম্পর্কে বইয়ে বর্ণিত লক্ষণগুলোর মধ্যে রয়েছে দীর্ঘস্থায়ী পেট ফোলা ও মল কম।",
+      "signs": [
+        "দীর্ঘস্থায়ী পেট ফোলা",
+        "মল কম",
+        "ওজন কমা"
+      ],
+      "care": "অন্তর্নিহিত বাধা বা প্রদাহের কারণ অনুসন্ধান জরুরি।",
+      "medicine": "চিকিৎসার মূল আলোচনা বইয়ের 313 পৃষ্ঠায়। নির্দিষ্ট ওষুধ ও ডোজের স্বাধীন যাচাই বাকি।",
+      "takeaway": "অন্তর্নিহিত বাধা বা প্রদাহের কারণ অনুসন্ধান জরুরি।"
+    },
+    "en": {
+      "overview": "The profile describes persistent abdominal distension and scant manure.",
+      "signs": [
+        "Persistent abdominal distension",
+        "Scant manure",
+        "Weight loss"
+      ],
+      "care": "Investigate underlying obstruction or inflammation.",
+      "medicine": "The treatment reference is on page 313. Product and dose verification is pending.",
+      "takeaway": "Investigate underlying obstruction or inflammation."
+    }
+  },
+  "65": {
+    "name": "খাদ্যনালিতে বাধা",
+    "bn": {
+      "overview": "গিলতে অসুবিধার সঙ্গে পেটের বাঁ দিক ফুলতে পারে।",
+      "signs": [
+        "অতিরিক্ত লালা",
+        "বারবার গিলতে চেষ্টা",
+        "নাক দিয়ে খাবার বা পানি বের হওয়া",
+        "বাঁ পাশ ফোলা"
+      ],
+      "care": "শ্বাসকষ্ট বা পেট দ্রুত ফুললে জরুরি পশুচিকিৎসা দরকার। বাধা সরানোর পদ্ধতি পশুচিকিৎসক নির্ধারণ করেন।",
+      "medicine": "ব্যথা নিয়ন্ত্রণ বা অন্য ওষুধ পশুর অবস্থাভেদে সহায়ক।",
+      "takeaway": "গিলতে অসুবিধা থাকলে জোর করে খাবার বা পানি দেবেন না।"
+    },
+    "en": {
+      "overview": "Difficulty swallowing can be accompanied by left-sided abdominal distension.",
+      "signs": [
+        "Excess saliva",
+        "Repeated swallowing attempts",
+        "Feed or water from the nose",
+        "Left-sided distension"
+      ],
+      "care": "Respiratory distress or rapid distension needs urgent assessment. A veterinarian determines how to remove the obstruction.",
+      "medicine": "Pain relief and other medicines are selected as support when indicated.",
+      "takeaway": "Avoid forcing food or water when swallowing is impaired."
+    }
+  },
+  "66": {
+    "name": "অ্যাবোমাসামের স্থানচ্যুতি",
+    "bn": {
+      "overview": "অ্যাবোমাসামের স্থানচ্যুতি সম্পর্কে বইয়ে বর্ণিত লক্ষণগুলোর মধ্যে রয়েছে রুচি কম ও দুধ কম।",
+      "signs": [
+        "রুচি কম",
+        "দুধ কম",
+        "মল কম"
+      ],
+      "care": "ডান দিকের স্থানচ্যুতিতে দ্রুত অবনতি হলে জরুরি মূল্যায়ন দরকার।",
+      "medicine": "ওষুধ ও তরল পশুর অবস্থা স্থিতিশীল করতে সহায়ক হতে পারে। বাধা, স্থানচ্যুতি বা রক্তপাত সংশোধনের প্রয়োজন চিকিৎসক মূল্যায়ন করেন।",
+      "takeaway": "ডান দিকের স্থানচ্যুতিতে দ্রুত অবনতি হলে জরুরি মূল্যায়ন দরকার।"
+    },
+    "en": {
+      "overview": "The profile describes reduced appetite and reduced milk.",
+      "signs": [
+        "Reduced appetite",
+        "Reduced milk",
+        "Scant manure"
+      ],
+      "care": "Rapid decline with right-sided displacement requires urgent assessment.",
+      "medicine": "Medicines and fluids may support stabilization. The veterinarian assesses whether a mechanical problem or bleeding needs correction.",
+      "takeaway": "Rapid decline with right-sided displacement requires urgent assessment."
+    }
+  },
+  "67": {
+    "name": "অ্যাবোমাসাম পেঁচিয়ে যাওয়া",
+    "bn": {
+      "overview": "অ্যাবোমাসাম পেঁচিয়ে যাওয়া সম্পর্কে বইয়ে বর্ণিত লক্ষণগুলোর মধ্যে রয়েছে হঠাৎ রুচি কমা ও দ্রুত হৃদস্পন্দন।",
+      "signs": [
+        "হঠাৎ রুচি কমা",
+        "দ্রুত হৃদস্পন্দন",
+        "পানিশূন্যতা"
+      ],
+      "care": "রক্তসঞ্চালন ও ইলেকট্রোলাইট মূল্যায়নের সঙ্গে জরুরি অস্ত্রোপচার বিবেচনা করা হয়।",
+      "medicine": "ওষুধ ও তরল পশুর অবস্থা স্থিতিশীল করতে সহায়ক হতে পারে। বাধা, স্থানচ্যুতি বা রক্তপাত সংশোধনের প্রয়োজন চিকিৎসক মূল্যায়ন করেন।",
+      "takeaway": "রক্তসঞ্চালন ও ইলেকট্রোলাইট মূল্যায়নের সঙ্গে জরুরি অস্ত্রোপচার বিবেচনা করা হয়।"
+    },
+    "en": {
+      "overview": "The profile describes sudden appetite loss and rapid heart rate.",
+      "signs": [
+        "Sudden appetite loss",
+        "Rapid heart rate",
+        "Dehydration"
+      ],
+      "care": "Urgent surgical assessment accompanies circulatory and electrolyte support.",
+      "medicine": "Medicines and fluids may support stabilization. The veterinarian assesses whether a mechanical problem or bleeding needs correction.",
+      "takeaway": "Urgent surgical assessment accompanies circulatory and electrolyte support."
+    }
+  },
+  "68": {
+    "name": "অ্যাবোমাসামের আলসার",
+    "bn": {
+      "overview": "অ্যাবোমাসামের আলসার সম্পর্কে বইয়ে বর্ণিত লক্ষণগুলোর মধ্যে রয়েছে কালো আলকাতরার মতো মল ও দাঁত ঘষা।",
+      "signs": [
+        "কালো আলকাতরার মতো মল",
+        "দাঁত ঘষা",
+        "ফ্যাকাশে আবরণ"
+      ],
+      "care": "রক্তপাত, শক ও সম্ভাব্য ছিদ্র পশুচিকিৎসক মূল্যায়ন করেন।",
+      "medicine": "ওষুধ ও তরল পশুর অবস্থা স্থিতিশীল করতে সহায়ক হতে পারে। বাধা, স্থানচ্যুতি বা রক্তপাত সংশোধনের প্রয়োজন চিকিৎসক মূল্যায়ন করেন।",
+      "takeaway": "রক্তপাত, শক ও সম্ভাব্য ছিদ্র পশুচিকিৎসক মূল্যায়ন করেন।"
+    },
+    "en": {
+      "overview": "The profile describes black tarry manure and teeth grinding.",
+      "signs": [
+        "Black tarry manure",
+        "Teeth grinding",
+        "Pallor"
+      ],
+      "care": "Assess gastrointestinal bleeding, circulation and possible perforation.",
+      "medicine": "Medicines and fluids may support stabilization. The veterinarian assesses whether a mechanical problem or bleeding needs correction.",
+      "takeaway": "Assess gastrointestinal bleeding, circulation and possible perforation."
+    }
+  },
+  "69": {
+    "name": "অন্ত্রের বাধা",
+    "bn": {
+      "overview": "অন্ত্রের বাধা সম্পর্কে বইয়ে বর্ণিত লক্ষণগুলোর মধ্যে রয়েছে পেট ব্যথা ও মল কম বা বন্ধ।",
+      "signs": [
+        "পেট ব্যথা",
+        "মল কম বা বন্ধ",
+        "পেট ফোলা"
+      ],
+      "care": "তরলের ঘাটতি ও অস্ত্রোপচারের প্রয়োজন জরুরিভাবে মূল্যায়ন করা হয়।",
+      "medicine": "ওষুধ ও তরল পশুর অবস্থা স্থিতিশীল করতে সহায়ক হতে পারে। বাধা, স্থানচ্যুতি বা রক্তপাত সংশোধনের প্রয়োজন চিকিৎসক মূল্যায়ন করেন।",
+      "takeaway": "তরলের ঘাটতি ও অস্ত্রোপচারের প্রয়োজন জরুরিভাবে মূল্যায়ন করা হয়।"
+    },
+    "en": {
+      "overview": "The profile describes abdominal pain and scant or absent manure.",
+      "signs": [
+        "Abdominal pain",
+        "Scant or absent manure",
+        "Distension"
+      ],
+      "care": "Urgent assessment addresses fluid loss and possible surgery.",
+      "medicine": "Medicines and fluids may support stabilization. The veterinarian assesses whether a mechanical problem or bleeding needs correction.",
+      "takeaway": "Urgent assessment addresses fluid loss and possible surgery."
+    }
+  },
+  "70": {
+    "name": "রক্তক্ষরণজনিত অন্ত্রের রোগ",
+    "bn": {
+      "overview": "রক্তক্ষরণজনিত অন্ত্রের রোগ সম্পর্কে বইয়ে বর্ণিত লক্ষণগুলোর মধ্যে রয়েছে পেট ব্যথা ও মলে গাঢ় জমাট রক্ত।",
+      "signs": [
+        "পেট ব্যথা",
+        "মলে গাঢ় জমাট রক্ত",
+        "দুর্বলতা"
+      ],
+      "care": "শক ও অন্ত্রের বাধা দ্রুত মূল্যায়ন করা হয়।",
+      "medicine": "ওষুধ ও তরল পশুর অবস্থা স্থিতিশীল করতে সহায়ক হতে পারে। বাধা, স্থানচ্যুতি বা রক্তপাত সংশোধনের প্রয়োজন চিকিৎসক মূল্যায়ন করেন।",
+      "takeaway": "শক ও অন্ত্রের বাধা দ্রুত মূল্যায়ন করা হয়।"
+    },
+    "en": {
+      "overview": "The profile describes abdominal pain and dark clots in manure.",
+      "signs": [
+        "Abdominal pain",
+        "Dark clots in manure",
+        "Weakness"
+      ],
+      "care": "Shock and possible bowel obstruction require urgent assessment.",
+      "medicine": "Medicines and fluids may support stabilization. The veterinarian assesses whether a mechanical problem or bleeding needs correction.",
+      "takeaway": "Shock and possible bowel obstruction require urgent assessment."
+    }
+  },
+  "71": {
+    "name": "শীতকালীন আমাশয়",
+    "bn": {
+      "overview": "শীতকালীন আমাশয় সম্পর্কে বইয়ে বর্ণিত লক্ষণগুলোর মধ্যে রয়েছে হঠাৎ ডায়রিয়া ও মলে রক্ত হতে পারে।",
+      "signs": [
+        "হঠাৎ ডায়রিয়া",
+        "মলে রক্ত হতে পারে",
+        "দুধ কমা"
+      ],
+      "care": "পালের অন্য পশুতে লক্ষণ ও তরলের ঘাটতি পর্যবেক্ষণ করা হয়।",
+      "medicine": "তরল ও ইলেকট্রোলাইটের ঘাটতি পূরণ গুরুত্বপূর্ণ। পশুর অবস্থা দেখে চিকিৎসক প্রয়োগপথ ও পর্যবেক্ষণ নির্ধারণ করেন।",
+      "takeaway": "পালের অন্য পশুতে লক্ষণ ও তরলের ঘাটতি পর্যবেক্ষণ করা হয়।"
+    },
+    "en": {
+      "overview": "The profile describes sudden diarrhea and possible blood in manure.",
+      "signs": [
+        "Sudden diarrhea",
+        "Possible blood in manure",
+        "Reduced milk"
+      ],
+      "care": "Monitor hydration and the pattern of illness across the herd.",
+      "medicine": "Fluid and electrolyte support is central. The calf or cow’s condition guides the route and monitoring.",
+      "takeaway": "Monitor hydration and the pattern of illness across the herd."
+    }
+  },
+  "72": {
+    "name": "মলদ্বার দিয়ে অন্ত্র বের হওয়া",
+    "bn": {
+      "overview": "মলদ্বার দিয়ে অন্ত্র বের হওয়া সম্পর্কে বইয়ে বর্ণিত লক্ষণগুলোর মধ্যে রয়েছে মলদ্বারে লাল টিস্যু ও বারবার চাপ।",
+      "signs": [
+        "মলদ্বারে লাল টিস্যু",
+        "বারবার চাপ",
+        "রক্তপাত"
+      ],
+      "care": "বের হওয়া টিস্যুর অবস্থা ও চাপ দেওয়ার কারণ মূল্যায়ন জরুরি।",
+      "medicine": "চিকিৎসার মূল আলোচনা বইয়ের 317 পৃষ্ঠায়। নির্দিষ্ট ওষুধ ও ডোজের স্বাধীন যাচাই বাকি।",
+      "takeaway": "বের হওয়া টিস্যুর অবস্থা ও চাপ দেওয়ার কারণ মূল্যায়ন জরুরি।"
+    },
+    "en": {
+      "overview": "The profile describes red tissue at anus and straining.",
+      "signs": [
+        "Red tissue at anus",
+        "Straining",
+        "Bleeding"
+      ],
+      "care": "Assess the exposed tissue and the cause of straining promptly.",
+      "medicine": "The treatment reference is on page 317. Product and dose verification is pending.",
+      "takeaway": "Assess the exposed tissue and the cause of straining promptly."
+    }
+  },
+  "73": {
+    "name": "গরুর শ্বাসতন্ত্রের রোগসমষ্টি",
+    "bn": {
+      "overview": "একাধিক সমস্যা ফুসফুস ও শ্বাসনালিতে একই ধরনের লক্ষণ দিতে পারে।",
+      "signs": [
+        "জ্বর",
+        "কাশি",
+        "কান ঝুলে পড়া",
+        "নাক দিয়ে স্রাব",
+        "খাওয়া কম"
+      ],
+      "care": "শ্বাসের হার, তীব্রতা ও পালভিত্তিক ইতিহাস দেখে পশুচিকিৎসক মূল্যায়ন করেন।",
+      "medicine": "বইয়ে ব্যাকটেরিয়াল নিউমোনিয়ায় নির্বাচিত অ্যান্টিমাইক্রোবিয়াল নিয়ে আলোচনা আছে।",
+      "takeaway": "কাশির সঙ্গে শ্বাসকষ্ট বা খাওয়া বন্ধ হলে দ্রুত মূল্যায়ন দরকার।"
+    },
+    "en": {
+      "overview": "Several conditions can produce similar respiratory signs.",
+      "signs": [
+        "Fever",
+        "Cough",
+        "Drooping ears",
+        "Nasal discharge",
+        "Reduced intake"
+      ],
+      "care": "Veterinary assessment includes respiratory rate, severity and herd history.",
+      "medicine": "The book discusses selected antimicrobials when bacterial pneumonia is suspected.",
+      "takeaway": "Breathing difficulty or loss of intake with cough warrants prompt assessment."
+    }
+  },
+  "74": {
+    "name": "ব্যাকটেরিয়াল ব্রঙ্কোনিউমোনিয়া",
+    "bn": {
+      "overview": "ব্যাকটেরিয়াল ব্রঙ্কোনিউমোনিয়া সম্পর্কে বইয়ে বর্ণিত লক্ষণগুলোর মধ্যে রয়েছে জ্বর ও কাশি।",
+      "signs": [
+        "জ্বর",
+        "কাশি",
+        "দ্রুত বা কষ্টকর শ্বাস"
+      ],
+      "care": "শ্বাসের তীব্রতা ও সংক্রমণের প্রমাণ দেখে চিকিৎসা বাছাই করা হয়।",
+      "medicine": "সংক্রমণের স্থান, পশুর অবস্থা ও সংবেদনশীলতার ফল অনুসারে পশুচিকিৎসক অ্যান্টিমাইক্রোবিয়াল নির্বাচন করেন।",
+      "takeaway": "শ্বাসের তীব্রতা ও সংক্রমণের প্রমাণ দেখে চিকিৎসা বাছাই করা হয়।"
+    },
+    "en": {
+      "overview": "The profile describes fever and cough.",
+      "signs": [
+        "Fever",
+        "Cough",
+        "Rapid or difficult breathing"
+      ],
+      "care": "Respiratory severity and evidence of infection guide treatment.",
+      "medicine": "Antimicrobial selection depends on veterinary assessment, the site of infection and available susceptibility results.",
+      "takeaway": "Respiratory severity and evidence of infection guide treatment."
+    }
+  },
+  "75": {
+    "name": "অ্যাসপিরেশন নিউমোনিয়া",
+    "bn": {
+      "overview": "অ্যাসপিরেশন নিউমোনিয়া সম্পর্কে বইয়ে বর্ণিত লক্ষণগুলোর মধ্যে রয়েছে কাশি ও শ্বাসকষ্ট।",
+      "signs": [
+        "কাশি",
+        "শ্বাসকষ্ট",
+        "দুর্গন্ধযুক্ত নাকের স্রাব"
+      ],
+      "care": "খাওয়ানো বা মুখে তরল দেওয়ার পর লক্ষণ শুরু হলে চিকিৎসককে জানান।",
+      "medicine": "বইয়ে সহায়ক পরিচর্যা এবং ব্যাকটেরিয়াল জটিলতায় পশুচিকিৎসকের নির্বাচিত ওষুধের আলোচনা আছে।",
+      "takeaway": "খাওয়ানো বা মুখে তরল দেওয়ার পর লক্ষণ শুরু হলে চিকিৎসককে জানান।"
+    },
+    "en": {
+      "overview": "The profile describes cough and breathing difficulty.",
+      "signs": [
+        "Cough",
+        "Breathing difficulty",
+        "Foul nasal discharge"
+      ],
+      "care": "Report whether signs followed feeding or oral fluid administration.",
+      "medicine": "The book discusses supportive care and veterinarian-selected antimicrobials for bacterial complications.",
+      "takeaway": "Report whether signs followed feeding or oral fluid administration."
+    }
+  },
+  "76": {
+    "name": "স্বরযন্ত্রের নেক্রোসিস",
+    "bn": {
+      "overview": "স্বরযন্ত্রের নেক্রোসিস সম্পর্কে বইয়ে বর্ণিত লক্ষণগুলোর মধ্যে রয়েছে শব্দ করে শ্বাস ও কাশি।",
+      "signs": [
+        "শব্দ করে শ্বাস",
+        "কাশি",
+        "শ্বাসকষ্ট"
+      ],
+      "care": "শ্বাসনালি কতটা বাধাগ্রস্ত তা জরুরিভাবে মূল্যায়ন দরকার।",
+      "medicine": "চিকিৎসার মূল আলোচনা বইয়ের 320 পৃষ্ঠায়। নির্দিষ্ট ওষুধ ও ডোজের স্বাধীন যাচাই বাকি।",
+      "takeaway": "শ্বাসনালি কতটা বাধাগ্রস্ত তা জরুরিভাবে মূল্যায়ন দরকার।"
+    },
+    "en": {
+      "overview": "The profile describes noisy breathing and cough.",
+      "signs": [
+        "Noisy breathing",
+        "Cough",
+        "Breathing difficulty"
+      ],
+      "care": "Assess airway compromise urgently.",
+      "medicine": "The treatment reference is on page 320. Product and dose verification is pending.",
+      "takeaway": "Assess airway compromise urgently."
+    }
+  },
+  "77": {
+    "name": "সংক্রামক প্লিউরোপনিউমোনিয়া",
+    "bn": {
+      "overview": "সংক্রামক প্লিউরোপনিউমোনিয়া সম্পর্কে বইয়ে বর্ণিত লক্ষণগুলোর মধ্যে রয়েছে জ্বর ও কাশি।",
+      "signs": [
+        "জ্বর",
+        "কাশি",
+        "কষ্টকর শ্বাস"
+      ],
+      "care": "সন্দেহ হলে সরকারি প্রাণিসম্পদ কর্তৃপক্ষের মূল্যায়ন ও পালভিত্তিক নিয়ন্ত্রণ প্রয়োজন।",
+      "medicine": "চিকিৎসার মূল আলোচনা বইয়ের 321 পৃষ্ঠায়। নির্দিষ্ট ওষুধ ও ডোজের স্বাধীন যাচাই বাকি।",
+      "takeaway": "সন্দেহ হলে সরকারি প্রাণিসম্পদ কর্তৃপক্ষের মূল্যায়ন ও পালভিত্তিক নিয়ন্ত্রণ প্রয়োজন।"
+    },
+    "en": {
+      "overview": "The profile describes fever and cough.",
+      "signs": [
+        "Fever",
+        "Cough",
+        "Labored breathing"
+      ],
+      "care": "Suspected cases require official veterinary assessment and herd control.",
+      "medicine": "The treatment reference is on page 321. Product and dose verification is pending.",
+      "takeaway": "Suspected cases require official veterinary assessment and herd control."
+    }
+  },
+  "78": {
+    "name": "গরুর মাস্টাইটিস",
+    "bn": {
+      "overview": "ওলানের প্রদাহে দুধ ও ওলানে দৃশ্যমান পরিবর্তন হয়।",
+      "signs": [
+        "দুধে দলা বা পাতলা দুধ",
+        "ওলান গরম, ফোলা বা ব্যথা",
+        "কখনও জ্বর ও রুচি কমা"
+      ],
+      "care": "দুধের পরিবর্তন, ওলানের কোন অংশ আক্রান্ত এবং পশুর সামগ্রিক অবস্থা দেখে পশুচিকিৎসক চিকিৎসা ঠিক করেন। গুরুতর অবস্থায় সহায়ক চিকিৎসা প্রয়োজন।",
+      "medicine": "দুধের কালচার, তীব্রতা ও স্থানীয় অনুমোদন ওষুধের নির্বাচনকে প্রভাবিত করে। দুধ প্রত্যাহারকাল পণ্যভেদে নির্ধারিত হয়।",
+      "takeaway": "দুধের পাশাপাশি গাভীর সামগ্রিক অবস্থাও মূল্যায়ন করতে হয়।"
+    },
+    "en": {
+      "overview": "Inflammation of the udder can cause visible changes in milk or the udder.",
+      "signs": [
+        "Clots or watery milk",
+        "Heat, swelling or pain in the udder",
+        "Sometimes fever or reduced appetite"
+      ],
+      "care": "The affected quarter, milk appearance and the cow’s general condition help the veterinarian decide on care. Severe cases may need supportive treatment.",
+      "medicine": "Culture, severity and local approval guide medication selection. Milk withdrawal depends on the product.",
+      "takeaway": "Assess the cow’s general condition as well as the milk."
+    }
+  },
+  "79": {
+    "name": "লক্ষণহীন ওলান প্রদাহ",
+    "bn": {
+      "overview": "দুধ বা ওলান স্বাভাবিক দেখালেও পরীক্ষায় প্রদাহের ইঙ্গিত থাকতে পারে।",
+      "signs": [
+        "দুধে চোখে পড়ার মতো পরিবর্তন নেই",
+        "সোমাটিক কোষের সংখ্যা বাড়তে পারে",
+        "CMT পরীক্ষায় পরিবর্তন"
+      ],
+      "care": "পরীক্ষা, সংক্রমণের স্থায়িত্ব এবং দুধ দেওয়ার পর্যায় মিলিয়ে পশুচিকিৎসক সিদ্ধান্ত নেন।",
+      "medicine": "একটি CMT ফল একাই অ্যান্টিবায়োটিক দেওয়ার ভিত্তি নয়।",
+      "takeaway": "স্বাভাবিক দেখতে দুধেও প্রদাহের ইঙ্গিত থাকতে পারে।"
+    },
+    "en": {
+      "overview": "Milk and udder may look normal despite evidence of inflammation on testing.",
+      "signs": [
+        "No visible milk change",
+        "Raised somatic cell count",
+        "Changes on California Mastitis Test"
+      ],
+      "care": "The veterinarian considers test results, persistence and stage of lactation together.",
+      "medicine": "A single CMT result is insufficient to choose an antibiotic.",
+      "takeaway": "Normal-looking milk can still show signs of inflammation in testing."
+    }
+  },
+  "80": {
+    "name": "গুরুতর ওলান প্রদাহ",
+    "bn": {
+      "overview": "কিছু ক্ষেত্রে ওলানের প্রদাহের সঙ্গে শক বা টিস্যুর ক্ষতি দেখা যায়।",
+      "signs": [
+        "গাভী নিস্তেজ বা দাঁড়াতে পারে না",
+        "ওলান ঠান্ডা বা বিবর্ণ",
+        "দুধে অস্বাভাবিক পরিবর্তন"
+      ],
+      "care": "শক, পানিশূন্যতা ও টিস্যুর ক্ষতি জরুরি ভিত্তিতে মূল্যায়ন করতে হয়।",
+      "medicine": "পশুচিকিৎসক অবস্থা ও সম্ভাব্য জীবাণু দেখে তরল, ব্যথানিয়ন্ত্রণ ও অ্যান্টিমাইক্রোবিয়াল বেছে নেন।",
+      "takeaway": "গাভী ধসে পড়লে শুধু ওলানের চিকিৎসা যথেষ্ট নয়।"
+    },
+    "en": {
+      "overview": "Severe udder inflammation can be accompanied by shock or tissue damage.",
+      "signs": [
+        "Weakness or inability to stand",
+        "Cold or discolored udder",
+        "Abnormal milk"
+      ],
+      "care": "Shock, dehydration and tissue damage require urgent veterinary assessment.",
+      "medicine": "The veterinarian chooses fluids, pain control and antimicrobials based on clinical findings and the suspected pathogen.",
+      "takeaway": "A collapsed cow needs assessment beyond the udder."
+    }
+  },
+  "81": {
+    "name": "ওলান ফোলা",
+    "bn": {
+      "overview": "প্রসবের কাছাকাছি সময়ে ওলানে তরল জমে সমানভাবে ফুলতে পারে।",
+      "signs": [
+        "ওলানের দুদিকে তুলনামূলক সমান ফোলা",
+        "চাপ দিলে দাগ থাকতে পারে",
+        "দোহনে অসুবিধা"
+      ],
+      "care": "ফোলা বেশি হলে, দোহনে বাধা পড়লে বা দুধ অস্বাভাবিক হলে পশুচিকিৎসকের মূল্যায়ন দরকার।",
+      "medicine": "তরল কমানোর ওষুধ বইয়ে নির্বাচিত ক্ষেত্রের জন্য আলোচিত। পানিশূন্যতা ও ইলেকট্রোলাইটের অবস্থা বিবেচ্য।",
+      "takeaway": "ফোলা, ব্যথা ও দুধের পরিবর্তন আলাদা করে লক্ষ্য করুন।"
+    },
+    "en": {
+      "overview": "Fluid can build up symmetrically in the udder around calving.",
+      "signs": [
+        "Relatively even swelling",
+        "Pitting after pressure",
+        "Difficulty milking"
+      ],
+      "care": "Marked swelling, difficult milking or abnormal milk warrants veterinary assessment.",
+      "medicine": "The book discusses diuretics in selected cases, taking hydration and electrolytes into account.",
+      "takeaway": "Observe swelling, pain and milk changes separately."
+    }
+  },
+  "82": {
+    "name": "বাটে আঘাত",
+    "bn": {
+      "overview": "বাটে আঘাত সম্পর্কে বইয়ে বর্ণিত লক্ষণগুলোর মধ্যে রয়েছে বাটে ক্ষত ও রক্তপাত।",
+      "signs": [
+        "বাটে ক্ষত",
+        "রক্তপাত",
+        "দোহনে অসুবিধা"
+      ],
+      "care": "ক্ষতের গভীরতা ও বাটের নালি আক্রান্ত কি না মূল্যায়ন করা হয়।",
+      "medicine": "চিকিৎসার মূল আলোচনা বইয়ের 325 পৃষ্ঠায়। নির্দিষ্ট ওষুধ ও ডোজের স্বাধীন যাচাই বাকি।",
+      "takeaway": "ক্ষতের গভীরতা ও বাটের নালি আক্রান্ত কি না মূল্যায়ন করা হয়।"
+    },
+    "en": {
+      "overview": "The profile describes teat wound and bleeding.",
+      "signs": [
+        "Teat wound",
+        "Bleeding",
+        "Milking difficulty"
+      ],
+      "care": "Assess wound depth and involvement of the teat canal.",
+      "medicine": "The treatment reference is on page 325. Product and dose verification is pending.",
+      "takeaway": "Assess wound depth and involvement of the teat canal."
+    }
+  },
+  "83": {
+    "name": "বাটের নালি সংকুচিত হওয়া",
+    "bn": {
+      "overview": "বাটের নালি সংকুচিত হওয়া সম্পর্কে বইয়ে বর্ণিত লক্ষণগুলোর মধ্যে রয়েছে দুধের ধারা সরু ও দোহনে দেরি।",
+      "signs": [
+        "দুধের ধারা সরু",
+        "দোহনে দেরি",
+        "ওলানের অংশ ভরা থাকা"
+      ],
+      "care": "বাধার অবস্থান ও প্রদাহ নির্ণয় করে পশুচিকিৎসক ব্যবস্থা নেন।",
+      "medicine": "চিকিৎসার মূল আলোচনা বইয়ের 325 পৃষ্ঠায়। নির্দিষ্ট ওষুধ ও ডোজের স্বাধীন যাচাই বাকি।",
+      "takeaway": "বাধার অবস্থান ও প্রদাহ নির্ণয় করে পশুচিকিৎসক ব্যবস্থা নেন।"
+    },
+    "en": {
+      "overview": "The profile describes narrow milk stream and slow milking.",
+      "signs": [
+        "Narrow milk stream",
+        "Slow milking",
+        "Persistently full quarter"
+      ],
+      "care": "The site of obstruction and inflammation guide veterinary care.",
+      "medicine": "The treatment reference is on page 325. Product and dose verification is pending.",
+      "takeaway": "The site of obstruction and inflammation guide veterinary care."
+    }
+  },
+  "84": {
+    "name": "ঋতুচক্রের লক্ষণ না দেখা",
+    "bn": {
+      "overview": "হিট বা ঋতুচক্রের লক্ষণ চোখে না পড়ার একাধিক কারণ থাকতে পারে।",
+      "signs": [
+        "হিট চোখে না পড়া",
+        "প্রজননের সুযোগ কমে যাওয়া",
+        "সহযোগী অসুস্থতার লক্ষণ"
+      ],
+      "care": "গর্ভাবস্থা, পুষ্টি, প্রসবের পরের সময় ও অন্য রোগের উপস্থিতি মূল্যায়ন করা হয়।",
+      "medicine": "গর্ভাবস্থা যাচাই ও রোগের কারণ নির্ধারণের পরে পশুচিকিৎসক প্রয়োজনে হরমোন বিবেচনা করেন।",
+      "takeaway": "লক্ষণ চোখে না পড়া এবং ডিম্বাশয়ের চক্র বন্ধ থাকা আলাদা সমস্যা হতে পারে।"
+    },
+    "en": {
+      "overview": "Several reasons can explain why estrus is not observed.",
+      "signs": [
+        "No observed heat",
+        "Fewer breeding opportunities",
+        "Possible signs of concurrent illness"
+      ],
+      "care": "Pregnancy status, nutrition, time since calving and related illness are part of the assessment.",
+      "medicine": "Veterinarians consider hormonal treatment after determining the cause and pregnancy status.",
+      "takeaway": "Missed heat and true absence of cycling can require different assessment."
+    }
+  },
+  "85": {
+    "name": "বারবার প্রজননেও গর্ভধারণ না হওয়া",
+    "bn": {
+      "overview": "বারবার প্রজননেও গর্ভধারণ না হওয়া সম্পর্কে বইয়ে বর্ণিত লক্ষণগুলোর মধ্যে রয়েছে বারবার হিটে ফেরা ও গর্ভধারণে ব্যর্থতা।",
+      "signs": [
+        "বারবার হিটে ফেরা",
+        "গর্ভধারণে ব্যর্থতা"
+      ],
+      "care": "হিটের সময়, প্রজননের তারিখ ও জরায়ুর অবস্থা একসঙ্গে মূল্যায়ন করা হয়।",
+      "medicine": "চিকিৎসার মূল আলোচনা বইয়ের 327 পৃষ্ঠায়। নির্দিষ্ট ওষুধ ও ডোজের স্বাধীন যাচাই বাকি।",
+      "takeaway": "হিটের সময়, প্রজননের তারিখ ও জরায়ুর অবস্থা একসঙ্গে মূল্যায়ন করা হয়।"
+    },
+    "en": {
+      "overview": "The profile describes repeat estrus and failure to conceive.",
+      "signs": [
+        "Repeat estrus",
+        "Failure to conceive"
+      ],
+      "care": "Review estrus timing, service dates and uterine health together.",
+      "medicine": "The treatment reference is on page 327. Product and dose verification is pending.",
+      "takeaway": "Review estrus timing, service dates and uterine health together."
+    }
+  },
+  "86": {
+    "name": "প্রসব-পরবর্তী তীব্র জরায়ু প্রদাহ",
+    "bn": {
+      "overview": "প্রসবের পর অসুস্থতার সঙ্গে দুর্গন্ধযুক্ত জরায়ুর স্রাব দেখা দিতে পারে।",
+      "signs": [
+        "পাতলা দুর্গন্ধযুক্ত লালচে-বাদামি স্রাব",
+        "রুচি কম",
+        "দুধ কমে যাওয়া",
+        "অবসাদ",
+        "কখনও জ্বর"
+      ],
+      "care": "পশুচিকিৎসক গাভীর সামগ্রিক অবস্থা, পানিশূন্যতা ও জরায়ু মূল্যায়ন করেন।",
+      "medicine": "সার্বিক অসুস্থতায় পশুচিকিৎসক অ্যান্টিমাইক্রোবিয়াল, তরল ও ব্যথা নিয়ন্ত্রণ বিবেচনা করতে পারেন।",
+      "takeaway": "স্রাবের ধরন এবং গাভীর শরীরের অবস্থাকে একসঙ্গে বিচার করতে হয়।"
+    },
+    "en": {
+      "overview": "Foul uterine discharge and systemic illness can appear after calving.",
+      "signs": [
+        "Thin, foul red-brown discharge",
+        "Reduced appetite",
+        "Lower milk yield",
+        "Depression",
+        "Possible fever"
+      ],
+      "care": "Veterinary assessment includes the cow’s general condition, hydration and uterus.",
+      "medicine": "Systemic illness can warrant veterinarian-selected antimicrobials, fluids and pain control.",
+      "takeaway": "Discharge and the cow’s general condition should be assessed together."
+    }
+  },
+  "87": {
+    "name": "জরায়ুর আস্তরণের প্রদাহ",
+    "bn": {
+      "overview": "জরায়ুর আস্তরণের প্রদাহ সম্পর্কে বইয়ে বর্ণিত লক্ষণগুলোর মধ্যে রয়েছে অস্বাভাবিক স্রাব ও গর্ভধারণে বিলম্ব।",
+      "signs": [
+        "অস্বাভাবিক স্রাব",
+        "গর্ভধারণে বিলম্ব",
+        "কখনও দৃশ্যমান লক্ষণ নেই"
+      ],
+      "care": "প্রসবের পরের সময় ও প্রজনন পরীক্ষার ফল চিকিৎসার সিদ্ধান্তে গুরুত্বপূর্ণ।",
+      "medicine": "চিকিৎসার মূল আলোচনা বইয়ের 328 পৃষ্ঠায়। নির্দিষ্ট ওষুধ ও ডোজের স্বাধীন যাচাই বাকি।",
+      "takeaway": "প্রসবের পরের সময় ও প্রজনন পরীক্ষার ফল চিকিৎসার সিদ্ধান্তে গুরুত্বপূর্ণ।"
+    },
+    "en": {
+      "overview": "The profile describes abnormal discharge and delayed conception.",
+      "signs": [
+        "Abnormal discharge",
+        "Delayed conception",
+        "Possible absence of visible signs"
+      ],
+      "care": "Postpartum timing and reproductive examination guide care.",
+      "medicine": "The treatment reference is on page 328. Product and dose verification is pending.",
+      "takeaway": "Postpartum timing and reproductive examination guide care."
+    }
+  },
+  "88": {
+    "name": "জরায়ুতে পুঁজ জমা",
+    "bn": {
+      "overview": "জরায়ুতে পুঁজ জমা সম্পর্কে বইয়ে বর্ণিত লক্ষণগুলোর মধ্যে রয়েছে হিট বন্ধ থাকা ও কখনও পুঁজযুক্ত স্রাব।",
+      "signs": [
+        "হিট বন্ধ থাকা",
+        "কখনও পুঁজযুক্ত স্রাব"
+      ],
+      "care": "গর্ভাবস্থা ও জরায়ুর অবস্থা নিশ্চিত করার পর চিকিৎসা নির্ধারণ করা হয়।",
+      "medicine": "চিকিৎসার মূল আলোচনা বইয়ের 329 পৃষ্ঠায়। নির্দিষ্ট ওষুধ ও ডোজের স্বাধীন যাচাই বাকি।",
+      "takeaway": "গর্ভাবস্থা ও জরায়ুর অবস্থা নিশ্চিত করার পর চিকিৎসা নির্ধারণ করা হয়।"
+    },
+    "en": {
+      "overview": "The profile describes absent estrus and possible purulent discharge.",
+      "signs": [
+        "Absent estrus",
+        "Possible purulent discharge"
+      ],
+      "care": "Confirm reproductive status and uterine findings before treatment.",
+      "medicine": "The treatment reference is on page 329. Product and dose verification is pending.",
+      "takeaway": "Confirm reproductive status and uterine findings before treatment."
+    }
+  },
+  "89": {
+    "name": "ডিম্বাশয়ের সিস্ট",
+    "bn": {
+      "overview": "ডিম্বাশয়ের সিস্ট সম্পর্কে বইয়ে বর্ণিত লক্ষণগুলোর মধ্যে রয়েছে হিট অনিয়মিত ও হিট না দেখা।",
+      "signs": [
+        "হিট অনিয়মিত",
+        "হিট না দেখা",
+        "গর্ভধারণে দেরি"
+      ],
+      "care": "ডিম্বাশয়ের পরীক্ষা ও সিস্টের ধরন দেখে চিকিৎসক সিদ্ধান্ত নেন।",
+      "medicine": "চিকিৎসার মূল আলোচনা বইয়ের 329 পৃষ্ঠায়। নির্দিষ্ট ওষুধ ও ডোজের স্বাধীন যাচাই বাকি।",
+      "takeaway": "ডিম্বাশয়ের পরীক্ষা ও সিস্টের ধরন দেখে চিকিৎসক সিদ্ধান্ত নেন।"
+    },
+    "en": {
+      "overview": "The profile describes irregular estrus and absent observed estrus.",
+      "signs": [
+        "Irregular estrus",
+        "Absent observed estrus",
+        "Delayed conception"
+      ],
+      "care": "Ovarian examination and cyst type guide treatment selection.",
+      "medicine": "The treatment reference is on page 329. Product and dose verification is pending.",
+      "takeaway": "Ovarian examination and cyst type guide treatment selection."
+    }
+  },
+  "90": {
+    "name": "বোভাইন ট্রাইকোমোনোসিস",
+    "bn": {
+      "overview": "বোভাইন ট্রাইকোমোনোসিস সম্পর্কে বইয়ে বর্ণিত লক্ষণগুলোর মধ্যে রয়েছে বারবার হিট ও গর্ভধারণে দেরি।",
+      "signs": [
+        "বারবার হিট",
+        "গর্ভধারণে দেরি",
+        "প্রাথমিক গর্ভহানি"
+      ],
+      "care": "প্রজনন ইতিহাস ও পালের পরীক্ষার ভিত্তিতে প্রজনন ব্যবস্থাপনা পরিবর্তন করা হয়।",
+      "medicine": "বইয়ে পাল ব্যবস্থাপনা বা সরকারি নিয়ন্ত্রণকে গুরুত্ব দেওয়া হয়েছে। নিয়মিত ব্যবহারের নিরাময়কারী ওষুধ প্রতিষ্ঠিত নয়।",
+      "takeaway": "প্রজনন ইতিহাস ও পালের পরীক্ষার ভিত্তিতে প্রজনন ব্যবস্থাপনা পরিবর্তন করা হয়।"
+    },
+    "en": {
+      "overview": "The profile describes repeat estrus and delayed conception.",
+      "signs": [
+        "Repeat estrus",
+        "Delayed conception",
+        "Early pregnancy loss"
+      ],
+      "care": "Herd testing and breeding history guide control.",
+      "medicine": "The book emphasizes herd management or official control. It does not establish a routine curative medicine for this condition.",
+      "takeaway": "Herd testing and breeding history guide control."
+    }
+  },
+  "91": {
+    "name": "নিওস্পোরোসিস",
+    "bn": {
+      "overview": "নিওস্পোরোসিস সম্পর্কে বইয়ে বর্ণিত লক্ষণগুলোর মধ্যে রয়েছে গর্ভের মাঝামাঝি গর্ভপাত ও দুর্বল বাছুর।",
+      "signs": [
+        "গর্ভের মাঝামাঝি গর্ভপাত",
+        "দুর্বল বাছুর",
+        "গাভী স্বাভাবিক দেখাতে পারে"
+      ],
+      "care": "পালের গর্ভপাতের সময়রেখা ও পরীক্ষার ফল পর্যালোচনা করা হয়।",
+      "medicine": "বইয়ে পাল ব্যবস্থাপনা বা সরকারি নিয়ন্ত্রণকে গুরুত্ব দেওয়া হয়েছে। নিয়মিত ব্যবহারের নিরাময়কারী ওষুধ প্রতিষ্ঠিত নয়।",
+      "takeaway": "পালের গর্ভপাতের সময়রেখা ও পরীক্ষার ফল পর্যালোচনা করা হয়।"
+    },
+    "en": {
+      "overview": "The profile describes mid-gestation abortion and weak calf.",
+      "signs": [
+        "Mid-gestation abortion",
+        "Weak calf",
+        "Dam may appear well"
+      ],
+      "care": "Review herd abortion patterns and test results.",
+      "medicine": "The book emphasizes herd management or official control. It does not establish a routine curative medicine for this condition.",
+      "takeaway": "Review herd abortion patterns and test results."
+    }
+  },
+  "92": {
+    "name": "অণ্ডকোষ বা এপিডিডাইমিসের প্রদাহ",
+    "bn": {
+      "overview": "অণ্ডকোষ বা এপিডিডাইমিসের প্রদাহ সম্পর্কে বইয়ে বর্ণিত লক্ষণগুলোর মধ্যে রয়েছে অণ্ডকোষ ফোলা ও ব্যথা।",
+      "signs": [
+        "অণ্ডকোষ ফোলা",
+        "ব্যথা",
+        "প্রজননে অনীহা"
+      ],
+      "care": "আঘাত ও সংক্রমণের সম্ভাবনা আলাদা করে মূল্যায়ন করা হয়।",
+      "medicine": "চিকিৎসার মূল আলোচনা বইয়ের 331 পৃষ্ঠায়। নির্দিষ্ট ওষুধ ও ডোজের স্বাধীন যাচাই বাকি।",
+      "takeaway": "আঘাত ও সংক্রমণের সম্ভাবনা আলাদা করে মূল্যায়ন করা হয়।"
+    },
+    "en": {
+      "overview": "The profile describes scrotal swelling and pain.",
+      "signs": [
+        "Scrotal swelling",
+        "Pain",
+        "Reluctance to breed"
+      ],
+      "care": "Assess injury and infection as possible causes.",
+      "medicine": "The treatment reference is on page 331. Product and dose verification is pending.",
+      "takeaway": "Assess injury and infection as possible causes."
+    }
+  },
+  "93": {
+    "name": "লিঙ্গ ও আবরণের প্রদাহ",
+    "bn": {
+      "overview": "লিঙ্গ ও আবরণের প্রদাহ সম্পর্কে বইয়ে বর্ণিত লক্ষণগুলোর মধ্যে রয়েছে আবরণ ফোলা ও অস্বাভাবিক স্রাব।",
+      "signs": [
+        "আবরণ ফোলা",
+        "অস্বাভাবিক স্রাব",
+        "প্রজননে অনীহা"
+      ],
+      "care": "স্রাবের সঙ্গে প্রস্রাবের সমস্যা বা আঘাত আছে কি না চিকিৎসক দেখেন।",
+      "medicine": "বইয়ে সহায়ক পরিচর্যা এবং ব্যাকটেরিয়াল জটিলতায় পশুচিকিৎসকের নির্বাচিত ওষুধের আলোচনা আছে।",
+      "takeaway": "স্রাবের সঙ্গে প্রস্রাবের সমস্যা বা আঘাত আছে কি না চিকিৎসক দেখেন।"
+    },
+    "en": {
+      "overview": "The profile describes preputial swelling and abnormal discharge.",
+      "signs": [
+        "Preputial swelling",
+        "Abnormal discharge",
+        "Reluctance to breed"
+      ],
+      "care": "Assess urination and possible injury alongside discharge.",
+      "medicine": "The book discusses supportive care and veterinarian-selected antimicrobials for bacterial complications.",
+      "takeaway": "Assess urination and possible injury alongside discharge."
+    }
+  },
+  "94": {
+    "name": "কঠিন প্রসব",
+    "bn": {
+      "overview": "প্রসবের অগ্রগতি থেমে গেলে বাছুরের অবস্থান ও প্রসবপথ মূল্যায়ন দরকার।",
+      "signs": [
+        "জোরে চাপ দিলেও অগ্রগতি নেই",
+        "বাছুরের অস্বাভাবিক অবস্থান",
+        "মা ক্লান্ত হয়ে পড়ে"
+      ],
+      "care": "বাছুরের অবস্থান ও প্রসবপথ দেখে পশুচিকিৎসক সহায়ক প্রসব বা অস্ত্রোপচারের প্রয়োজন নির্ধারণ করেন।",
+      "medicine": "যান্ত্রিক বাধা থাকলে প্রসবের সংকোচন বাড়ানোর ওষুধ ঝুঁকিপূর্ণ।",
+      "takeaway": "অবস্থান না বুঝে জোরে টানলে মা ও বাছুর উভয়ের ক্ষতি হতে পারে।"
+    },
+    "en": {
+      "overview": "When calving stalls, fetal position and the birth canal need assessment.",
+      "signs": [
+        "Straining without progress",
+        "Abnormal fetal presentation",
+        "Maternal exhaustion"
+      ],
+      "care": "A veterinarian assesses presentation and the birth canal before deciding whether assisted delivery or surgery is necessary.",
+      "medicine": "Drugs that stimulate contractions can be dangerous when there is an obstruction.",
+      "takeaway": "Forceful traction before assessment can injure both cow and calf."
+    }
+  },
+  "95": {
+    "name": "গর্ভফুল আটকে যাওয়া",
+    "bn": {
+      "overview": "প্রসবের পর গর্ভফুল নির্ধারিত সময়ে বের হয় না।",
+      "signs": [
+        "গর্ভফুল ঝুলতে দেখা যায়",
+        "দুর্গন্ধযুক্ত স্রাব",
+        "জটিলতায় জ্বর বা রুচি কমে যাওয়া"
+      ],
+      "care": "জ্বর, রুচি কমা বা দুর্গন্ধযুক্ত স্রাবে জরায়ু সংক্রমণের মূল্যায়ন দরকার। গর্ভফুল জোর করে টানবেন না।",
+      "medicine": "জটিলতা থাকলে চিকিৎসক চিকিৎসা নির্ধারণ করেন। বইয়ে রুটিন ওষুধ দিয়ে গর্ভফুল বের করার সুফল প্রতিষ্ঠিত বলা হয়নি।",
+      "takeaway": "প্রসবের সময় লিখে রাখুন এবং গাভীর রুচি ও স্রাব পর্যবেক্ষণ করুন।"
+    },
+    "en": {
+      "overview": "Fetal membranes remain after calving beyond the expected interval.",
+      "signs": [
+        "Visible retained membranes",
+        "Foul discharge",
+        "Fever or reduced appetite with complications"
+      ],
+      "care": "Fever, inappetence or foul discharge warrants assessment for uterine infection. Avoid manually pulling the membranes.",
+      "medicine": "The veterinarian treats complications as indicated. The book describes uncertain benefit from routine medication to expel membranes.",
+      "takeaway": "Record when calving occurred and watch appetite and discharge."
+    }
+  },
+  "96": {
+    "name": "জরায়ু বের হয়ে আসা",
+    "bn": {
+      "overview": "জরায়ু বের হয়ে আসা সম্পর্কে বইয়ে বর্ণিত লক্ষণগুলোর মধ্যে রয়েছে প্রসবের পর বড় লাল টিস্যু বের হওয়া ও রক্তপাত।",
+      "signs": [
+        "প্রসবের পর বড় লাল টিস্যু বের হওয়া",
+        "রক্তপাত",
+        "দুর্বলতা"
+      ],
+      "care": "প্রসবের পর এই অবস্থা জরুরি। পশুচিকিৎসক শক ও টিস্যুর অবস্থা মূল্যায়ন করেন।",
+      "medicine": "ওষুধ ও তরল পশুর অবস্থা স্থিতিশীল করতে সহায়ক হতে পারে। বাধা, স্থানচ্যুতি বা রক্তপাত সংশোধনের প্রয়োজন চিকিৎসক মূল্যায়ন করেন।",
+      "takeaway": "প্রসবের পর এই অবস্থা জরুরি। পশুচিকিৎসক শক ও টিস্যুর অবস্থা মূল্যায়ন করেন।"
+    },
+    "en": {
+      "overview": "The profile describes large red tissue mass after calving and bleeding.",
+      "signs": [
+        "Large red tissue mass after calving",
+        "Bleeding",
+        "Weakness"
+      ],
+      "care": "This postpartum emergency requires veterinary assessment of shock and tissue viability.",
+      "medicine": "Medicines and fluids may support stabilization. The veterinarian assesses whether a mechanical problem or bleeding needs correction.",
+      "takeaway": "This postpartum emergency requires veterinary assessment of shock and tissue viability."
+    }
+  },
+  "97": {
+    "name": "যোনি বা জরায়ুমুখ বের হওয়া",
+    "bn": {
+      "overview": "যোনি বা জরায়ুমুখ বের হওয়া সম্পর্কে বইয়ে বর্ণিত লক্ষণগুলোর মধ্যে রয়েছে গোলাপি টিস্যু বের হওয়া ও শোয়া অবস্থায় বেশি দেখা।",
+      "signs": [
+        "গোলাপি টিস্যু বের হওয়া",
+        "শোয়া অবস্থায় বেশি দেখা",
+        "প্রস্রাবে বাধা"
+      ],
+      "care": "টিস্যুর ক্ষতি ও প্রসবের সময় বিবেচনায় চিকিৎসা পরিকল্পনা করা হয়।",
+      "medicine": "ওষুধ ও তরল পশুর অবস্থা স্থিতিশীল করতে সহায়ক হতে পারে। বাধা, স্থানচ্যুতি বা রক্তপাত সংশোধনের প্রয়োজন চিকিৎসক মূল্যায়ন করেন।",
+      "takeaway": "টিস্যুর ক্ষতি ও প্রসবের সময় বিবেচনায় চিকিৎসা পরিকল্পনা করা হয়।"
+    },
+    "en": {
+      "overview": "The profile describes protruding pink tissue and more apparent when lying down.",
+      "signs": [
+        "Protruding pink tissue",
+        "More apparent when lying down",
+        "Urinary difficulty"
+      ],
+      "care": "Tissue condition and proximity to calving guide management.",
+      "medicine": "Medicines and fluids may support stabilization. The veterinarian assesses whether a mechanical problem or bleeding needs correction.",
+      "takeaway": "Tissue condition and proximity to calving guide management."
+    }
+  },
+  "98": {
+    "name": "জরায়ু পেঁচিয়ে যাওয়া",
+    "bn": {
+      "overview": "জরায়ু পেঁচিয়ে যাওয়া সম্পর্কে বইয়ে বর্ণিত লক্ষণগুলোর মধ্যে রয়েছে প্রসব না এগোনো ও অস্থিরতা।",
+      "signs": [
+        "প্রসব না এগোনো",
+        "অস্থিরতা",
+        "পেটে অস্বস্তি"
+      ],
+      "care": "মা ও বাছুরের অবস্থা জরুরিভাবে মূল্যায়ন করতে হয়।",
+      "medicine": "ওষুধ ও তরল পশুর অবস্থা স্থিতিশীল করতে সহায়ক হতে পারে। বাধা, স্থানচ্যুতি বা রক্তপাত সংশোধনের প্রয়োজন চিকিৎসক মূল্যায়ন করেন।",
+      "takeaway": "মা ও বাছুরের অবস্থা জরুরিভাবে মূল্যায়ন করতে হয়।"
+    },
+    "en": {
+      "overview": "The profile describes failure of calving to progress and restlessness.",
+      "signs": [
+        "Failure of calving to progress",
+        "Restlessness",
+        "Abdominal discomfort"
+      ],
+      "care": "Urgent examination assesses both dam and calf.",
+      "medicine": "Medicines and fluids may support stabilization. The veterinarian assesses whether a mechanical problem or bleeding needs correction.",
+      "takeaway": "Urgent examination assesses both dam and calf."
+    }
+  },
+  "99": {
+    "name": "গর্ভপাত",
+    "bn": {
+      "overview": "গর্ভপাত সম্পর্কে বইয়ে বর্ণিত লক্ষণগুলোর মধ্যে রয়েছে ভ্রূণ বের হওয়া ও স্রাব।",
+      "signs": [
+        "ভ্রূণ বের হওয়া",
+        "স্রাব",
+        "গর্ভফুল আটকে যাওয়া"
+      ],
+      "care": "গাভীর অবস্থা স্থিতিশীল করা ও পালে অন্য ঘটনার ইতিহাস মূল্যায়ন গুরুত্বপূর্ণ।",
+      "medicine": "চিকিৎসার মূল আলোচনা বইয়ের 335 পৃষ্ঠায়। নির্দিষ্ট ওষুধ ও ডোজের স্বাধীন যাচাই বাকি।",
+      "takeaway": "গাভীর অবস্থা স্থিতিশীল করা ও পালে অন্য ঘটনার ইতিহাস মূল্যায়ন গুরুত্বপূর্ণ।"
+    },
+    "en": {
+      "overview": "The profile describes fetal loss and discharge.",
+      "signs": [
+        "Fetal loss",
+        "Discharge",
+        "Retained membranes"
+      ],
+      "care": "Assess the dam’s stability and other reproductive losses in the herd.",
+      "medicine": "The treatment reference is on page 335. Product and dose verification is pending.",
+      "takeaway": "Assess the dam’s stability and other reproductive losses in the herd."
+    }
+  },
+  "100": {
+    "name": "মৃত বাছুর প্রসব",
+    "bn": {
+      "overview": "মৃত বাছুর প্রসব সম্পর্কে বইয়ে বর্ণিত লক্ষণগুলোর মধ্যে রয়েছে জন্মের সময় সাড়া নেই ও শ্বাস নেই।",
+      "signs": [
+        "জন্মের সময় সাড়া নেই",
+        "শ্বাস নেই",
+        "দীর্ঘায়িত প্রসবের ইতিহাস"
+      ],
+      "care": "নবজাতকের অবস্থা দ্রুত যাচাইয়ের সঙ্গে গাভীর আঘাত ও রক্তপাত মূল্যায়ন করা হয়।",
+      "medicine": "চিকিৎসার মূল আলোচনা বইয়ের 336 পৃষ্ঠায়। নির্দিষ্ট ওষুধ ও ডোজের স্বাধীন যাচাই বাকি।",
+      "takeaway": "নবজাতকের অবস্থা দ্রুত যাচাইয়ের সঙ্গে গাভীর আঘাত ও রক্তপাত মূল্যায়ন করা হয়।"
+    },
+    "en": {
+      "overview": "The profile describes unresponsive at birth and absent breathing.",
+      "signs": [
+        "Unresponsive at birth",
+        "Absent breathing",
+        "Possible prolonged calving"
+      ],
+      "care": "Prompt neonatal assessment accompanies evaluation of maternal injury and bleeding.",
+      "medicine": "The treatment reference is on page 336. Product and dose verification is pending.",
+      "takeaway": "Prompt neonatal assessment accompanies evaluation of maternal injury and bleeding."
+    }
+  },
+  "101": {
+    "name": "প্রসব-পরবর্তী রক্তক্ষরণ",
+    "bn": {
+      "overview": "প্রসব-পরবর্তী রক্তক্ষরণ সম্পর্কে বইয়ে বর্ণিত লক্ষণগুলোর মধ্যে রয়েছে তাজা রক্তপাত ও জমাট রক্ত।",
+      "signs": [
+        "তাজা রক্তপাত",
+        "জমাট রক্ত",
+        "দুর্বলতা"
+      ],
+      "care": "অব্যাহত রক্তক্ষরণে উৎস শনাক্ত করা ও শকের জরুরি চিকিৎসা প্রয়োজন।",
+      "medicine": "ওষুধ ও তরল পশুর অবস্থা স্থিতিশীল করতে সহায়ক হতে পারে। বাধা, স্থানচ্যুতি বা রক্তপাত সংশোধনের প্রয়োজন চিকিৎসক মূল্যায়ন করেন।",
+      "takeaway": "অব্যাহত রক্তক্ষরণে উৎস শনাক্ত করা ও শকের জরুরি চিকিৎসা প্রয়োজন।"
+    },
+    "en": {
+      "overview": "The profile describes fresh bleeding and blood clots.",
+      "signs": [
+        "Fresh bleeding",
+        "Blood clots",
+        "Weakness"
+      ],
+      "care": "Persistent bleeding requires urgent assessment of its source and shock.",
+      "medicine": "Medicines and fluids may support stabilization. The veterinarian assesses whether a mechanical problem or bleeding needs correction.",
+      "takeaway": "Persistent bleeding requires urgent assessment of its source and shock."
+    }
+  },
+  "102": {
+    "name": "নবজাতক বাছুরের ডায়রিয়া",
+    "bn": {
+      "overview": "পাতলা পায়খানায় দ্রুত তরল ও শক্তির ঘাটতি হতে পারে।",
+      "signs": [
+        "পাতলা পায়খানা",
+        "দুর্বল হয়ে পড়া",
+        "দুধ চোষার শক্তি কমে যাওয়া",
+        "চোখ বসে যাওয়া"
+      ],
+      "care": "তীব্র পানিশূন্যতা বা চোষার ক্ষমতা কমে গেলে দ্রুত পশুচিকিৎসা প্রয়োজন।",
+      "medicine": "মুখে ইলেকট্রোলাইট বা শিরায় তরলের উপযোগিতা বাছুরের অবস্থার ওপর নির্ভর করে।",
+      "takeaway": "পায়খানার পাশাপাশি বাছুরের দাঁড়ানোর ও চোষার শক্তি লক্ষ্য করুন।"
+    },
+    "en": {
+      "overview": "Diarrhea can cause rapid loss of fluid and energy in a newborn calf.",
+      "signs": [
+        "Watery stool",
+        "Weakness",
+        "Reduced suckle",
+        "Sunken eyes"
+      ],
+      "care": "Severe dehydration or poor suckle needs prompt veterinary assessment.",
+      "medicine": "The calf’s condition determines whether oral electrolytes or intravenous fluids are appropriate.",
+      "takeaway": "Watch the calf’s ability to stand and suck as well as the stool."
+    }
+  },
+  "103": {
+    "name": "ইটিইসি-জনিত বাছুরের ডায়রিয়া",
+    "bn": {
+      "overview": "ইটিইসি-জনিত বাছুরের ডায়রিয়া সম্পর্কে বইয়ে বর্ণিত লক্ষণগুলোর মধ্যে রয়েছে পানির মতো মল ও চোখ বসা।",
+      "signs": [
+        "পানির মতো মল",
+        "চোখ বসা",
+        "চোষার শক্তি কম"
+      ],
+      "care": "তরল, শক্তি ও অম্ল-ক্ষার ভারসাম্যের ঘাটতি মূল্যায়ন করা হয়।",
+      "medicine": "তরল ও ইলেকট্রোলাইটের ঘাটতি পূরণ গুরুত্বপূর্ণ। পশুর অবস্থা দেখে চিকিৎসক প্রয়োগপথ ও পর্যবেক্ষণ নির্ধারণ করেন।",
+      "takeaway": "তরল, শক্তি ও অম্ল-ক্ষার ভারসাম্যের ঘাটতি মূল্যায়ন করা হয়।"
+    },
+    "en": {
+      "overview": "The profile describes watery stool and sunken eyes.",
+      "signs": [
+        "Watery stool",
+        "Sunken eyes",
+        "Weak suckle"
+      ],
+      "care": "Assess fluid, energy and acid-base deficits.",
+      "medicine": "Fluid and electrolyte support is central. The calf or cow’s condition guides the route and monitoring.",
+      "takeaway": "Assess fluid, energy and acid-base deficits."
+    }
+  },
+  "104": {
+    "name": "রোটাভাইরাসজনিত অন্ত্রের প্রদাহ",
+    "bn": {
+      "overview": "রোটাভাইরাসজনিত অন্ত্রের প্রদাহ সম্পর্কে বইয়ে বর্ণিত লক্ষণগুলোর মধ্যে রয়েছে পাতলা মল ও চোখ বসা।",
+      "signs": [
+        "পাতলা মল",
+        "চোখ বসা",
+        "দুর্বলতা"
+      ],
+      "care": "বাছুরের চোষার ক্ষমতা ও পানিশূন্যতা পরিচর্যার ধরন নির্ধারণে সাহায্য করে।",
+      "medicine": "তরল ও ইলেকট্রোলাইটের ঘাটতি পূরণ গুরুত্বপূর্ণ। পশুর অবস্থা দেখে চিকিৎসক প্রয়োগপথ ও পর্যবেক্ষণ নির্ধারণ করেন।",
+      "takeaway": "বাছুরের চোষার ক্ষমতা ও পানিশূন্যতা পরিচর্যার ধরন নির্ধারণে সাহায্য করে।"
+    },
+    "en": {
+      "overview": "The profile describes loose stool and sunken eyes.",
+      "signs": [
+        "Loose stool",
+        "Sunken eyes",
+        "Weakness"
+      ],
+      "care": "Suckling strength and hydration guide supportive care.",
+      "medicine": "Fluid and electrolyte support is central. The calf or cow’s condition guides the route and monitoring.",
+      "takeaway": "Suckling strength and hydration guide supportive care."
+    }
+  },
+  "105": {
+    "name": "করোনাভাইরাসজনিত অন্ত্রের প্রদাহ",
+    "bn": {
+      "overview": "করোনাভাইরাসজনিত অন্ত্রের প্রদাহ সম্পর্কে বইয়ে বর্ণিত লক্ষণগুলোর মধ্যে রয়েছে পাতলা মল ও কখনও মলে রক্ত।",
+      "signs": [
+        "পাতলা মল",
+        "কখনও মলে রক্ত",
+        "পানিশূন্যতা"
+      ],
+      "care": "পুষ্টি ও তরল ঘাটতি সামলানোর সঙ্গে সার্বিক অসুস্থতা মূল্যায়ন করা হয়।",
+      "medicine": "তরল ও ইলেকট্রোলাইটের ঘাটতি পূরণ গুরুত্বপূর্ণ। পশুর অবস্থা দেখে চিকিৎসক প্রয়োগপথ ও পর্যবেক্ষণ নির্ধারণ করেন।",
+      "takeaway": "পুষ্টি ও তরল ঘাটতি সামলানোর সঙ্গে সার্বিক অসুস্থতা মূল্যায়ন করা হয়।"
+    },
+    "en": {
+      "overview": "The profile describes diarrhea and occasional blood in stool.",
+      "signs": [
+        "Diarrhea",
+        "Occasional blood in stool",
+        "Dehydration"
+      ],
+      "care": "Assess systemic illness alongside nutritional and fluid support.",
+      "medicine": "Fluid and electrolyte support is central. The calf or cow’s condition guides the route and monitoring.",
+      "takeaway": "Assess systemic illness alongside nutritional and fluid support."
+    }
+  },
+  "106": {
+    "name": "নবজাতকের সেপসিস",
+    "bn": {
+      "overview": "নবজাতকের সেপসিস সম্পর্কে বইয়ে বর্ণিত লক্ষণগুলোর মধ্যে রয়েছে দুধ না চোষা ও অবসাদ।",
+      "signs": [
+        "দুধ না চোষা",
+        "অবসাদ",
+        "জ্বর বা শরীর ঠান্ডা"
+      ],
+      "care": "দ্রুত পশুচিকিৎসা দরকার। শ্বাস, রক্তসঞ্চালন ও সংক্রমণের উৎস মূল্যায়ন করা হয়।",
+      "medicine": "সংক্রমণের স্থান, পশুর অবস্থা ও সংবেদনশীলতার ফল অনুসারে পশুচিকিৎসক অ্যান্টিমাইক্রোবিয়াল নির্বাচন করেন।",
+      "takeaway": "দ্রুত পশুচিকিৎসা দরকার। শ্বাস, রক্তসঞ্চালন ও সংক্রমণের উৎস মূল্যায়ন করা হয়।"
+    },
+    "en": {
+      "overview": "The profile describes poor suckle and depression.",
+      "signs": [
+        "Poor suckle",
+        "Depression",
+        "Fever or low body temperature"
+      ],
+      "care": "Urgent care assesses breathing, circulation and the source of infection.",
+      "medicine": "Antimicrobial selection depends on veterinary assessment, the site of infection and available susceptibility results.",
+      "takeaway": "Urgent care assesses breathing, circulation and the source of infection."
+    }
+  },
+  "107": {
+    "name": "বাছুরের নাভির সংক্রমণ",
+    "bn": {
+      "overview": "নাভি ফোলা বা ক্ষত থেকে সংক্রমণ গভীরে যেতে পারে।",
+      "signs": [
+        "নাভি ফোলা ও গরম",
+        "ছোঁয়ায় ব্যথা",
+        "পুঁজ বা ভেজা স্রাব",
+        "দুধ না খাওয়া"
+      ],
+      "care": "পশুচিকিৎসক সংক্রমণ কতটা গভীর এবং অন্য অংশ আক্রান্ত কি না মূল্যায়ন করেন।",
+      "medicine": "ওষুধ নির্ভর করে পরীক্ষার ফল, স্থানীয় নির্দেশিকা ও পশুর অবস্থার ওপর।",
+      "takeaway": "নাভির সঙ্গে জ্বর বা খোঁড়ানো থাকলে দ্রুত মূল্যায়ন প্রয়োজন।"
+    },
+    "en": {
+      "overview": "An infected navel can swell and infection can extend internally.",
+      "signs": [
+        "Swollen, warm navel",
+        "Pain",
+        "Pus or moist discharge",
+        "Poor suckle"
+      ],
+      "care": "A veterinarian assesses depth and whether other areas are involved.",
+      "medicine": "Medication depends on test results, local guidelines and clinical condition.",
+      "takeaway": "Fever or lameness alongside a navel lesion warrants prompt assessment."
+    }
+  },
+  "108": {
+    "name": "শালদুধ থেকে পর্যাপ্ত অ্যান্টিবডি না পাওয়া",
+    "bn": {
+      "overview": "শালদুধ থেকে পর্যাপ্ত অ্যান্টিবডি না পাওয়া সম্পর্কে বইয়ে বর্ণিত লক্ষণগুলোর মধ্যে রয়েছে নির্দিষ্ট বাহ্যিক লক্ষণ নেই ও পরবর্তী সংক্রমণের ঝুঁকি বেশি।",
+      "signs": [
+        "নির্দিষ্ট বাহ্যিক লক্ষণ নেই",
+        "পরবর্তী সংক্রমণের ঝুঁকি বেশি"
+      ],
+      "care": "শালদুধ গ্রহণের সময় ও পরিমাণের ইতিহাস এবং পরীক্ষার ফল মূল্যায়ন করা হয়।",
+      "medicine": "চিকিৎসার মূল আলোচনা বইয়ের 341 পৃষ্ঠায়। নির্দিষ্ট ওষুধ ও ডোজের স্বাধীন যাচাই বাকি।",
+      "takeaway": "শালদুধ গ্রহণের সময় ও পরিমাণের ইতিহাস এবং পরীক্ষার ফল মূল্যায়ন করা হয়।"
+    },
+    "en": {
+      "overview": "The profile describes no characteristic outward sign and increased risk of subsequent infection.",
+      "signs": [
+        "No characteristic outward sign",
+        "Increased risk of subsequent infection"
+      ],
+      "care": "Colostrum timing, intake history and test results guide assessment.",
+      "medicine": "The treatment reference is on page 341. Product and dose verification is pending.",
+      "takeaway": "Colostrum timing, intake history and test results guide assessment."
+    }
+  },
+  "109": {
+    "name": "বাছুরের পানিশূন্যতা",
+    "bn": {
+      "overview": "বাছুরের চোখ, মুখ, ত্বক ও আচরণের পরিবর্তন একসঙ্গে দেখা হয়।",
+      "signs": [
+        "চোখ বসে যাওয়া",
+        "ত্বকের ভাঁজ ফিরতে দেরি",
+        "মুখ শুকানো",
+        "দুর্বল চোষা",
+        "অবসাদ"
+      ],
+      "care": "দাঁড়াতে বা চুষতে না পারলে জরুরি চিকিৎসা দরকার। তরলের ধরন ও পথ চিকিৎসক ঠিক করেন।",
+      "medicine": "বইয়ে মুখে ইলেকট্রোলাইট ও চিকিৎসকের তত্ত্বাবধানে শিরায় তরলের আলোচনা আছে।",
+      "takeaway": "শুধু একটি লক্ষণ থেকে পানিশূন্যতার মাত্রা নির্ধারণ করা যায় না।"
+    },
+    "en": {
+      "overview": "Eye position, mouth, skin and behavior are assessed together.",
+      "signs": [
+        "Sunken eyes",
+        "Slow return of skin fold",
+        "Dry mouth",
+        "Weak suckle",
+        "Lethargy"
+      ],
+      "care": "Inability to stand or suckle needs urgent assessment. A veterinarian selects the fluid and route.",
+      "medicine": "The book discusses oral electrolytes and veterinarian-supervised intravenous fluids.",
+      "takeaway": "A single sign cannot establish the degree of dehydration."
+    }
+  },
+  "110": {
+    "name": "নাভির হার্নিয়া",
+    "bn": {
+      "overview": "নাভির হার্নিয়া সম্পর্কে বইয়ে বর্ণিত লক্ষণগুলোর মধ্যে রয়েছে নাভিতে ফোলা ও আকারের পরিবর্তন।",
+      "signs": [
+        "নাভিতে ফোলা",
+        "আকারের পরিবর্তন",
+        "জটিল হলে ব্যথা"
+      ],
+      "care": "ছোট ফোলা পর্যবেক্ষণ বা অস্ত্রোপচারের প্রয়োজন পরীক্ষায় নির্ধারিত হয়।",
+      "medicine": "ওষুধ ও তরল পশুর অবস্থা স্থিতিশীল করতে সহায়ক হতে পারে। বাধা, স্থানচ্যুতি বা রক্তপাত সংশোধনের প্রয়োজন চিকিৎসক মূল্যায়ন করেন।",
+      "takeaway": "ছোট ফোলা পর্যবেক্ষণ বা অস্ত্রোপচারের প্রয়োজন পরীক্ষায় নির্ধারিত হয়।"
+    },
+    "en": {
+      "overview": "The profile describes navel swelling and variable swelling size.",
+      "signs": [
+        "Navel swelling",
+        "Variable swelling size",
+        "Pain if complicated"
+      ],
+      "care": "Examination determines whether monitoring or surgical assessment is appropriate.",
+      "medicine": "Medicines and fluids may support stabilization. The veterinarian assesses whether a mechanical problem or bleeding needs correction.",
+      "takeaway": "Examination determines whether monitoring or surgical assessment is appropriate."
+    }
+  },
+  "111": {
+    "name": "জন্মগত মলদ্বার বন্ধ",
+    "bn": {
+      "overview": "জন্মগত মলদ্বার বন্ধ সম্পর্কে বইয়ে বর্ণিত লক্ষণগুলোর মধ্যে রয়েছে জন্মের পর মল না হওয়া ও পেট ফোলা।",
+      "signs": [
+        "জন্মের পর মল না হওয়া",
+        "পেট ফোলা",
+        "চাপ দেওয়া"
+      ],
+      "care": "জন্মগত বাধার অবস্থান ও সংশোধনের সম্ভাবনা দ্রুত মূল্যায়ন দরকার।",
+      "medicine": "ওষুধ ও তরল পশুর অবস্থা স্থিতিশীল করতে সহায়ক হতে পারে। বাধা, স্থানচ্যুতি বা রক্তপাত সংশোধনের প্রয়োজন চিকিৎসক মূল্যায়ন করেন।",
+      "takeaway": "জন্মগত বাধার অবস্থান ও সংশোধনের সম্ভাবনা দ্রুত মূল্যায়ন দরকার।"
+    },
+    "en": {
+      "overview": "The profile describes no manure after birth and abdominal swelling.",
+      "signs": [
+        "No manure after birth",
+        "Abdominal swelling",
+        "Straining"
+      ],
+      "care": "Prompt assessment determines the obstruction and options for correction.",
+      "medicine": "Medicines and fluids may support stabilization. The veterinarian assesses whether a mechanical problem or bleeding needs correction.",
+      "takeaway": "Prompt assessment determines the obstruction and options for correction."
+    }
+  },
+  "112": {
+    "name": "মিল্ক ফিভার বা ক্যালসিয়াম ঘাটতি",
+    "bn": {
+      "overview": "প্রসবের কাছাকাছি সময়ে ক্যালসিয়াম কমে পেশি দুর্বল হয়ে যেতে পারে।",
+      "signs": [
+        "কাঁপুনি",
+        "কান ঠান্ডা",
+        "দুর্বলতা",
+        "দাঁড়াতে না পারা"
+      ],
+      "care": "প্রসবের সময় ও অন্য রোগের লক্ষণ মিলিয়ে চিকিৎসক মূল্যায়ন করেন। শুয়ে পড়া গাভীর দ্রুত চিকিৎসা দরকার।",
+      "medicine": "ক্যালসিয়াম পণ্যের ধরন ও প্রয়োগপথ অবস্থা অনুযায়ী চিকিৎসক ঠিক করেন। শিরায় প্রয়োগে হৃদযন্ত্র পর্যবেক্ষণ জরুরি।",
+      "takeaway": "প্রসবের পর দাঁড়াতে না পারার একাধিক কারণ আছে।"
+    },
+    "en": {
+      "overview": "Low calcium around calving can impair muscle function.",
+      "signs": [
+        "Tremors",
+        "Cold ears",
+        "Weakness",
+        "Inability to stand"
+      ],
+      "care": "A veterinarian considers timing and other causes. Recumbency needs rapid assessment.",
+      "medicine": "Product and route depend on the clinical findings. Intravenous calcium requires cardiac monitoring.",
+      "takeaway": "Several conditions can cause a cow to go down after calving."
+    }
+  },
+  "113": {
+    "name": "কিটোসিস",
+    "bn": {
+      "overview": "প্রসবের পর খাদ্য থেকে পাওয়া শক্তি কম হলে কিটোন বাড়তে পারে।",
+      "signs": [
+        "দানাদার খাদ্যে অনীহা",
+        "দুধ কমে যাওয়া",
+        "শুষ্ক মল",
+        "ওজন কমে যাওয়া"
+      ],
+      "care": "কিটোন পরীক্ষার পাশাপাশি খাবার কমে যাওয়ার মূল কারণ দেখা জরুরি।",
+      "medicine": "প্রোপিলিন গ্লাইকল বইয়ে নির্বাচিত ক্ষেত্রে আলোচিত। পণ্যের উপযুক্ততা ও পরিমাণ পশুচিকিৎসক নির্ধারণ করেন।",
+      "takeaway": "অন্য প্রসবপরবর্তী অসুস্থতার সঙ্গেও কিটোসিস দেখা যেতে পারে।"
+    },
+    "en": {
+      "overview": "Insufficient energy intake after calving can increase ketone concentrations.",
+      "signs": [
+        "Reduced interest in concentrates",
+        "Lower milk yield",
+        "Dry manure",
+        "Weight loss"
+      ],
+      "care": "Ketone testing and assessment of the cause of reduced intake help guide care.",
+      "medicine": "The book discusses propylene glycol in selected cases. Product and amount require veterinary assessment.",
+      "takeaway": "Ketosis can accompany other postpartum conditions."
+    }
+  },
+  "114": {
+    "name": "যকৃতে চর্বি জমা",
+    "bn": {
+      "overview": "যকৃতে চর্বি জমা সম্পর্কে বইয়ে বর্ণিত লক্ষণগুলোর মধ্যে রয়েছে রুচি কমা ও দুধ কমা।",
+      "signs": [
+        "রুচি কমা",
+        "দুধ কমা",
+        "ওজন কমা"
+      ],
+      "care": "খাদ্য গ্রহণ কমার কারণ ও অন্য প্রসবপরবর্তী রোগ মূল্যায়ন করা হয়।",
+      "medicine": "রেশন মূল্যায়ন ও খাদ্য গ্রহণ স্বাভাবিক করা পরিচর্যার অংশ। অন্য চিকিৎসা মূল সমস্যার ওপর নির্ভর করে।",
+      "takeaway": "খাদ্য গ্রহণ কমার কারণ ও অন্য প্রসবপরবর্তী রোগ মূল্যায়ন করা হয়।"
+    },
+    "en": {
+      "overview": "The profile describes poor appetite and reduced milk yield.",
+      "signs": [
+        "Poor appetite",
+        "Reduced milk yield",
+        "Weight loss"
+      ],
+      "care": "Evaluate reduced energy intake and concurrent postpartum disease.",
+      "medicine": "Ration assessment and restoration of intake are part of care. Additional treatment depends on the underlying disorder.",
+      "takeaway": "Evaluate reduced energy intake and concurrent postpartum disease."
+    }
+  },
+  "115": {
+    "name": "ম্যাগনেশিয়াম ঘাটতিজনিত টিটানি",
+    "bn": {
+      "overview": "ম্যাগনেশিয়াম ঘাটতিজনিত টিটানি সম্পর্কে বইয়ে বর্ণিত লক্ষণগুলোর মধ্যে রয়েছে পেশি কাঁপা ও শব্দে অতিরিক্ত প্রতিক্রিয়া।",
+      "signs": [
+        "পেশি কাঁপা",
+        "শব্দে অতিরিক্ত প্রতিক্রিয়া",
+        "খিঁচুনি"
+      ],
+      "care": "এটি জরুরি অবস্থা। পশুচিকিৎসক খনিজের ভারসাম্য ও হৃদযন্ত্র পর্যবেক্ষণ করেন।",
+      "medicine": "কোন উপাদানের ঘাটতি নিশ্চিত হয়েছে, রেশন ও অন্য অসুস্থতার ভিত্তিতে সম্পূরক নির্বাচন করা হয়।",
+      "takeaway": "এটি জরুরি অবস্থা। পশুচিকিৎসক খনিজের ভারসাম্য ও হৃদযন্ত্র পর্যবেক্ষণ করেন।"
+    },
+    "en": {
+      "overview": "The profile describes muscle twitching and exaggerated startle.",
+      "signs": [
+        "Muscle twitching",
+        "Exaggerated startle",
+        "Seizures"
+      ],
+      "care": "Emergency veterinary care includes mineral assessment and cardiac monitoring.",
+      "medicine": "Supplement selection depends on the confirmed deficiency, ration and concurrent illness.",
+      "takeaway": "Emergency veterinary care includes mineral assessment and cardiac monitoring."
+    }
+  },
+  "116": {
+    "name": "রক্তে ফসফেট কমে যাওয়া",
+    "bn": {
+      "overview": "রক্তে ফসফেট কমে যাওয়া সম্পর্কে বইয়ে বর্ণিত লক্ষণগুলোর মধ্যে রয়েছে দুর্বলতা ও রুচি কমা।",
+      "signs": [
+        "দুর্বলতা",
+        "রুচি কমা",
+        "কখনও লক্ষণহীন"
+      ],
+      "care": "পরীক্ষার ফল, মূল কারণ ও সহযোগী রোগ একসঙ্গে মূল্যায়ন করা হয়।",
+      "medicine": "কোন উপাদানের ঘাটতি নিশ্চিত হয়েছে, রেশন ও অন্য অসুস্থতার ভিত্তিতে সম্পূরক নির্বাচন করা হয়।",
+      "takeaway": "পরীক্ষার ফল, মূল কারণ ও সহযোগী রোগ একসঙ্গে মূল্যায়ন করা হয়।"
+    },
+    "en": {
+      "overview": "The profile describes weakness and reduced appetite.",
+      "signs": [
+        "Weakness",
+        "Reduced appetite",
+        "Possible absence of signs"
+      ],
+      "care": "Interpret phosphate results alongside underlying and concurrent disease.",
+      "medicine": "Supplement selection depends on the confirmed deficiency, ration and concurrent illness.",
+      "takeaway": "Interpret phosphate results alongside underlying and concurrent disease."
+    }
+  },
+  "117": {
+    "name": "দীর্ঘক্ষণ শুয়ে থাকা গাভী",
+    "bn": {
+      "overview": "দীর্ঘক্ষণ শুয়ে থাকা গাভী সম্পর্কে বইয়ে বর্ণিত লক্ষণগুলোর মধ্যে রয়েছে দাঁড়াতে না পারা ও পায়ের অস্বাভাবিক অবস্থান।",
+      "signs": [
+        "দাঁড়াতে না পারা",
+        "পায়ের অস্বাভাবিক অবস্থান",
+        "ব্যথা"
+      ],
+      "care": "মূল কারণ নির্ণয়ের পাশাপাশি পেশি ও স্নায়ুর আরও ক্ষতি প্রতিরোধে পরিচর্যা দরকার।",
+      "medicine": "চিকিৎসার মূল আলোচনা বইয়ের 346 পৃষ্ঠায়। নির্দিষ্ট ওষুধ ও ডোজের স্বাধীন যাচাই বাকি।",
+      "takeaway": "মূল কারণ নির্ণয়ের পাশাপাশি পেশি ও স্নায়ুর আরও ক্ষতি প্রতিরোধে পরিচর্যা দরকার।"
+    },
+    "en": {
+      "overview": "The profile describes unable to rise and abnormal limb position.",
+      "signs": [
+        "Unable to rise",
+        "Abnormal limb position",
+        "Pain"
+      ],
+      "care": "Nursing care aims to limit secondary muscle and nerve injury while the cause is investigated.",
+      "medicine": "The treatment reference is on page 346. Product and dose verification is pending.",
+      "takeaway": "Nursing care aims to limit secondary muscle and nerve injury while the cause is investigated."
+    }
+  },
+  "118": {
+    "name": "প্রসব-পরবর্তী হিমোগ্লোবিনিউরিয়া",
+    "bn": {
+      "overview": "প্রসব-পরবর্তী হিমোগ্লোবিনিউরিয়া সম্পর্কে বইয়ে বর্ণিত লক্ষণগুলোর মধ্যে রয়েছে লালচে বাদামি প্রস্রাব ও ফ্যাকাশে আবরণ।",
+      "signs": [
+        "লালচে বাদামি প্রস্রাব",
+        "ফ্যাকাশে আবরণ",
+        "দ্রুত শ্বাস"
+      ],
+      "care": "রক্তশূন্যতার মাত্রা ও রক্তসঞ্চালনের প্রয়োজন মূল্যায়ন করা হয়।",
+      "medicine": "চিকিৎসার মূল আলোচনা বইয়ের 347 পৃষ্ঠায়। নির্দিষ্ট ওষুধ ও ডোজের স্বাধীন যাচাই বাকি।",
+      "takeaway": "রক্তশূন্যতার মাত্রা ও রক্তসঞ্চালনের প্রয়োজন মূল্যায়ন করা হয়।"
+    },
+    "en": {
+      "overview": "The profile describes red-brown urine and pallor.",
+      "signs": [
+        "Red-brown urine",
+        "Pallor",
+        "Rapid breathing"
+      ],
+      "care": "Assess anemia severity and whether transfusion is needed.",
+      "medicine": "The treatment reference is on page 347. Product and dose verification is pending.",
+      "takeaway": "Assess anemia severity and whether transfusion is needed."
+    }
+  },
+  "119": {
+    "name": "প্রোটিন ও শক্তির অপুষ্টি",
+    "bn": {
+      "overview": "দীর্ঘদিন অপর্যাপ্ত পুষ্টিতে শরীরের ওজন ও উৎপাদন কমে।",
+      "signs": [
+        "ওজন কম",
+        "পাঁজর স্পষ্ট",
+        "লোমের অবস্থা খারাপ",
+        "বৃদ্ধি ও দুধ কম"
+      ],
+      "care": "খাদ্যের মান, প্রাপ্ত পরিমাণ ও সম্ভাব্য অন্য রোগ মূল্যায়ন করে ধীরে সুষম খাদ্য পরিকল্পনা করা হয়।",
+      "medicine": "সম্পূরক নির্দিষ্ট ঘাটতির ভিত্তিতে। ওষুধ পুষ্টির ঘাটতি পূরণ করে না।",
+      "takeaway": "শুধু খাবার দেওয়া হয়েছে কি না নয়, পশুটি কতটা খাচ্ছে তাও দেখুন।"
+    },
+    "en": {
+      "overview": "Long-term insufficient nutrition can reduce body condition and production.",
+      "signs": [
+        "Weight loss",
+        "Visible ribs",
+        "Poor coat",
+        "Reduced growth or milk yield"
+      ],
+      "care": "Review ration quality, intake and underlying disease before making a gradual feeding plan.",
+      "medicine": "Supplements target documented deficiencies. Medication does not replace adequate nutrition.",
+      "takeaway": "Observe actual intake as well as the ration offered."
+    }
+  },
+  "120": {
+    "name": "ভিটামিন এ ঘাটতি",
+    "bn": {
+      "overview": "ভিটামিন এ ঘাটতি সম্পর্কে বইয়ে বর্ণিত লক্ষণগুলোর মধ্যে রয়েছে রাতকানা ও বৃদ্ধি কম।",
+      "signs": [
+        "রাতকানা",
+        "বৃদ্ধি কম",
+        "রুক্ষ লোম"
+      ],
+      "care": "খাদ্যে ভিটামিনের সরবরাহ ও চোখের পরিবর্তন মূল্যায়ন করা হয়।",
+      "medicine": "কোন উপাদানের ঘাটতি নিশ্চিত হয়েছে, রেশন ও অন্য অসুস্থতার ভিত্তিতে সম্পূরক নির্বাচন করা হয়।",
+      "takeaway": "খাদ্যে ভিটামিনের সরবরাহ ও চোখের পরিবর্তন মূল্যায়ন করা হয়।"
+    },
+    "en": {
+      "overview": "The profile describes night blindness and poor growth.",
+      "signs": [
+        "Night blindness",
+        "Poor growth",
+        "Rough coat"
+      ],
+      "care": "Assess dietary vitamin supply and ocular changes.",
+      "medicine": "Supplement selection depends on the confirmed deficiency, ration and concurrent illness.",
+      "takeaway": "Assess dietary vitamin supply and ocular changes."
+    }
+  },
+  "121": {
+    "name": "রিকেটস ও অস্টিওম্যালেসিয়া",
+    "bn": {
+      "overview": "রিকেটস ও অস্টিওম্যালেসিয়া সম্পর্কে বইয়ে বর্ণিত লক্ষণগুলোর মধ্যে রয়েছে পা বাঁকা ও হাঁটতে ব্যথা।",
+      "signs": [
+        "পা বাঁকা",
+        "হাঁটতে ব্যথা",
+        "বৃদ্ধি কম"
+      ],
+      "care": "খাদ্যের খনিজ ভারসাম্য ও হাড়ে আঘাতের ঝুঁকি মূল্যায়ন করা হয়।",
+      "medicine": "কোন উপাদানের ঘাটতি নিশ্চিত হয়েছে, রেশন ও অন্য অসুস্থতার ভিত্তিতে সম্পূরক নির্বাচন করা হয়।",
+      "takeaway": "খাদ্যের খনিজ ভারসাম্য ও হাড়ে আঘাতের ঝুঁকি মূল্যায়ন করা হয়।"
+    },
+    "en": {
+      "overview": "The profile describes bowed limbs and painful walking.",
+      "signs": [
+        "Bowed limbs",
+        "Painful walking",
+        "Poor growth"
+      ],
+      "care": "Assess dietary mineral balance and skeletal injury risk.",
+      "medicine": "Supplement selection depends on the confirmed deficiency, ration and concurrent illness.",
+      "takeaway": "Assess dietary mineral balance and skeletal injury risk."
+    }
+  },
+  "122": {
+    "name": "সাদা পেশি রোগ",
+    "bn": {
+      "overview": "সাদা পেশি রোগ সম্পর্কে বইয়ে বর্ণিত লক্ষণগুলোর মধ্যে রয়েছে পেশি দুর্বল ও শক্তভাবে হাঁটা।",
+      "signs": [
+        "পেশি দুর্বল",
+        "শক্তভাবে হাঁটা",
+        "দুধ চুষতে কষ্ট"
+      ],
+      "care": "ঘাটতি যাচাইয়ের সঙ্গে শ্বাস ও হৃদযন্ত্রের অবস্থা দেখা জরুরি।",
+      "medicine": "কোন উপাদানের ঘাটতি নিশ্চিত হয়েছে, রেশন ও অন্য অসুস্থতার ভিত্তিতে সম্পূরক নির্বাচন করা হয়।",
+      "takeaway": "ঘাটতি যাচাইয়ের সঙ্গে শ্বাস ও হৃদযন্ত্রের অবস্থা দেখা জরুরি।"
+    },
+    "en": {
+      "overview": "The profile describes muscle weakness and stiff gait.",
+      "signs": [
+        "Muscle weakness",
+        "Stiff gait",
+        "Difficulty suckling"
+      ],
+      "care": "Assess breathing and cardiac involvement while investigating deficiency.",
+      "medicine": "Supplement selection depends on the confirmed deficiency, ration and concurrent illness.",
+      "takeaway": "Assess breathing and cardiac involvement while investigating deficiency."
+    }
+  },
+  "123": {
+    "name": "তামার ঘাটতি",
+    "bn": {
+      "overview": "তামার ঘাটতি সম্পর্কে বইয়ে বর্ণিত লক্ষণগুলোর মধ্যে রয়েছে লোমের রং ফিকে ও বৃদ্ধি কম।",
+      "signs": [
+        "লোমের রং ফিকে",
+        "বৃদ্ধি কম",
+        "পাতলা মল"
+      ],
+      "care": "রেশনে তামা এবং তামা শোষণে বাধা দেয় এমন উপাদান মূল্যায়ন করা হয়।",
+      "medicine": "কোন উপাদানের ঘাটতি নিশ্চিত হয়েছে, রেশন ও অন্য অসুস্থতার ভিত্তিতে সম্পূরক নির্বাচন করা হয়।",
+      "takeaway": "রেশনে তামা এবং তামা শোষণে বাধা দেয় এমন উপাদান মূল্যায়ন করা হয়।"
+    },
+    "en": {
+      "overview": "The profile describes faded coat color and poor growth.",
+      "signs": [
+        "Faded coat color",
+        "Poor growth",
+        "Diarrhea"
+      ],
+      "care": "Review copper intake and dietary factors that impair its availability.",
+      "medicine": "Supplement selection depends on the confirmed deficiency, ration and concurrent illness.",
+      "takeaway": "Review copper intake and dietary factors that impair its availability."
+    }
+  },
+  "124": {
+    "name": "কোবাল্ট ঘাটতি",
+    "bn": {
+      "overview": "কোবাল্ট ঘাটতি সম্পর্কে বইয়ে বর্ণিত লক্ষণগুলোর মধ্যে রয়েছে রুচি কম ও বৃদ্ধি থেমে যাওয়া।",
+      "signs": [
+        "রুচি কম",
+        "বৃদ্ধি থেমে যাওয়া",
+        "ওজন কমা"
+      ],
+      "care": "খাদ্যে কোবাল্টের ঘাটতি ও ভিটামিন বি১২-সম্পর্কিত সমস্যা মূল্যায়ন করা হয়।",
+      "medicine": "কোন উপাদানের ঘাটতি নিশ্চিত হয়েছে, রেশন ও অন্য অসুস্থতার ভিত্তিতে সম্পূরক নির্বাচন করা হয়।",
+      "takeaway": "খাদ্যে কোবাল্টের ঘাটতি ও ভিটামিন বি১২-সম্পর্কিত সমস্যা মূল্যায়ন করা হয়।"
+    },
+    "en": {
+      "overview": "The profile describes poor appetite and stunted growth.",
+      "signs": [
+        "Poor appetite",
+        "Stunted growth",
+        "Weight loss"
+      ],
+      "care": "Evaluate dietary cobalt and its relationship to vitamin B12 status.",
+      "medicine": "Supplement selection depends on the confirmed deficiency, ration and concurrent illness.",
+      "takeaway": "Evaluate dietary cobalt and its relationship to vitamin B12 status."
+    }
+  },
+  "125": {
+    "name": "আয়োডিন ঘাটতি",
+    "bn": {
+      "overview": "আয়োডিন ঘাটতি সম্পর্কে বইয়ে বর্ণিত লক্ষণগুলোর মধ্যে রয়েছে গলার সামনে ফোলা ও দুর্বল নবজাতক।",
+      "signs": [
+        "গলার সামনে ফোলা",
+        "দুর্বল নবজাতক",
+        "বৃদ্ধি কম"
+      ],
+      "care": "রেশনের মূল্যায়ন ও ঘাটতি নিশ্চিত করে সংশোধন পরিকল্পনা করা হয়।",
+      "medicine": "কোন উপাদানের ঘাটতি নিশ্চিত হয়েছে, রেশন ও অন্য অসুস্থতার ভিত্তিতে সম্পূরক নির্বাচন করা হয়।",
+      "takeaway": "রেশনের মূল্যায়ন ও ঘাটতি নিশ্চিত করে সংশোধন পরিকল্পনা করা হয়।"
+    },
+    "en": {
+      "overview": "The profile describes thyroid swelling and weak newborns.",
+      "signs": [
+        "Thyroid swelling",
+        "Weak newborns",
+        "Poor growth"
+      ],
+      "care": "Confirm deficiency and review the ration before planning correction.",
+      "medicine": "Supplement selection depends on the confirmed deficiency, ration and concurrent illness.",
+      "takeaway": "Confirm deficiency and review the ration before planning correction."
+    }
+  },
+  "126": {
+    "name": "জিঙ্ক ঘাটতি",
+    "bn": {
+      "overview": "জিঙ্ক ঘাটতি সম্পর্কে বইয়ে বর্ণিত লক্ষণগুলোর মধ্যে রয়েছে শুষ্ক মোটা ত্বক ও লোম ঝরা।",
+      "signs": [
+        "শুষ্ক মোটা ত্বক",
+        "লোম ঝরা",
+        "ক্ষত শুকাতে দেরি"
+      ],
+      "care": "খাদ্যে জিঙ্কের পরিমাণ এবং অন্য চর্মরোগ মূল্যায়ন করা হয়।",
+      "medicine": "কোন উপাদানের ঘাটতি নিশ্চিত হয়েছে, রেশন ও অন্য অসুস্থতার ভিত্তিতে সম্পূরক নির্বাচন করা হয়।",
+      "takeaway": "খাদ্যে জিঙ্কের পরিমাণ এবং অন্য চর্মরোগ মূল্যায়ন করা হয়।"
+    },
+    "en": {
+      "overview": "The profile describes dry thickened skin and hair loss.",
+      "signs": [
+        "Dry thickened skin",
+        "Hair loss",
+        "Delayed wound healing"
+      ],
+      "care": "Assess zinc intake and other possible skin diseases.",
+      "medicine": "Supplement selection depends on the confirmed deficiency, ration and concurrent illness.",
+      "takeaway": "Assess zinc intake and other possible skin diseases."
+    }
+  },
+  "127": {
+    "name": "আয়রন ঘাটতির রক্তশূন্যতা",
+    "bn": {
+      "overview": "আয়রন ঘাটতির রক্তশূন্যতা সম্পর্কে বইয়ে বর্ণিত লক্ষণগুলোর মধ্যে রয়েছে ফ্যাকাশে আবরণ ও দুর্বলতা।",
+      "signs": [
+        "ফ্যাকাশে আবরণ",
+        "দুর্বলতা",
+        "দ্রুত শ্বাস"
+      ],
+      "care": "রক্তক্ষরণ ও অন্যান্য কারণ যাচাই করে ঘাটতি সংশোধনের সিদ্ধান্ত নেওয়া হয়।",
+      "medicine": "কোন উপাদানের ঘাটতি নিশ্চিত হয়েছে, রেশন ও অন্য অসুস্থতার ভিত্তিতে সম্পূরক নির্বাচন করা হয়।",
+      "takeaway": "রক্তক্ষরণ ও অন্যান্য কারণ যাচাই করে ঘাটতি সংশোধনের সিদ্ধান্ত নেওয়া হয়।"
+    },
+    "en": {
+      "overview": "The profile describes pallor and weakness.",
+      "signs": [
+        "Pallor",
+        "Weakness",
+        "Rapid breathing"
+      ],
+      "care": "Investigate blood loss and other causes before replacing iron.",
+      "medicine": "Supplement selection depends on the confirmed deficiency, ration and concurrent illness.",
+      "takeaway": "Investigate blood loss and other causes before replacing iron."
+    }
+  },
+  "128": {
+    "name": "ভেজা আবহাওয়ায় খোসাযুক্ত ত্বকের রোগ",
+    "bn": {
+      "overview": "দীর্ঘদিন ভেজা থাকলে লোম জমাট বেঁধে ত্বকে মোটা খোসা দেখা দিতে পারে।",
+      "signs": [
+        "লোম জমাট বাঁধা",
+        "মোটা খোসা",
+        "পিঠ বা ঘাড়ে ক্ষত",
+        "কখনও ব্যথা"
+      ],
+      "care": "ত্বকের ভেজাভাব কমানো ও অন্য চর্মরোগ থেকে আলাদা করে মূল্যায়ন করা গুরুত্বপূর্ণ।",
+      "medicine": "ব্যাপক বা গুরুতর সংক্রমণে পশুচিকিৎসক নির্বাচিত অ্যান্টিমাইক্রোবিয়াল বিবেচনা করেন।",
+      "takeaway": "চুলকানি বা খোসা দেখেই রোগের কারণ নিশ্চিত করা যায় না।"
+    },
+    "en": {
+      "overview": "Persistent wet conditions can accompany matted hair and thick crusts.",
+      "signs": [
+        "Matted hair",
+        "Thick scabs",
+        "Back or neck lesions",
+        "Occasional pain"
+      ],
+      "care": "Reducing wet exposure and distinguishing other skin conditions are important.",
+      "medicine": "A veterinarian can consider selected antimicrobials for extensive or severe infection.",
+      "takeaway": "Crusting alone does not establish its cause."
+    }
+  },
+  "129": {
+    "name": "আলো-সংবেদনশীল ত্বকের রোগ",
+    "bn": {
+      "overview": "আলো-সংবেদনশীল ত্বকের রোগ সম্পর্কে বইয়ে বর্ণিত লক্ষণগুলোর মধ্যে রয়েছে সাদা ত্বকে লালভাব ও ফোলা।",
+      "signs": [
+        "সাদা ত্বকে লালভাব",
+        "ফোলা",
+        "ব্যথা"
+      ],
+      "care": "আলো থেকে সুরক্ষা ও ক্ষত পরিচর্যার সঙ্গে যকৃতের রোগ মূল্যায়ন করা হয়।",
+      "medicine": "চিকিৎসার মূল আলোচনা বইয়ের 355 পৃষ্ঠায়। নির্দিষ্ট ওষুধ ও ডোজের স্বাধীন যাচাই বাকি।",
+      "takeaway": "আলো থেকে সুরক্ষা ও ক্ষত পরিচর্যার সঙ্গে যকৃতের রোগ মূল্যায়ন করা হয়।"
+    },
+    "en": {
+      "overview": "The profile describes redness of unpigmented skin and swelling.",
+      "signs": [
+        "Redness of unpigmented skin",
+        "Swelling",
+        "Pain"
+      ],
+      "care": "Protect from sunlight and assess wounds and underlying liver disease.",
+      "medicine": "The treatment reference is on page 355. Product and dose verification is pending.",
+      "takeaway": "Protect from sunlight and assess wounds and underlying liver disease."
+    }
+  },
+  "130": {
+    "name": "স্পর্শজনিত ত্বক প্রদাহ",
+    "bn": {
+      "overview": "স্পর্শজনিত ত্বক প্রদাহ সম্পর্কে বইয়ে বর্ণিত লক্ষণগুলোর মধ্যে রয়েছে স্পর্শস্থলে লালভাব ও ব্যথা।",
+      "signs": [
+        "স্পর্শস্থলে লালভাব",
+        "ব্যথা",
+        "চুলকানি"
+      ],
+      "care": "সম্ভাব্য উত্তেজক উপাদান শনাক্ত করা ও ক্ষতের গভীরতা দেখা হয়।",
+      "medicine": "চিকিৎসার মূল আলোচনা বইয়ের 356 পৃষ্ঠায়। নির্দিষ্ট ওষুধ ও ডোজের স্বাধীন যাচাই বাকি।",
+      "takeaway": "সম্ভাব্য উত্তেজক উপাদান শনাক্ত করা ও ক্ষতের গভীরতা দেখা হয়।"
+    },
+    "en": {
+      "overview": "The profile describes contact-site redness and pain.",
+      "signs": [
+        "Contact-site redness",
+        "Pain",
+        "Itching"
+      ],
+      "care": "Identify the contact irritant and assess injury depth.",
+      "medicine": "The treatment reference is on page 356. Product and dose verification is pending.",
+      "takeaway": "Identify the contact irritant and assess injury depth."
+    }
+  },
+  "131": {
+    "name": "আমবাত",
+    "bn": {
+      "overview": "আমবাত সম্পর্কে বইয়ে বর্ণিত লক্ষণগুলোর মধ্যে রয়েছে হঠাৎ উঁচু চাকা ও চুলকানি।",
+      "signs": [
+        "হঠাৎ উঁচু চাকা",
+        "চুলকানি",
+        "মুখ ফোলা"
+      ],
+      "care": "গলা ফোলা বা শ্বাসকষ্ট হলে জরুরি অ্যালার্জিক প্রতিক্রিয়া মূল্যায়ন দরকার।",
+      "medicine": "চিকিৎসার মূল আলোচনা বইয়ের 356 পৃষ্ঠায়। নির্দিষ্ট ওষুধ ও ডোজের স্বাধীন যাচাই বাকি।",
+      "takeaway": "গলা ফোলা বা শ্বাসকষ্ট হলে জরুরি অ্যালার্জিক প্রতিক্রিয়া মূল্যায়ন দরকার।"
+    },
+    "en": {
+      "overview": "The profile describes sudden raised wheals and itching.",
+      "signs": [
+        "Sudden raised wheals",
+        "Itching",
+        "Facial swelling"
+      ],
+      "care": "Throat swelling or breathing difficulty requires emergency assessment.",
+      "medicine": "The treatment reference is on page 356. Product and dose verification is pending.",
+      "takeaway": "Throat swelling or breathing difficulty requires emergency assessment."
+    }
+  },
+  "132": {
+    "name": "চামড়ার ফোড়া",
+    "bn": {
+      "overview": "চামড়ার ফোড়া সম্পর্কে বইয়ে বর্ণিত লক্ষণগুলোর মধ্যে রয়েছে স্থানীয় ফোলা ও উষ্ণতা ও ব্যথা।",
+      "signs": [
+        "স্থানীয় ফোলা",
+        "উষ্ণতা ও ব্যথা",
+        "পুঁজ"
+      ],
+      "care": "গভীরতা ও ভেতরে কোনো বস্তু আছে কি না দেখে চিকিৎসক ব্যবস্থা নেন।",
+      "medicine": "চিকিৎসার মূল আলোচনা বইয়ের 357 পৃষ্ঠায়। নির্দিষ্ট ওষুধ ও ডোজের স্বাধীন যাচাই বাকি।",
+      "takeaway": "গভীরতা ও ভেতরে কোনো বস্তু আছে কি না দেখে চিকিৎসক ব্যবস্থা নেন।"
+    },
+    "en": {
+      "overview": "The profile describes local swelling and heat and pain.",
+      "signs": [
+        "Local swelling",
+        "Heat and pain",
+        "Pus"
+      ],
+      "care": "Depth and any retained foreign material guide veterinary treatment.",
+      "medicine": "The treatment reference is on page 357. Product and dose verification is pending.",
+      "takeaway": "Depth and any retained foreign material guide veterinary treatment."
+    }
+  },
+  "133": {
+    "name": "ক্ষুরের পচন",
+    "bn": {
+      "overview": "ক্ষুরের দুই অংশের মাঝখানে ক্ষত ও প্রদাহ দেখা যায়।",
+      "signs": [
+        "হঠাৎ খোঁড়ানো",
+        "ক্ষুরের দুই পাশে ফোলা",
+        "মাঝে দুর্গন্ধযুক্ত ক্ষত",
+        "কখনও জ্বর"
+      ],
+      "care": "ক্ষুর পরীক্ষা করে গভীর টিস্যু আক্রান্ত কি না দেখা হয়। উন্নতি না হলে আবার মূল্যায়ন দরকার।",
+      "medicine": "বইয়ে উপযুক্ত অ্যান্টিমাইক্রোবিয়াল ও ব্যথানিয়ন্ত্রণের আলোচনা আছে। পণ্যের প্রত্যাহারকাল যাচাই করতে হয়।",
+      "takeaway": "সব খোঁড়ানো ক্ষুরের পচন থেকে হয় না।"
+    },
+    "en": {
+      "overview": "Inflammation and a lesion can develop between the claws.",
+      "signs": [
+        "Sudden lameness",
+        "Swelling around both claws",
+        "Foul interdigital lesion",
+        "Occasional fever"
+      ],
+      "care": "A hoof examination helps identify deep involvement. Lack of improvement calls for reassessment.",
+      "medicine": "The book discusses appropriate antimicrobials and pain control, with verified withdrawal times.",
+      "takeaway": "Lameness has several possible causes."
+    }
+  },
+  "134": {
+    "name": "ডিজিটাল ডার্মাটাইটিস",
+    "bn": {
+      "overview": "ডিজিটাল ডার্মাটাইটিস সম্পর্কে বইয়ে বর্ণিত লক্ষণগুলোর মধ্যে রয়েছে গোড়ালিতে লাল ক্ষত ও ব্যথা।",
+      "signs": [
+        "গোড়ালিতে লাল ক্ষত",
+        "ব্যথা",
+        "খোঁড়ানো"
+      ],
+      "care": "সক্রিয় ক্ষতের পরিচর্যা এবং পালে পুনরাবৃত্তি প্রতিরোধ আলাদাভাবে পরিকল্পনা করা হয়।",
+      "medicine": "ক্ষতের ধরন ও ব্যথার মূল্যায়ন স্থানীয় পরিচর্যা ও চাপ কমানোর সিদ্ধান্তে সহায়তা করে।",
+      "takeaway": "সক্রিয় ক্ষতের পরিচর্যা এবং পালে পুনরাবৃত্তি প্রতিরোধ আলাদাভাবে পরিকল্পনা করা হয়।"
+    },
+    "en": {
+      "overview": "The profile describes red heel lesion and pain.",
+      "signs": [
+        "Red heel lesion",
+        "Pain",
+        "Lameness"
+      ],
+      "care": "Plan care for the active lesion and prevention across the herd.",
+      "medicine": "The lesion and pain assessment guide local treatment and pressure relief.",
+      "takeaway": "Plan care for the active lesion and prevention across the herd."
+    }
+  },
+  "135": {
+    "name": "ল্যামিনাইটিস ও ক্ষুরের শিং ক্ষতি",
+    "bn": {
+      "overview": "ল্যামিনাইটিস ও ক্ষুরের শিং ক্ষতি সম্পর্কে বইয়ে বর্ণিত লক্ষণগুলোর মধ্যে রয়েছে খোঁড়ানো ও ছোট পদক্ষেপ।",
+      "signs": [
+        "খোঁড়ানো",
+        "ছোট পদক্ষেপ",
+        "পায়ে ভর বদল"
+      ],
+      "care": "ক্ষুরের ক্ষত, চাপ বণ্টন ও ব্যথা মূল্যায়ন করা হয়।",
+      "medicine": "ক্ষতের ধরন ও ব্যথার মূল্যায়ন স্থানীয় পরিচর্যা ও চাপ কমানোর সিদ্ধান্তে সহায়তা করে।",
+      "takeaway": "ক্ষুরের ক্ষত, চাপ বণ্টন ও ব্যথা মূল্যায়ন করা হয়।"
+    },
+    "en": {
+      "overview": "The profile describes lameness and short steps.",
+      "signs": [
+        "Lameness",
+        "Short steps",
+        "Weight shifting"
+      ],
+      "care": "Assess claw lesions, load distribution and pain.",
+      "medicine": "The lesion and pain assessment guide local treatment and pressure relief.",
+      "takeaway": "Assess claw lesions, load distribution and pain."
+    }
+  },
+  "136": {
+    "name": "ক্ষুরের তলার আলসার",
+    "bn": {
+      "overview": "ক্ষুরের তলার আলসার সম্পর্কে বইয়ে বর্ণিত লক্ষণগুলোর মধ্যে রয়েছে এক পায়ে খোঁড়ানো ও তলায় গভীর ক্ষত।",
+      "signs": [
+        "এক পায়ে খোঁড়ানো",
+        "তলায় গভীর ক্ষত",
+        "ভর কম দেওয়া"
+      ],
+      "care": "ক্ষতের ওপর চাপ কমানোর ব্যবস্থা ও পুনঃপরীক্ষা গুরুত্বপূর্ণ।",
+      "medicine": "ক্ষতের ধরন ও ব্যথার মূল্যায়ন স্থানীয় পরিচর্যা ও চাপ কমানোর সিদ্ধান্তে সহায়তা করে।",
+      "takeaway": "ক্ষতের ওপর চাপ কমানোর ব্যবস্থা ও পুনঃপরীক্ষা গুরুত্বপূর্ণ।"
+    },
+    "en": {
+      "overview": "The profile describes single-limb lameness and sole lesion.",
+      "signs": [
+        "Single-limb lameness",
+        "Sole lesion",
+        "Reduced weight bearing"
+      ],
+      "care": "Relieving pressure on the lesion and rechecking healing are important.",
+      "medicine": "The lesion and pain assessment guide local treatment and pressure relief.",
+      "takeaway": "Relieving pressure on the lesion and rechecking healing are important."
+    }
+  },
+  "137": {
+    "name": "ক্ষুরের সাদা রেখার রোগ",
+    "bn": {
+      "overview": "ক্ষুরের সাদা রেখার রোগ সম্পর্কে বইয়ে বর্ণিত লক্ষণগুলোর মধ্যে রয়েছে খোঁড়ানো ও ক্ষুরের কিনারায় ফাটল।",
+      "signs": [
+        "খোঁড়ানো",
+        "ক্ষুরের কিনারায় ফাটল",
+        "পুঁজ"
+      ],
+      "care": "ক্ষত কতটা গভীর ও খুরের ভেতরে সংক্রমণ আছে কি না মূল্যায়ন করা হয়।",
+      "medicine": "ক্ষতের ধরন ও ব্যথার মূল্যায়ন স্থানীয় পরিচর্যা ও চাপ কমানোর সিদ্ধান্তে সহায়তা করে।",
+      "takeaway": "ক্ষত কতটা গভীর ও খুরের ভেতরে সংক্রমণ আছে কি না মূল্যায়ন করা হয়।"
+    },
+    "en": {
+      "overview": "The profile describes lameness and crack at claw margin.",
+      "signs": [
+        "Lameness",
+        "Crack at claw margin",
+        "Purulent drainage"
+      ],
+      "care": "Assess lesion depth and internal claw infection.",
+      "medicine": "The lesion and pain assessment guide local treatment and pressure relief.",
+      "takeaway": "Assess lesion depth and internal claw infection."
+    }
+  },
+  "138": {
+    "name": "সন্ধির সংক্রমণ",
+    "bn": {
+      "overview": "সন্ধির সংক্রমণ সম্পর্কে বইয়ে বর্ণিত লক্ষণগুলোর মধ্যে রয়েছে সন্ধি গরম ও ফোলা ও খোঁড়ানো।",
+      "signs": [
+        "সন্ধি গরম ও ফোলা",
+        "খোঁড়ানো",
+        "জ্বর"
+      ],
+      "care": "দ্রুত পরীক্ষা জরুরি। বাছুরে একাধিক সন্ধি আক্রান্ত হতে পারে।",
+      "medicine": "সংক্রমণের স্থান, পশুর অবস্থা ও সংবেদনশীলতার ফল অনুসারে পশুচিকিৎসক অ্যান্টিমাইক্রোবিয়াল নির্বাচন করেন।",
+      "takeaway": "দ্রুত পরীক্ষা জরুরি। বাছুরে একাধিক সন্ধি আক্রান্ত হতে পারে।"
+    },
+    "en": {
+      "overview": "The profile describes hot swollen joint and lameness.",
+      "signs": [
+        "Hot swollen joint",
+        "Lameness",
+        "Fever"
+      ],
+      "care": "Prompt examination is important. Several joints may be affected in calves.",
+      "medicine": "Antimicrobial selection depends on veterinary assessment, the site of infection and available susceptibility results.",
+      "takeaway": "Prompt examination is important. Several joints may be affected in calves."
+    }
+  },
+  "139": {
+    "name": "ক্ষুরের ফাঁকে মাংসল গুটি",
+    "bn": {
+      "overview": "ক্ষুরের ফাঁকে মাংসল গুটি সম্পর্কে বইয়ে বর্ণিত লক্ষণগুলোর মধ্যে রয়েছে ক্ষুরের মাঝে গুটি ও ক্ষত হলে ব্যথা।",
+      "signs": [
+        "ক্ষুরের মাঝে গুটি",
+        "ক্ষত হলে ব্যথা",
+        "খোঁড়ানো"
+      ],
+      "care": "গুটির আকার, আঘাত ও ক্ষুরের ভারসাম্য দেখে ব্যবস্থা নির্ধারণ করা হয়।",
+      "medicine": "ক্ষতের ধরন ও ব্যথার মূল্যায়ন স্থানীয় পরিচর্যা ও চাপ কমানোর সিদ্ধান্তে সহায়তা করে।",
+      "takeaway": "গুটির আকার, আঘাত ও ক্ষুরের ভারসাম্য দেখে ব্যবস্থা নির্ধারণ করা হয়।"
+    },
+    "en": {
+      "overview": "The profile describes growth between claws and pain if injured.",
+      "signs": [
+        "Growth between claws",
+        "Pain if injured",
+        "Lameness"
+      ],
+      "care": "Size, injury and claw balance guide management.",
+      "medicine": "The lesion and pain assessment guide local treatment and pressure relief.",
+      "takeaway": "Size, injury and claw balance guide management."
+    }
+  },
+  "140": {
+    "name": "পিংক আই",
+    "bn": {
+      "overview": "চোখে ব্যথা ও কর্নিয়ার ক্ষত হতে পারে।",
+      "signs": [
+        "চোখে পানি",
+        "আলো এড়ানো",
+        "চোখ বন্ধ করে রাখা",
+        "কর্নিয়ায় সাদা বা নীলচে দাগ"
+      ],
+      "care": "দ্রুত চোখ পরীক্ষা করা দরকার। গভীর ক্ষত হলে বিশেষায়িত চিকিৎসা প্রয়োজন হতে পারে।",
+      "medicine": "পশুচিকিৎসক চোখ পরীক্ষা করে ওষুধ বেছে নেন। কর্নিয়ায় আলসার থাকলে স্টেরয়েড ঝুঁকিপূর্ণ।",
+      "takeaway": "চোখের দাগের সঙ্গে ব্যথা থাকলে পরীক্ষা জরুরি।"
+    },
+    "en": {
+      "overview": "Pain and corneal ulceration can occur.",
+      "signs": [
+        "Watery eye",
+        "Light sensitivity",
+        "Holding the eye closed",
+        "White or blue corneal opacity"
+      ],
+      "care": "Prompt eye examination is important. Deep ulcers can require specialized care.",
+      "medicine": "A veterinarian chooses medication after examining the eye. Steroids are risky in a corneal ulcer.",
+      "takeaway": "A painful eye with an opacity needs assessment."
+    }
+  },
+  "141": {
+    "name": "কর্নিয়ায় আঘাত বা আলসার",
+    "bn": {
+      "overview": "কর্নিয়ায় আঘাত বা আলসার সম্পর্কে বইয়ে বর্ণিত লক্ষণগুলোর মধ্যে রয়েছে চোখ বন্ধ রাখা ও পানি পড়া।",
+      "signs": [
+        "চোখ বন্ধ রাখা",
+        "পানি পড়া",
+        "আলো এড়ানো"
+      ],
+      "care": "কর্নিয়ার ক্ষত কতটা গভীর তা চোখ পরীক্ষা করে নির্ধারণ করা হয়।",
+      "medicine": "চিকিৎসার মূল আলোচনা বইয়ের 364 পৃষ্ঠায়। নির্দিষ্ট ওষুধ ও ডোজের স্বাধীন যাচাই বাকি।",
+      "takeaway": "কর্নিয়ার ক্ষত কতটা গভীর তা চোখ পরীক্ষা করে নির্ধারণ করা হয়।"
+    },
+    "en": {
+      "overview": "The profile describes holding eye closed and tearing.",
+      "signs": [
+        "Holding eye closed",
+        "Tearing",
+        "Light avoidance"
+      ],
+      "care": "Eye examination establishes the depth of corneal injury.",
+      "medicine": "The treatment reference is on page 364. Product and dose verification is pending.",
+      "takeaway": "Eye examination establishes the depth of corneal injury."
+    }
+  },
+  "142": {
+    "name": "কানের প্রদাহ",
+    "bn": {
+      "overview": "কানের প্রদাহ সম্পর্কে বইয়ে বর্ণিত লক্ষণগুলোর মধ্যে রয়েছে কান ঝুলে পড়া ও মাথা কাত।",
+      "signs": [
+        "কান ঝুলে পড়া",
+        "মাথা কাত",
+        "কানে স্রাব"
+      ],
+      "care": "কানের কোন অংশ আক্রান্ত ও ভারসাম্যে সমস্যা আছে কি না মূল্যায়ন করা হয়।",
+      "medicine": "সংক্রমণের স্থান, পশুর অবস্থা ও সংবেদনশীলতার ফল অনুসারে পশুচিকিৎসক অ্যান্টিমাইক্রোবিয়াল নির্বাচন করেন।",
+      "takeaway": "কানের কোন অংশ আক্রান্ত ও ভারসাম্যে সমস্যা আছে কি না মূল্যায়ন করা হয়।"
+    },
+    "en": {
+      "overview": "The profile describes drooping ear and head tilt.",
+      "signs": [
+        "Drooping ear",
+        "Head tilt",
+        "Ear discharge"
+      ],
+      "care": "Assess which part of the ear is affected and whether balance is impaired.",
+      "medicine": "Antimicrobial selection depends on veterinary assessment, the site of infection and available susceptibility results.",
+      "takeaway": "Assess which part of the ear is affected and whether balance is impaired."
+    }
+  },
+  "143": {
+    "name": "মুখগহ্বরের প্রদাহ",
+    "bn": {
+      "overview": "মুখগহ্বরের প্রদাহ সম্পর্কে বইয়ে বর্ণিত লক্ষণগুলোর মধ্যে রয়েছে লালা পড়া ও মুখে ক্ষত।",
+      "signs": [
+        "লালা পড়া",
+        "মুখে ক্ষত",
+        "চিবাতে কষ্ট"
+      ],
+      "care": "ক্ষতের কারণ ও পানিশূন্যতা মূল্যায়ন জরুরি। একাধিক পশু আক্রান্ত হলে তা জানান।",
+      "medicine": "চিকিৎসার মূল আলোচনা বইয়ের 365 পৃষ্ঠায়। নির্দিষ্ট ওষুধ ও ডোজের স্বাধীন যাচাই বাকি।",
+      "takeaway": "ক্ষতের কারণ ও পানিশূন্যতা মূল্যায়ন জরুরি। একাধিক পশু আক্রান্ত হলে তা জানান।"
+    },
+    "en": {
+      "overview": "The profile describes drooling and oral lesions.",
+      "signs": [
+        "Drooling",
+        "Oral lesions",
+        "Difficulty chewing"
+      ],
+      "care": "Assess the cause and hydration. Report similar signs in other animals.",
+      "medicine": "The treatment reference is on page 365. Product and dose verification is pending.",
+      "takeaway": "Assess the cause and hydration. Report similar signs in other animals."
+    }
+  },
+  "144": {
+    "name": "পোলিওএনসেফালোম্যালাসিয়া",
+    "bn": {
+      "overview": "এই স্নায়বিক অবস্থায় দৃষ্টি ও চলাফেরায় দ্রুত পরিবর্তন হতে পারে।",
+      "signs": [
+        "দৃষ্টিহীনতা",
+        "মাথা ঠেস দেওয়া",
+        "ওপরে তাকিয়ে থাকা",
+        "টলমল হাঁটা",
+        "খিঁচুনি"
+      ],
+      "care": "দ্রুত পশুচিকিৎসা দরকার। পশুচিকিৎসক খাদ্য ইতিহাস ও স্নায়বিক লক্ষণ মূল্যায়ন করেন।",
+      "medicine": "বইয়ে থায়ামিন এবং খিঁচুনি নিয়ন্ত্রণের চিকিৎসার আলোচনা আছে।",
+      "takeaway": "অন্য স্নায়বিক রোগেও একই ধরনের লক্ষণ হতে পারে।"
+    },
+    "en": {
+      "overview": "Neurologic disease can cause rapid changes in vision and gait.",
+      "signs": [
+        "Blindness",
+        "Head pressing",
+        "Stargazing",
+        "Unsteady gait",
+        "Seizures"
+      ],
+      "care": "Prompt veterinary care is needed. Dietary history and neurologic findings guide assessment.",
+      "medicine": "The book discusses thiamine therapy and seizure management.",
+      "takeaway": "Other neurologic diseases can present similarly."
+    }
+  },
+  "145": {
+    "name": "প্রান্তীয় স্নায়ুর আঘাত",
+    "bn": {
+      "overview": "প্রান্তীয় স্নায়ুর আঘাত সম্পর্কে বইয়ে বর্ণিত লক্ষণগুলোর মধ্যে রয়েছে পা টেনে চলা ও ক্ষুর উল্টে যাওয়া।",
+      "signs": [
+        "পা টেনে চলা",
+        "ক্ষুর উল্টে যাওয়া",
+        "দাঁড়াতে অসুবিধা"
+      ],
+      "care": "হাড় ভাঙা ও অন্য আঘাত মূল্যায়নের পর পুনর্বাসন পরিকল্পনা করা হয়।",
+      "medicine": "চিকিৎসার মূল আলোচনা বইয়ের 367 পৃষ্ঠায়। নির্দিষ্ট ওষুধ ও ডোজের স্বাধীন যাচাই বাকি।",
+      "takeaway": "হাড় ভাঙা ও অন্য আঘাত মূল্যায়নের পর পুনর্বাসন পরিকল্পনা করা হয়।"
+    },
+    "en": {
+      "overview": "The profile describes dragging a limb and knuckling.",
+      "signs": [
+        "Dragging a limb",
+        "Knuckling",
+        "Difficulty standing"
+      ],
+      "care": "Assess fractures and other injuries before planning rehabilitation.",
+      "medicine": "The treatment reference is on page 367. Product and dose verification is pending.",
+      "takeaway": "Assess fractures and other injuries before planning rehabilitation."
+    }
+  },
+  "146": {
+    "name": "ইউরিয়া বা অ্যামোনিয়া বিষক্রিয়া",
+    "bn": {
+      "overview": "খাদ্যের ইতিহাসের সঙ্গে আকস্মিক লক্ষণ মূল্যায়ন করতে হয়।",
+      "signs": [
+        "অস্থিরতা",
+        "লালা পড়া",
+        "পেশি কাঁপা",
+        "পেট ফাঁপা",
+        "শ্বাসকষ্ট"
+      ],
+      "care": "জরুরি পশুচিকিৎসা নিন। সন্দেহজনক খাদ্য ও পশুর লক্ষণের সময় জানাতে প্রস্তুত থাকুন।",
+      "medicine": "রুমেনের অবস্থা ও শ্বাসপ্রশ্বাস দেখে পশুচিকিৎসক সহায়ক চিকিৎসা নির্ধারণ করেন।",
+      "takeaway": "সন্দেহ হলে নিজে মুখে তরল ঢালবেন না।"
+    },
+    "en": {
+      "overview": "Feed history is important when severe signs begin suddenly.",
+      "signs": [
+        "Restlessness",
+        "Salivation",
+        "Muscle tremors",
+        "Bloat",
+        "Breathing difficulty"
+      ],
+      "care": "Seek urgent veterinary care. Report the suspected feed and time signs began.",
+      "medicine": "A veterinarian determines supportive care after assessing breathing and rumen status.",
+      "takeaway": "Avoid administering liquids by mouth on suspicion alone."
+    }
+  },
+  "147": {
+    "name": "নাইট্রেট বা নাইট্রাইট বিষক্রিয়া",
+    "bn": {
+      "overview": "কিছু খাদ্য-সম্পর্কিত বিষক্রিয়ায় টিস্যুতে অক্সিজেন সরবরাহ কমে যেতে পারে।",
+      "signs": [
+        "দ্রুত শ্বাস",
+        "দুর্বলতা",
+        "কাঁপুনি",
+        "নীলচে শ্লেষ্মা"
+      ],
+      "care": "জরুরি পশুচিকিৎসা দরকার। পশুচিকিৎসক খাদ্য ইতিহাস ও আক্রান্ত পশুর শ্বাসপ্রশ্বাস মূল্যায়ন করেন।",
+      "medicine": "নির্দিষ্ট প্রতিষেধক প্রয়োজন কি না এবং খাদ্যপ্রাণীতে ব্যবহারের নিয়ম পশুচিকিৎসক যাচাই করেন।",
+      "takeaway": "একাধিক পশু হঠাৎ অসুস্থ হলে সাধারণ খাদ্যের ইতিহাস জানান।"
+    },
+    "en": {
+      "overview": "Some feed-related poisoning can impair oxygen delivery.",
+      "signs": [
+        "Rapid breathing",
+        "Weakness",
+        "Tremors",
+        "Bluish mucous membranes"
+      ],
+      "care": "Seek urgent veterinary care. Assessment includes feed history and breathing.",
+      "medicine": "A veterinarian verifies whether a specific antidote is appropriate and permitted in food animals.",
+      "takeaway": "Report shared feed exposure when several animals become ill suddenly."
+    }
+  },
+  "148": {
+    "name": "অর্গানোফসফেট বিষক্রিয়া",
+    "bn": {
+      "overview": "অর্গানোফসফেট বিষক্রিয়া সম্পর্কে বইয়ে বর্ণিত লক্ষণগুলোর মধ্যে রয়েছে অতিরিক্ত লালা ও চোখের মণি ছোট।",
+      "signs": [
+        "অতিরিক্ত লালা",
+        "চোখের মণি ছোট",
+        "পেশি কাঁপা"
+      ],
+      "care": "শ্বাসকষ্টে জরুরি চিকিৎসা দরকার। ব্যবহৃত পণ্যের পরিচয় চিকিৎসককে জানান।",
+      "medicine": "নির্দিষ্ট সংস্পর্শ বা প্রতিক্রিয়া ও পশুর অবস্থা অনুযায়ী জরুরি পশুচিকিৎসা বইয়ে আলোচিত।",
+      "takeaway": "শ্বাসকষ্টে জরুরি চিকিৎসা দরকার। ব্যবহৃত পণ্যের পরিচয় চিকিৎসককে জানান।"
+    },
+    "en": {
+      "overview": "The profile describes excess saliva and small pupils.",
+      "signs": [
+        "Excess saliva",
+        "Small pupils",
+        "Muscle tremors"
+      ],
+      "care": "Breathing difficulty needs emergency care. Report the product involved.",
+      "medicine": "The book describes urgent veterinary treatment selected for the specific exposure or reaction and the animal’s clinical condition.",
+      "takeaway": "Breathing difficulty needs emergency care. Report the product involved."
+    }
+  },
+  "149": {
+    "name": "আফলাটক্সিনজনিত অসুস্থতা",
+    "bn": {
+      "overview": "আফলাটক্সিনজনিত অসুস্থতা সম্পর্কে বইয়ে বর্ণিত লক্ষণগুলোর মধ্যে রয়েছে রুচি কমা ও বৃদ্ধি কম।",
+      "signs": [
+        "রুচি কমা",
+        "বৃদ্ধি কম",
+        "দুধ কমা"
+      ],
+      "care": "সন্দেহজনক খাদ্য শনাক্ত করে যকৃত ও পালের অন্য পশুর অবস্থা মূল্যায়ন করা হয়।",
+      "medicine": "চিকিৎসার মূল আলোচনা বইয়ের 370 পৃষ্ঠায়। নির্দিষ্ট ওষুধ ও ডোজের স্বাধীন যাচাই বাকি।",
+      "takeaway": "সন্দেহজনক খাদ্য শনাক্ত করে যকৃত ও পালের অন্য পশুর অবস্থা মূল্যায়ন করা হয়।"
+    },
+    "en": {
+      "overview": "The profile describes reduced appetite and poor growth.",
+      "signs": [
+        "Reduced appetite",
+        "Poor growth",
+        "Reduced milk"
+      ],
+      "care": "Assess suspect feed, liver function and other exposed cattle.",
+      "medicine": "The treatment reference is on page 370. Product and dose verification is pending.",
+      "takeaway": "Assess suspect feed, liver function and other exposed cattle."
+    }
+  },
+  "150": {
+    "name": "সিসা বিষক্রিয়া",
+    "bn": {
+      "overview": "সিসা বিষক্রিয়া সম্পর্কে বইয়ে বর্ণিত লক্ষণগুলোর মধ্যে রয়েছে দৃষ্টিহীনতা ও দাঁত ঘষা।",
+      "signs": [
+        "দৃষ্টিহীনতা",
+        "দাঁত ঘষা",
+        "টলমল হাঁটা"
+      ],
+      "care": "সম্ভাব্য সংস্পর্শের ইতিহাস ও স্নায়বিক পরিবর্তন দ্রুত পশুচিকিৎসককে জানান।",
+      "medicine": "নির্দিষ্ট সংস্পর্শ বা প্রতিক্রিয়া ও পশুর অবস্থা অনুযায়ী জরুরি পশুচিকিৎসা বইয়ে আলোচিত।",
+      "takeaway": "সম্ভাব্য সংস্পর্শের ইতিহাস ও স্নায়বিক পরিবর্তন দ্রুত পশুচিকিৎসককে জানান।"
+    },
+    "en": {
+      "overview": "The profile describes blindness and teeth grinding.",
+      "signs": [
+        "Blindness",
+        "Teeth grinding",
+        "Unsteady gait"
+      ],
+      "care": "Report exposure history and neurologic changes urgently.",
+      "medicine": "The book describes urgent veterinary treatment selected for the specific exposure or reaction and the animal’s clinical condition.",
+      "takeaway": "Report exposure history and neurologic changes urgently."
+    }
+  },
+  "151": {
+    "name": "লবণ বিষক্রিয়া ও পানির অভাব",
+    "bn": {
+      "overview": "লবণ বিষক্রিয়া ও পানির অভাব সম্পর্কে বইয়ে বর্ণিত লক্ষণগুলোর মধ্যে রয়েছে অতিরিক্ত তৃষ্ণা ও টলমল হাঁটা।",
+      "signs": [
+        "অতিরিক্ত তৃষ্ণা",
+        "টলমল হাঁটা",
+        "খিঁচুনি"
+      ],
+      "care": "পানির অভাবের সময়কাল জানানো জরুরি। তরল সংশোধনে চিকিৎসকের পর্যবেক্ষণ দরকার।",
+      "medicine": "চিকিৎসার মূল আলোচনা বইয়ের 371 পৃষ্ঠায়। নির্দিষ্ট ওষুধ ও ডোজের স্বাধীন যাচাই বাকি।",
+      "takeaway": "পানির অভাবের সময়কাল জানানো জরুরি। তরল সংশোধনে চিকিৎসকের পর্যবেক্ষণ দরকার।"
+    },
+    "en": {
+      "overview": "The profile describes excessive thirst and unsteady gait.",
+      "signs": [
+        "Excessive thirst",
+        "Unsteady gait",
+        "Seizures"
+      ],
+      "care": "Report the duration of water deprivation. Fluid correction needs veterinary monitoring.",
+      "medicine": "The treatment reference is on page 371. Product and dose verification is pending.",
+      "takeaway": "Report the duration of water deprivation. Fluid correction needs veterinary monitoring."
+    }
+  },
+  "152": {
+    "name": "সায়ানাইড বিষক্রিয়া",
+    "bn": {
+      "overview": "সায়ানাইড বিষক্রিয়া সম্পর্কে বইয়ে বর্ণিত লক্ষণগুলোর মধ্যে রয়েছে হঠাৎ দ্রুত শ্বাস ও দুর্বলতা।",
+      "signs": [
+        "হঠাৎ দ্রুত শ্বাস",
+        "দুর্বলতা",
+        "ধসে পড়া"
+      ],
+      "care": "আকস্মিক শ্বাসকষ্টে জরুরি সহায়তা ও খাদ্য ইতিহাস মূল্যায়ন দরকার।",
+      "medicine": "নির্দিষ্ট সংস্পর্শ বা প্রতিক্রিয়া ও পশুর অবস্থা অনুযায়ী জরুরি পশুচিকিৎসা বইয়ে আলোচিত।",
+      "takeaway": "আকস্মিক শ্বাসকষ্টে জরুরি সহায়তা ও খাদ্য ইতিহাস মূল্যায়ন দরকার।"
+    },
+    "en": {
+      "overview": "The profile describes sudden rapid breathing and weakness.",
+      "signs": [
+        "Sudden rapid breathing",
+        "Weakness",
+        "Collapse"
+      ],
+      "care": "Sudden respiratory distress requires emergency care and feed history assessment.",
+      "medicine": "The book describes urgent veterinary treatment selected for the specific exposure or reaction and the animal’s clinical condition.",
+      "takeaway": "Sudden respiratory distress requires emergency care and feed history assessment."
+    }
+  },
+  "153": {
+    "name": "তাপজনিত চাপ",
+    "bn": {
+      "overview": "অতিরিক্ত গরমে পশুর শরীরের তাপ বের করার ক্ষমতা কমে যেতে পারে।",
+      "signs": [
+        "হাঁপানো",
+        "লালা পড়া",
+        "ছায়া খোঁজা",
+        "রুচি কমা",
+        "গুরুতর অবস্থায় মুখ খুলে শ্বাস"
+      ],
+      "care": "তাৎক্ষণিকভাবে ঠান্ডা পরিবেশে নেওয়া ও শরীর ঠান্ডা করা গুরুত্বপূর্ণ। ধসে পড়লে বা শ্বাসকষ্টে জরুরি চিকিৎসা দরকার।",
+      "medicine": "পশুচিকিৎসক পানিশূন্যতা এবং তরল বা ইলেকট্রোলাইটের প্রয়োজন মূল্যায়ন করেন।",
+      "takeaway": "পরিবেশের তাপমাত্রার পাশাপাশি পশুর শ্বাস ও আচরণ লক্ষ্য করুন।"
+    },
+    "en": {
+      "overview": "Excess environmental heat can exceed the animal’s ability to lose heat.",
+      "signs": [
+        "Panting",
+        "Drooling",
+        "Shade-seeking",
+        "Reduced intake",
+        "Open-mouth breathing in severe cases"
+      ],
+      "care": "Reducing heat exposure and cooling are priorities. Collapse or respiratory distress needs urgent veterinary care.",
+      "medicine": "A veterinarian assesses whether fluids and electrolytes are required.",
+      "takeaway": "Observe breathing and behavior alongside the temperature."
+    }
+  },
+  "154": {
+    "name": "শরীরের তাপমাত্রা কমে যাওয়া",
+    "bn": {
+      "overview": "বিশেষ করে ছোট বাছুরে শরীর অতিরিক্ত ঠান্ডা হয়ে দুর্বলতা দেখা দিতে পারে।",
+      "signs": [
+        "মুখ ও কান ঠান্ডা",
+        "কাঁপুনি",
+        "দুর্বল চোষা",
+        "দাঁড়াতে না পারা"
+      ],
+      "care": "নিয়ন্ত্রিত উষ্ণতা, শরীরের তাপমাত্রা এবং প্রয়োজনে রক্তের গ্লুকোজ মূল্যায়ন করা হয়।",
+      "medicine": "গ্লুকোজ বা তরল লাগলে পশুচিকিৎসক অবস্থাভেদে সিদ্ধান্ত নেন।",
+      "takeaway": "খুব গুরুতর অবস্থায় কাঁপুনি থেমে যেতে পারে।"
+    },
+    "en": {
+      "overview": "Cold exposure can cause weakness, particularly in young calves.",
+      "signs": [
+        "Cold muzzle and ears",
+        "Shivering",
+        "Weak suckle",
+        "Inability to stand"
+      ],
+      "care": "Assessment involves controlled warming, temperature monitoring and glucose checks when needed.",
+      "medicine": "A veterinarian determines whether glucose or fluids are required.",
+      "takeaway": "Shivering may stop in severe hypothermia."
+    }
+  },
+  "155": {
+    "name": "হাড় ভাঙা",
+    "bn": {
+      "overview": "আঘাতের পরে পায়ে ভর দিতে না পারা, ফোলা বা অস্বাভাবিক বাঁক দেখা যেতে পারে।",
+      "signs": [
+        "পায়ে ভর না দেওয়া",
+        "অস্বাভাবিক অবস্থান",
+        "ফোলা",
+        "কখনও খোলা ক্ষত"
+      ],
+      "care": "চলাচল কমিয়ে পশুচিকিৎসকের মূল্যায়ন নিন। কোন হাড় ও কোথায় ভেঙেছে তার ভিত্তিতে চিকিৎসা বেছে নেওয়া হয়।",
+      "medicine": "ব্যথা নিয়ন্ত্রণ ও খোলা ক্ষতের পরিচর্যা চিকিৎসার সহায়ক অংশ।",
+      "takeaway": "আহত পা টেনে সোজা করার চেষ্টা করবেন না।"
+    },
+    "en": {
+      "overview": "After trauma, a limb can swell, bend abnormally or lose weight-bearing function.",
+      "signs": [
+        "Non-weight-bearing",
+        "Abnormal limb position",
+        "Swelling",
+        "Possible open wound"
+      ],
+      "care": "Minimize movement and obtain veterinary assessment. Treatment depends on the bone and location.",
+      "medicine": "Pain control and wound care support the fracture treatment plan.",
+      "takeaway": "Avoid trying to straighten the injured limb."
+    }
+  },
+  "156": {
+    "name": "সন্ধি স্থানচ্যুতি",
+    "bn": {
+      "overview": "সন্ধি স্থানচ্যুতি সম্পর্কে বইয়ে বর্ণিত লক্ষণগুলোর মধ্যে রয়েছে তীব্র খোঁড়ানো ও পায়ের দিক বদল।",
+      "signs": [
+        "তীব্র খোঁড়ানো",
+        "পায়ের দিক বদল",
+        "ব্যথা"
+      ],
+      "care": "সন্ধির অবস্থান ও ভাঙা হাড় আছে কি না পশুচিকিৎসক পরীক্ষা করেন।",
+      "medicine": "ওষুধ ও তরল পশুর অবস্থা স্থিতিশীল করতে সহায়ক হতে পারে। বাধা, স্থানচ্যুতি বা রক্তপাত সংশোধনের প্রয়োজন চিকিৎসক মূল্যায়ন করেন।",
+      "takeaway": "সন্ধির অবস্থান ও ভাঙা হাড় আছে কি না পশুচিকিৎসক পরীক্ষা করেন।"
+    },
+    "en": {
+      "overview": "The profile describes severe lameness and abnormal limb orientation.",
+      "signs": [
+        "Severe lameness",
+        "Abnormal limb orientation",
+        "Pain"
+      ],
+      "care": "Veterinary examination assesses joint position and possible fracture.",
+      "medicine": "Medicines and fluids may support stabilization. The veterinarian assesses whether a mechanical problem or bleeding needs correction.",
+      "takeaway": "Veterinary examination assesses joint position and possible fracture."
+    }
+  },
+  "157": {
+    "name": "আঘাতজনিত ক্ষত",
+    "bn": {
+      "overview": "ক্ষতের গভীরতা, রক্তপাত এবং পরে সংক্রমণের লক্ষণ আলাদা করে মূল্যায়ন করা হয়।",
+      "signs": [
+        "রক্তপাত",
+        "ব্যথা",
+        "ফোলা",
+        "ক্ষত ফাঁক হওয়া",
+        "পুঁজ বা দুর্গন্ধ"
+      ],
+      "care": "ক্ষত কতটা গভীর ও দূষিত তার ভিত্তিতে পশুচিকিৎসক পরিষ্কার, আবরণ বা অন্য ব্যবস্থা নির্ধারণ করেন।",
+      "medicine": "বইয়ে উপযুক্ত জীবাণুনাশক এবং নির্বাচিত ক্ষেত্রে অ্যান্টিবায়োটিকের আলোচনা আছে।",
+      "takeaway": "গভীর ক্ষত, অবিরাম রক্তপাত বা দুর্গন্ধ হলে দ্রুত মূল্যায়ন দরকার।"
+    },
+    "en": {
+      "overview": "Depth, bleeding and later signs of infection are assessed separately.",
+      "signs": [
+        "Bleeding",
+        "Pain",
+        "Swelling",
+        "Gaping skin",
+        "Pus or odor"
+      ],
+      "care": "A veterinarian chooses cleansing, dressing or further treatment based on depth and contamination.",
+      "medicine": "The book discusses appropriate antiseptics and antibiotics in selected cases.",
+      "takeaway": "Deep wounds, ongoing bleeding or odor warrant prompt assessment."
+    }
+  },
+  "158": {
+    "name": "তীব্র রক্তক্ষরণ",
+    "bn": {
+      "overview": "তীব্র রক্তক্ষরণ সম্পর্কে বইয়ে বর্ণিত লক্ষণগুলোর মধ্যে রয়েছে দৃশ্যমান রক্তপাত ও ফ্যাকাশে আবরণ।",
+      "signs": [
+        "দৃশ্যমান রক্তপাত",
+        "ফ্যাকাশে আবরণ",
+        "দুর্বল নাড়ি"
+      ],
+      "care": "রক্তপাতের উৎস ও শক জরুরিভাবে মূল্যায়ন করা হয়।",
+      "medicine": "ওষুধ ও তরল পশুর অবস্থা স্থিতিশীল করতে সহায়ক হতে পারে। বাধা, স্থানচ্যুতি বা রক্তপাত সংশোধনের প্রয়োজন চিকিৎসক মূল্যায়ন করেন।",
+      "takeaway": "রক্তপাতের উৎস ও শক জরুরিভাবে মূল্যায়ন করা হয়।"
+    },
+    "en": {
+      "overview": "The profile describes visible bleeding and pallor.",
+      "signs": [
+        "Visible bleeding",
+        "Pallor",
+        "Weak pulse"
+      ],
+      "care": "Identify the bleeding source and assess shock urgently.",
+      "medicine": "Medicines and fluids may support stabilization. The veterinarian assesses whether a mechanical problem or bleeding needs correction.",
+      "takeaway": "Identify the bleeding source and assess shock urgently."
+    }
+  },
+  "159": {
+    "name": "অ্যানাফাইল্যাক্সিস",
+    "bn": {
+      "overview": "অ্যানাফাইল্যাক্সিস সম্পর্কে বইয়ে বর্ণিত লক্ষণগুলোর মধ্যে রয়েছে হঠাৎ শ্বাসকষ্ট ও ফোলা।",
+      "signs": [
+        "হঠাৎ শ্বাসকষ্ট",
+        "ফোলা",
+        "ধসে পড়া"
+      ],
+      "care": "এটি জরুরি অবস্থা। শ্বাসনালি ও রক্তসঞ্চালনের দ্রুত চিকিৎসা দরকার।",
+      "medicine": "নির্দিষ্ট সংস্পর্শ বা প্রতিক্রিয়া ও পশুর অবস্থা অনুযায়ী জরুরি পশুচিকিৎসা বইয়ে আলোচিত।",
+      "takeaway": "এটি জরুরি অবস্থা। শ্বাসনালি ও রক্তসঞ্চালনের দ্রুত চিকিৎসা দরকার।"
+    },
+    "en": {
+      "overview": "The profile describes sudden breathing difficulty and swelling.",
+      "signs": [
+        "Sudden breathing difficulty",
+        "Swelling",
+        "Collapse"
+      ],
+      "care": "This emergency requires immediate airway and circulatory care.",
+      "medicine": "The book describes urgent veterinary treatment selected for the specific exposure or reaction and the animal’s clinical condition.",
+      "takeaway": "This emergency requires immediate airway and circulatory care."
+    }
+  },
+  "160": {
+    "name": "সাপের কামড়",
+    "bn": {
+      "overview": "সাপের কামড় সম্পর্কে বইয়ে বর্ণিত লক্ষণগুলোর মধ্যে রয়েছে হঠাৎ ফোলা ও ব্যথা।",
+      "signs": [
+        "হঠাৎ ফোলা",
+        "ব্যথা",
+        "অস্বাভাবিক রক্তপাত"
+      ],
+      "care": "শ্বাস, রক্তসঞ্চালন ও রক্তপাত মূল্যায়ন করে চিকিৎসক প্রতিষেধকের প্রয়োজন নির্ধারণ করেন।",
+      "medicine": "নির্দিষ্ট সংস্পর্শ বা প্রতিক্রিয়া ও পশুর অবস্থা অনুযায়ী জরুরি পশুচিকিৎসা বইয়ে আলোচিত।",
+      "takeaway": "শ্বাস, রক্তসঞ্চালন ও রক্তপাত মূল্যায়ন করে চিকিৎসক প্রতিষেধকের প্রয়োজন নির্ধারণ করেন।"
+    },
+    "en": {
+      "overview": "The profile describes sudden swelling and pain.",
+      "signs": [
+        "Sudden swelling",
+        "Pain",
+        "Abnormal bleeding"
+      ],
+      "care": "Breathing, circulation and bleeding guide veterinary assessment for antivenom.",
+      "medicine": "The book describes urgent veterinary treatment selected for the specific exposure or reaction and the animal’s clinical condition.",
+      "takeaway": "Breathing, circulation and bleeding guide veterinary assessment for antivenom."
+    }
+  },
+  "161": {
+    "name": "প্রস্রাবের নালিতে পাথর",
+    "bn": {
+      "overview": "মূত্রনালিতে বাধা হলে পশু চেষ্টা করেও স্বাভাবিকভাবে প্রস্রাব করতে পারে না।",
+      "signs": [
+        "বারবার প্রস্রাবের চেষ্টা",
+        "ফোঁটা ফোঁটা বা বন্ধ",
+        "পেটে ব্যথা",
+        "পেটের নিচের অংশ ফোলা"
+      ],
+      "care": "প্রস্রাব বন্ধ হলে দ্রুত পশুচিকিৎসা দরকার। বাধা সরানোর উপযুক্ত পদ্ধতি চিকিৎসক নির্ধারণ করেন।",
+      "medicine": "বইয়ে ব্যথানিয়ন্ত্রণ ও তরল সংশোধনের আলোচনা আছে। সেগুলো মূত্রনালির বাধা সরানোর বিকল্প নয়।",
+      "takeaway": "প্রস্রাব বন্ধ হলে ব্যথা সাময়িক কমলেও অবস্থার উন্নতি ধরে নেবেন না।"
+    },
+    "en": {
+      "overview": "A urinary obstruction prevents normal urination despite repeated attempts.",
+      "signs": [
+        "Repeated straining to urinate",
+        "Dribbling or no urine",
+        "Abdominal pain",
+        "Lower abdominal swelling"
+      ],
+      "care": "Absent urine needs urgent assessment. A veterinarian chooses how to relieve the obstruction.",
+      "medicine": "The book discusses pain control and fluid correction as support while the obstruction is addressed.",
+      "takeaway": "Temporary reduction in pain does not establish recovery."
+    }
+  },
+  "162": {
+    "name": "মূত্রথলির প্রদাহ",
+    "bn": {
+      "overview": "প্রস্রাবের অভ্যাস বা রং বদলে যেতে পারে।",
+      "signs": [
+        "বারবার অল্প প্রস্রাব",
+        "কষ্ট করে প্রস্রাব",
+        "প্রস্রাবে রক্ত",
+        "কখনও পুঁজ"
+      ],
+      "care": "চিকিৎসক প্রস্রাব পরীক্ষা এবং মূত্রনালিতে বাধা আছে কি না মূল্যায়ন করেন।",
+      "medicine": "কালচার ও সংবেদনশীলতার ফল থাকলে ওষুধ বাছাইয়ে ব্যবহার করা হয়।",
+      "takeaway": "প্রস্রাব একেবারে বন্ধ হয়ে গেলে তা জরুরি অবস্থা।"
+    },
+    "en": {
+      "overview": "Urination frequency, effort or appearance can change.",
+      "signs": [
+        "Frequent small urinations",
+        "Straining",
+        "Blood in urine",
+        "Possible pus"
+      ],
+      "care": "A veterinarian assesses the urine and checks for urinary obstruction.",
+      "medicine": "Culture and susceptibility can guide antimicrobial selection.",
+      "takeaway": "Complete inability to urinate is urgent."
+    }
+  },
+  "163": {
+    "name": "কিডনির সংক্রমণ",
+    "bn": {
+      "overview": "কিডনির সংক্রমণ সম্পর্কে বইয়ে বর্ণিত লক্ষণগুলোর মধ্যে রয়েছে রক্ত বা পুঁজমিশ্রিত প্রস্রাব ও জ্বর।",
+      "signs": [
+        "রক্ত বা পুঁজমিশ্রিত প্রস্রাব",
+        "জ্বর",
+        "বারবার প্রস্রাব"
+      ],
+      "care": "প্রস্রাব পরীক্ষার ফল ও পরবর্তী সাড়া দেখে চিকিৎসা নির্ধারিত হয়।",
+      "medicine": "সংক্রমণের স্থান, পশুর অবস্থা ও সংবেদনশীলতার ফল অনুসারে পশুচিকিৎসক অ্যান্টিমাইক্রোবিয়াল নির্বাচন করেন।",
+      "takeaway": "প্রস্রাব পরীক্ষার ফল ও পরবর্তী সাড়া দেখে চিকিৎসা নির্ধারিত হয়।"
+    },
+    "en": {
+      "overview": "The profile describes blood or pus in urine and fever.",
+      "signs": [
+        "Blood or pus in urine",
+        "Fever",
+        "Frequent urination"
+      ],
+      "care": "Urine test results and follow-up response guide treatment.",
+      "medicine": "Antimicrobial selection depends on veterinary assessment, the site of infection and available susceptibility results.",
+      "takeaway": "Urine test results and follow-up response guide treatment."
+    }
+  },
+  "164": {
+    "name": "কিডনির তীব্র ক্ষতি",
+    "bn": {
+      "overview": "কিডনির তীব্র ক্ষতি সম্পর্কে বইয়ে বর্ণিত লক্ষণগুলোর মধ্যে রয়েছে দুর্বলতা ও রুচি কমা।",
+      "signs": [
+        "দুর্বলতা",
+        "রুচি কমা",
+        "প্রস্রাব কমে যাওয়া"
+      ],
+      "care": "প্রস্রাবের পরিমাণ ও শরীরে তরলের ভারসাম্য ঘনিষ্ঠভাবে পর্যবেক্ষণ করা হয়।",
+      "medicine": "চিকিৎসার মূল আলোচনা বইয়ের 381 পৃষ্ঠায়। নির্দিষ্ট ওষুধ ও ডোজের স্বাধীন যাচাই বাকি।",
+      "takeaway": "প্রস্রাবের পরিমাণ ও শরীরে তরলের ভারসাম্য ঘনিষ্ঠভাবে পর্যবেক্ষণ করা হয়।"
+    },
+    "en": {
+      "overview": "The profile describes weakness and reduced appetite.",
+      "signs": [
+        "Weakness",
+        "Reduced appetite",
+        "Low urine output"
+      ],
+      "care": "Urine output and fluid balance require close monitoring.",
+      "medicine": "The treatment reference is on page 381. Product and dose verification is pending.",
+      "takeaway": "Urine output and fluid balance require close monitoring."
+    }
+  }
+}
